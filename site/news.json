@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T16:55:48.589345+00:00",
+  "generated_at": "2026-11-28T15:47:01.497457+00:00",
   "window_days": 7,
-  "candidate_count": 195,
+  "candidate_count": 169,
   "errors_count": 0,
   "articles": [
     {
@@ -10,13 +10,28 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-11-26T14:00:00+00:00",
-      "score": 68,
+      "score": 66,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Automation Anywhere schließt Übernahme von Boost.ai zur Automatisierung des Kundenservice ab",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZFFodlZSUDc2dXJQY2hHclBCU0hpWjduYkp4UlF6R3lUeE5NVTVvUHJDay1QbjFkQWV5Y3NNRlJjS0lja05LUl9uRVVQR0t0QUFpcFQ2VTVTMTZVV0lNSE9jVVNfc3RaeUNoN0pGdVBVSlFmSldkZ1BEQ2VVOVlOcUdiWU0xQVdaazkyOFhPVTJ4bDJ5czhzelhn?oc=5",
+      "source": "Unite.AI",
+      "source_url": "https://www.unite.ai",
+      "published": "2026-11-24T13:19:03+00:00",
+      "score": 66,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 42,
+        "Quelle": 8,
+        "Aktualität": 6,
+        "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
@@ -25,13 +40,28 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-11-26T06:00:00+00:00",
-      "score": 67,
+      "score": 65,
       "category": "Logistik",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Kiekert-Übernahme: Tschechischer Milliardär kauft Zulieferer",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVZMeHMwREY5Z213c2xIRE5BOC1MdG5rR0lmRWFEaDhVeVBLbkItdXlNd01tYmJjM0Z6ZFhaU2JwT250Y091dW1pZmVudGpSSFZPcWRiSllWalpzSU1WdC10dHltS1dOY1ZzWUU4QzdaaVBvUVE4UllncVNFeG4tYmdMalI0eWRtSHdMNV9LS3l3RnBZbEJ6eTVfSk43SWEyVFZaeGFRU0ZkT1dTeDFYeE1UMElfU01JcXc?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-11-27T12:03:49+00:00",
+      "score": 64,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 12,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 15
       }
     },
     {
@@ -40,12 +70,12 @@
       "source": "Handelsverband Deutschland (HDE)",
       "source_url": "https://einzelhandel.de",
       "published": "2026-11-24T07:32:41+00:00",
-      "score": 66,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 18,
-        "Aktualität": 8,
+        "Aktualität": 6,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -55,12 +85,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-11-25T17:15:00+00:00",
-      "score": 65,
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 11,
+        "Aktualität": 9,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -70,27 +100,42 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-11-25T06:00:00+00:00",
-      "score": 65,
+      "score": 63,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 10,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Kaufhäuser: Insolvenzverwalter: Galeria ist bis März durchfinanziert",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeld4QmNOYWh5TXk3Zk8yNnRkcTJVVTB2S3BfNXRfVmFxZ0tiZmRfYzRXV2dQMUdaNXR5UU5KcDhrT1pyOHk2TE1NN0xMOGNXZERhUTVCUWJfbC0ybWF0VXppUjEwNkZoX3ppV0owN3M0dWlYM242UXBwdlFMa1gzdFpodzlsOVppRU54dFVuRG1IQjdjbEd3TWM0T1RabUt4aHdnWW1rRmZGTWlLdk5VcHRDR2dhS0hHYWF3djVSbUp0OENjcXVFWmd3?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-11-25T12:47:00+00:00",
-      "score": 64,
+      "title": "Adobe erwartet 275 Milliarden Dollar Onlineumsatz im US-Weihnachtsgeschäft",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MMFlSblc4N3pTQU5SSkNEbHcwRXBfNnl3eTM0enRwbGNkc1NHOUlWU0pxVWRJeklRcENMaHBhTWtjcDdEVnFuZzIzOHhWU3N5M2lyZU5jV1RRWHNoVjdobV9rWV9iRjFnLXVrRzBqOG9FUF9jbXc?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-11-28T02:29:18+00:00",
+      "score": 62,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Einzelhandel: Insolvenzverwalter: Galeria ist bis März durchfinanziert",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0U3TE9teXVReFoxSThHY2REcDZRWTZRb1IxQUNlaWxtdjZDOVZselF2RjRIYWhoS1E3UTlKN3IxWnNGMkRBYjFUNnZiZGlOQW1FZ2RqUERMaGhMU29leVN2ZUpOZ0RhenkxMVVyQTl1MjZ4WmNQNmZDeDhlYl9rLWM4QklfLUcwS3ExZWdXR2RxZHFUY20zWEIxZjlvT2Z4bUNZYUsyYmtHOEw5aHlqRWtjd1dxSmVHcFE5MXdvT0txeFc0Nk9Xb0NtVEF1dw?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "published": "2026-11-25T11:15:05+00:00",
+      "score": 62,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -100,58 +145,13 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-11-25T09:43:00+00:00",
-      "score": 64,
+      "score": 62,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 10,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "News aus Handel und Konsumgüter-Industrie",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45Wlp3VklBSE1OWnhWRi1xY2VXY3hlX05sNG5aWDNqQ1ctWl9zTkRyLTNyYTZsZHVicVVSUXotTENqaTMtRkNNVVczWmNOSDJ4djFZMkJsWFg1eFA0WUdxT0EzOHZTb0FnbjNXcmtqOA?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-11-27T10:08:41+00:00",
-      "score": 63,
-      "category": "Konsumenten",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Expansion: So nutzt Aldi in Warschau das Kompakt-Format",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1Nfb2JPNTJRZ3Y1czFxaTZnYUJOV2pneE5sX1BRMWFXeXF1bDc0M0cxcG1WZDlmNFVzNVNlRGhzUXJNcl8yLXdSZTNQZU5idkI3ckpDNjRDeDlzT1A4MHlDVFhBOGNRWEUxS0tsa3dtWEJOSjNJSEM3QWZoVWJid3V6V1phUVRjWnA5RnBkb1RSRG5nRFdGa0tFazN4aC0zSC0taDhwUGpQeHg5bDFWTDhlQ3VFOVE?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-11-27T10:00:00+00:00",
-      "score": 63,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Chinesischer Onlinemarktplatz: Temu verspricht mehr Klarheit bei Preisen und Bewertungen",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT3lmR21MNDM2bmhCMnU4dmMyODZHdXpFa0ptSWJxSVZmSnlPODUwaERVLTRWbHRub1BqRjA0TFVveWNCcTQ0UDgtWmJvcHdfemd1ejZMU3U2cE84U3BSaG1rRm1pZVg1OVVhUDl2LWw4N1JyWHdkLWVIQzlUZmlhYUk0Y1Q3Wnl5V1J2czA2ZnplQjFfa1pGbDVZNzk4S292cW5wOG4tVjg0REFZWU80VV9wYS1WeEhjU3pUVS12d1BaRE8zeUtyaTJLcDg5czNUTjk5SDNPdHNsNzRFaktldXlrNXM1QQ?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-11-27T09:08:00+00:00",
-      "score": 63,
-      "category": "E-Commerce",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
       }
     }
   ]
