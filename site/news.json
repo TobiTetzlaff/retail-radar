@@ -1,157 +1,157 @@
 {
-  "generated_at": "2026-11-29T15:49:16.226627+00:00",
+  "generated_at": "2026-11-30T19:39:50.033822+00:00",
   "window_days": 7,
-  "candidate_count": 158,
+  "candidate_count": 185,
   "errors_count": 0,
   "articles": [
+    {
+      "title": "Mehr Rabatte, mehr Umsatz? Warum Händler:innen ihre Strategie optimieren sollten",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSkpsaTF0Vk5hQ1dTMEFZVGFvZE9SVzExRGpqX1Q0UFd1VTRWZF84U1pmbjh3RG5XekJaVXVOWVdFYTFkLUhsS04tbDVLVFR3eTI5ZXZTRUZtNGNmMjJsdEFwQWlVUHBFS0dLOHRKbnFYUWN6TlhUZWlGOWhPR2xTWUplaEF3NF9IVFE?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-11-30T14:00:36+00:00",
+      "score": 65,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 16,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Einzelhandel Deutschland: Umsatz im Oktober real 2,1 Prozent unter Vorjahr – wie viel Gegenwind bekommen adidas Aktie und Konsumwerte?",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjBOV1FoVUpzNzhRSWVWU0lJd3NSN1Fjd3dzVEhJMDk0djgzeHJvV2hlTkp1S1pfdVA5ZnZ3Zk5lUXE5eWZpYTAxdFk5dWx0THc0UUpZWkZnMThveWh2VFMwSXkxUV9lSzVEQ1NSdWo4VEctbVF2bWJpM1hSTEJrcUplMkJzamwwWFY2ZDg2dENpVDlJdlRhWFhNRWY1dXBOVTVwM3FJTjRTNFk?oc=5",
+      "source": "AktienCheck.de",
+      "source_url": "https://aktiencheck.de",
+      "published": "2026-11-30T16:13:19+00:00",
+      "score": 64,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 36,
+        "Quelle": 8,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Künstliche Intelligenz: OpenAI reicht im Streit um KI-Technologie Gegenklage gegen Apple ein",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWUJJZm5TS2lSZTRuZHF3SERRbHFTdkgzRzJYd3gxSk10djRvMHRhZUpMZ2hMVjQ2Z19JRjhCdDNuNUJUN2NtQ2o1LUhSWllEWkVtZ25WZF9sWlE2bDdrUnAyajZxZHJrRzBSWGdFNTZCdm5rSzlSRkZ2WndzVnowYXFEY2diYmZ2VXhfa0pvY1p2ZjRRbV9kWUlRa2owRU0wTTVUZDlySTRGaXFWa05Edm5PeHJGMEg5OWJCUXIyOVBZMTFnUHVZRndhbXAtLUx0RUNBU2lIQjhxTUVncTBmbQ?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "published": "2026-11-27T22:13:23+00:00",
+      "score": 64,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 36,
+        "Quelle": 14,
+        "Aktualität": 9,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Frei verkäufliche Arzneimittel: OTC-Kunden setzen auf Prävention",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaGgtTXVKOTRFXzJLSGF0MlFvYmY1enRvT0pJZjhOTDRKckR0QmxSekVJcHNFam02cjdWeDVxWXBTUlRNU3I4YzRyblFPaFJCUEZscTYybWVFOUFpcGNWZ3Z2eTZvdVZUVTZTUnJoRk5Yb29QTEcxS3BiREZsaUdkQ25QV09ZQk9pcURkVHlqdnI2WGxBZGVRZGVwbjNsRElPUWJrdEhkcDl5MkFnQWpnNEpxZmNtTmhEcUVPMldkcDdtTjVLS3c?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-11-30T12:55:00+00:00",
+      "score": 63,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Vitamine und Co.: Verbraucher greifen bei OTC-Ware meist zu Bewährtem",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNkNFYUlUcjZZYUdMWjZEU1p5UTBuUjJKSlZoWkFnQ0NQV0FrWGJoeVR5YjJFaVJ4TldvdmdtVDRuekpaZldHeGpDbjZOWk1UZ3VHTEo3Q2Vtbnp3ZGR0ZTBQMW45bGUtMkEwSXE2UllEXy1WV0tOR3hxanhJWVdaSFRRa2pPRjlnTjlhUlBhYWoxeWFOdk9UWnJpWDhRSHhZVDIwNmdFaVR4QXM0QU10YlRBT1pSaUZidFo2aG1CY2E1RHFtdVBpVVl0VQ?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-11-30T12:55:00+00:00",
+      "score": 63,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "News aus Handel und Konsumgüter-Industrie",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hUHNHTzVaRW9KSmdEV3ZMc2tNbTd4RnRUVHlwdkRYVXI3MndPZU1IRTV5TnFfdVJucFVhbHVSaklvYVRNbDAtcEUzb1hyT1ZsdkpnTUhDRGRVWS13UjdlRnhGaFZXUVJ6ZVhMYTFnbw?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-11-30T09:42:19+00:00",
+      "score": 63,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Nestlé eröffnet Zentrum für KI, Sensorik und Robotik in der Schweiz",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVm9XV1RjOFVlOThOYjJLdE1SWFF0SlZYdmFSQzdFMko3YndnRy1JU2JVQ2MySDZRa1FUUjIwU0JQWHhOM3FjLUJsaEtYN3hTTkc5T3lmWDZBSE9jcl8yYUNVRDB3a1ZGbXpUdXhuYjBqdjRodUE?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-11-30T02:04:20+00:00",
+      "score": 62,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Black Friday 2026: US-Einzelhandel steigert Umsatz um 5,8 Prozent",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtNFQxVzJMd20tQUExWkhBWk8tbVNza0lWTS1GcExMaWQwVVQ5QmFja2pYNFFMMDIwelVCV3NzRUNJbnZaN0NZNGtQZzJQcDFKb0RQdTg4b0ltbUNjLVp6YVk4bUhadHdBQU85Qy1DSTVCZw?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-11-30T01:45:05+00:00",
+      "score": 62,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
     {
       "title": "Tabakindustrie: Altria prüft Übernahme von Imperial Brands",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV01PSk9aZWpTZDdCajEtcUY4Yjlhbkd1b0liU2tmUGxVbXBRa05acEpjR0hpdDVLamRrdnNCX2w5bjhMTENzU25VenFacHc4SHkxdFRaeUlENlJBbW5oSzMzVHNfSEkwSlRlNnNrTVJlV2pzdmdrVy1QaURqWVMxN2tzOWhfTUFUYnduWWJPay1ONEs1a21tV0o0OWppaC12OHJsa2ZNLXZOSGZxR2ROZlFKZmZaTFlvM1NqNmlZZ25LUQ?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-11-27T10:24:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Gehalts-Check: Leitung Logistik/Supply Chain Management",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMWJuSHhqMEV3c1pwdVdYMHU0cnIyWmNyVTdHZFRObFUyLUNLdWU4cEVsTVV3d2dva1E4Y1NXWHlyVl9uMEhBX2pUZEEyeXdCZFAtYURPUEpSbXI5RnljRFI4Vm4yREJsRi1HQkFMQmFHVnFER09qRjV2Q0lXQ2MyZWcyTk1TSDMtV1VpTGlkMGhQTFZwU2F5ejJmQ29Lbl9ZTjAzbzJ6RXJOT2pwdlBJQ29n?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-11-26T06:00:00+00:00",
-      "score": 63,
-      "category": "Logistik",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 8,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Nikolaus bringt dem Einzelhandel mehr als eine Milliarde Euro Umsatz",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSmp6Wkl1Q21OdWpQdm1mYUxLRTNVTEs4dXRUNFk2Ql9Sd29oR3Rpb2RWTzJ1SEpuaF96QVlEa1FWZHFLTU9uNHJvdlFyNDZFTWlUODMzelNJRTVEcWVKVXVWY2tmNVlLaUZsSDJjR3EyQ0ZRZmZUVU56NFA5R3VwWG9jRUxxS2R1bVM1TDk4TUt0NzRDTU1aZDZwUlF6WnRWSndER0hRakZ6Ukt6WTJnZTZwMHlTYkpfU2Z2Z1pIN3U?oc=5",
-      "source": "Handelsverband Deutschland (HDE)",
-      "source_url": "https://einzelhandel.de",
-      "published": "2026-11-24T07:32:41+00:00",
       "score": 62,
       "category": "Handelsstrategie",
       "score_detail": {
-        "Thema": 30,
-        "Quelle": 18,
-        "Aktualität": 4,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Agentic Commerce: Metas KI-Agent Muse legt im britischen LEH los",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVkR3ODRXeC1LX0VaV1pxSldBQkljejR1YU5EUmNRTEV0MVcwYmI2dUlYZDMzVXhycFp0S05BQS10ZExCUVZTMG1tTHlfTTBHUm9aTFdKSTREeG5mZVNDbTZBVkRyWk9GWHNRZHNzVHQtM01rWEJ4NjJBc0gteFAyaDVBZ05HX0tVN2JDTk9BejNTNlYzeHduSEZ0UE5TVl90T1NiWkpGOThOMWFIeEg5ZU1GSFNFZkR5NzlGdFBkLWNTRGtYWC1iNHJ4TWs?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-11-25T06:00:00+00:00",
-      "score": 61,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 6,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Adobe erwartet 275 Milliarden Dollar Onlineumsatz im US-Weihnachtsgeschäft",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MMFlSblc4N3pTQU5SSkNEbHcwRXBfNnl3eTM0enRwbGNkc1NHOUlWU0pxVWRJeklRcENMaHBhTWtjcDdEVnFuZzIzOHhWU3N5M2lyZU5jV1RRWHNoVjdobV9rWV9iRjFnLXVrRzBqOG9FUF9jbXc?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-11-28T02:29:18+00:00",
-      "score": 60,
-      "category": "Handelsstrategie",
-      "score_detail": {
         "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 12,
+        "Quelle": 20,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Ersatzteillogistik im Fokus: Wie Automatisierung Kunden bindet",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTFhucjhzUlVWd0NuWlB1TFdOSmdwdTVJSVRJZEpLcHMtTlpxNXIwTUd2QjU2TzVubzhIaEkycUZxNGEyWnZKSlM1V3ZEREV1MmRYSHlmaVRWN2Q2Y0lCaVJSYUJmVHN4T2hvbGZ3YnhGNzZkMjB3U3k2bEhLZzR4V0ZVQ3diWjNDdUsxN1hWS3JpTzBqUEFYclRIcTZjV1l1eVItdGtLSQ?oc=5",
-      "source": "Dosya Haber",
-      "source_url": "https://dosyahaber.com",
-      "published": "2026-11-27T20:59:28+00:00",
-      "score": 60,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 36,
-        "Quelle": 8,
-        "Aktualität": 11,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Einzelhandel: Insolvenzverwalter: Galeria ist bis März durchfinanziert",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0U3TE9teXVReFoxSThHY2REcDZRWTZRb1IxQUNlaWxtdjZDOVZselF2RjRIYWhoS1E3UTlKN3IxWnNGMkRBYjFUNnZiZGlOQW1FZ2RqUERMaGhMU29leVN2ZUpOZ0RhenkxMVVyQTl1MjZ4WmNQNmZDeDhlYl9rLWM4QklfLUcwS3ExZWdXR2RxZHFUY20zWEIxZjlvT2Z4bUNZYUsyYmtHOEw5aHlqRWtjd1dxSmVHcFE5MXdvT0txeFc0Nk9Xb0NtVEF1dw?oc=5",
+      "title": "Märkte: EU erlaubt Deutscher Börse Milliarden-Übernahme von Allfunds",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUkVZUzVSTmUyNm9EdU04c1pwdFY1bnZhbDBQbno2N2o3RDZwS3BUQi1qZ3FYZXFuNnYyZjBqRDdZbVZQbjVxOXhMTjZsbGszQTlKZzRHS3VGSXBHaGVpbnJwalh2d2ljQ0FKOVNkOVlBMHRYTkZLU3BaanFKd3hLemRJRkZtUUJlSXAwUXhwWmplbTZlS2JqNjRxQ2tLZ084ek9VXzFuenRFOVBQc0Ezc1Jqb2xxSkdYaDhIMFY1dTVoeWc2R1JPaEphRQ?oc=5",
       "source": "Handelsblatt",
       "source_url": "https://www.handelsblatt.com",
-      "published": "2026-11-25T11:15:05+00:00",
-      "score": 60,
+      "published": "2026-11-27T12:16:25+00:00",
+      "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
-        "Thema": 30,
+        "Thema": 24,
         "Quelle": 14,
-        "Aktualität": 6,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Nonfood: Wenco beantragt Insolvenz in Eigenverwaltung",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRGRkUks3RlNKblhiblhoUTBhcERWdUZZM1htbmFOcFg2VUd0VUI2aXJWRXpjOG9MUTBZempsU0dnTE5xS20ySy1xSkxVNFIxZkpHLWU2OVRCV01WbnhCRWJxZzNqQk5mcUJQNkliSlB2VUczdWcwWWltUktBc1pGX0x4b0hqdHdlWFFhbUgxR0lnM2dMSndSM2pPQnBQS3l0Z3BFSVE3SDdEVlU5QXZYR01jZ28?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-11-25T09:43:00+00:00",
-      "score": 60,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 6,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "News aus Handel und Konsumgüter-Industrie",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45Wlp3VklBSE1OWnhWRi1xY2VXY3hlX05sNG5aWDNqQ1ctWl9zTkRyLTNyYTZsZHVicVVSUXotTENqaTMtRkNNVVczWmNOSDJ4djFZMkJsWFg1eFA0WUdxT0EzOHZTb0FnbjNXcmtqOA?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-11-27T10:08:41+00:00",
-      "score": 59,
-      "category": "Konsumenten",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Expansion: So nutzt Aldi in Warschau das Kompakt-Format",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1Nfb2JPNTJRZ3Y1czFxaTZnYUJOV2pneE5sX1BRMWFXeXF1bDc0M0cxcG1WZDlmNFVzNVNlRGhzUXJNcl8yLXdSZTNQZU5idkI3ckpDNjRDeDlzT1A4MHlDVFhBOGNRWEUxS0tsa3dtWEJOSjNJSEM3QWZoVWJid3V6V1phUVRjWnA5RnBkb1RSRG5nRFdGa0tFazN4aC0zSC0taDhwUGpQeHg5bDFWTDhlQ3VFOVE?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-11-27T10:00:00+00:00",
-      "score": 59,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 5
+        "Aktualität": 8,
+        "Tragweite (Schlüsselwörter)": 15
       }
     }
   ]
