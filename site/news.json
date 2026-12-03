@@ -1,22 +1,97 @@
 {
-  "generated_at": "2026-12-02T03:23:46.496425+00:00",
+  "generated_at": "2026-12-03T08:05:47.306625+00:00",
   "window_days": 7,
-  "candidate_count": 180,
+  "candidate_count": 153,
   "errors_count": 0,
   "articles": [
     {
-      "title": "Schlachthof-Übernahme - Kartellamt hat Bedenken bei Verkauf von Vion-Standort Waldkraiburg",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXVCTF9FVWZjUGFaUkV5NG81VzlsNGdYaGI3elNVR0hFdXpKRGhjdHIwa0JRbFFiYnJjQldIZmZ1NWo1SC1LeERvTHNEcXpWU1RYcnQ0cEYwb1RVRXRMZmpmRmNMRnh5amZCdFIyZ05sVlpnZlZub2NXdGZDaWNvc25JTW5aZDdJTWdGTklPcFE4QmgtRko4T3JZakYxOGktYnM1R1JVMXZLemZvbDNNLUdqUUxUbXNUcGxjYzRrak5tLVJMeGVBTGdTdklpN1h6bFJWZ0pSZmRrenR1WW9WMktraDdwa3ll?oc=5",
-      "source": "Lebensmittelpraxis.de",
-      "source_url": "https://lebensmittelpraxis.de",
-      "published": "2026-12-01T14:42:00+00:00",
-      "score": 64,
+      "title": "Salesforce hebt nach Rekordumsatz die Prognose für das Geschäftsjahr an",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11SkFLX0RJbnVfdWozUVU2dWs5VWtUWW1Rd29LOW1aRl9PaUx1a01ZcXpBQXhSTXNybjBaUGV4N0h0NzBWTVAxYXp1Wkdlc2dYTHJleDZxUTlvRmdNWm8zUHdxVWZpeFo2Z3phZDZZam9zeWpD?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-03T00:56:52+00:00",
+      "score": 63,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Künstliche Intelligenz: Kampf gegen KI-Songflut: So wehren sich Spotify und Co.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWVvUWk0OHVyQzllSXF4X1l3TWJDNUt3eWlxRmE2dUJlSVltVzg3UjFyblV2b2g4R0wzQS1HamNMdVlJb2lGUE5lR1ZkeGRlUTRSU0hWWFJLRmFDc1o3UHUxU3hfYm9UX1Zlam1OZHJRVlFOSWM1U2NKb3cyYWUxWlF3OHh0dGgybzlJUUJ2UmpIOFMwODJ0UUNfbmVqeEYyYzBnZWQyZ0ZOZWlQdk1xeVhyNHVuY0djWko4S2syT2dmdkRKVDlscmNVN21UbHN1SkxfZA?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-03T03:45:04+00:00",
+      "score": 62,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 12,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "OpenAI schaltet seine KI-Assistenten Dots weltweit für ChatGPT Plus frei",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByc2p3eXc4aVBKQ0tnSVVZVWR3QWpzZVBBUmFVc0xvVk5XZnVUZ09sSGF0SjQ0WVVCSXpFSW1JVXNjUVZxcndXcVQxb1RHSmxwZnAyWkhtNXVWQm5zaU1FWWhRY01kWXhBdVpJNmMtek5BZy01OUE?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-02T15:10:17+00:00",
+      "score": 62,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Marktdaten : Spielwarenkauf verlagert sich",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU1sNzVHbXFxT1NENmJlWXRKcmdGdExrdjJGbUtfeTFVdVFndWliM3FvbHViMXdKNTQxblI5ak94NFoyYlZwVlZxZDM5Z2VmMkVJVkpyWVdQck9rUVQ2OW5BME1sdjJNbTdxX1AxYTkxNGsyNVA4VTByekhzQkh6aGNSMmlXWVZieE9SMm9UTDVHSTJkRjdpc2NnRElTQklfRXVPeg?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-02T10:02:00+00:00",
+      "score": 62,
+      "category": "Logistik",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Bio-Handel: Superbiomarkt baut Filialnetz aus",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVpCdndRdWhIQkl6WUJ0RjdXSzRGTnZBVG50cUhWUGhob0xQalBSRS1qcTlBc0loQkwydms4bDhvbEhyNS1ER2QwZm16NlQxVy1uck5sdEFpRFVUSVE3Q21GVWNwaTNPcWpoWGJreFJNcG5lSHpFNVZMdkZoa0xhRlFrR3ZtdlNuYzZmT2lMYl8xd0d3TzFtd2RYTDNSaGF5Mnl6dmtCNGRQUQ?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-02T09:11:45+00:00",
+      "score": 62,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 10
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Studie: Gesündere Süßwaren punkten bei Verbrauchern",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOazZGcWg1dmpYMHAwQmdCNzFHamkwbEFudUJTbEdDbWFmSDVibkZkLWhfalhQZGVFaFlqd2szSzBrdmxQeU1TS1pSX3lrX3Zlb1NJcXJUNFctUHJKSU41dlF4a1hyaWIwbU8ycXVTNjhqZ0l3OWRTVzlCOUhKZEVYT0VNZEVKekVDZi1BTXJ4QnJVZE41bWdXR3BHZUVQTVpkRnE3YnV0bTNYUFU2X2VZa0l3VGZ3Qk5lbEI2cVBCLUpYLUJS?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-02T08:21:00+00:00",
+      "score": 62,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
@@ -25,12 +100,12 @@
       "source": "etailment",
       "source_url": "https://www.etailment.de",
       "published": "2026-12-01T10:26:08+00:00",
-      "score": 64,
+      "score": 62,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -40,117 +115,42 @@
       "source": "etailment",
       "source_url": "https://www.etailment.de",
       "published": "2026-12-01T06:05:20+00:00",
-      "score": 64,
+      "score": 62,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Möbelhändler: Ikea verzeichnet steigenden Umsatz in Deutschland",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNalhuUk5mekt3cURLbEZCY21HVUFYQ1hSeERBc2JubmtoeEV3bTlaVDFNTXNGUlRxVzhpYzJHa0pIVFlmSVNsVkdFNnhLRzZIaUVKclZ5LTBHbzBDUFFGcndnV00yaVFBSXZOQVJuZVBVcXBFc2Zwd1I5dnRuT0szVnROUG10R0hEWFprb0NQc3dCUW9ITW5scnNRT25qVlczczdFQ0pKdVN1RnV6Z2hkNDdwSUlDVU1hb1hpRzd6VFlGQlR4?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-01T12:37:00+00:00",
-      "score": 63,
+      "title": "Schlachthof-Übernahme - Kartellamt hat Bedenken bei Verkauf von Vion-Standort Waldkraiburg",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXVCTF9FVWZjUGFaUkV5NG81VzlsNGdYaGI3elNVR0hFdXpKRGhjdHIwa0JRbFFiYnJjQldIZmZ1NWo1SC1LeERvTHNEcXpWU1RYcnQ0cEYwb1RVRXRMZmpmRmNMRnh5amZCdFIyZ05sVlpnZlZub2NXdGZDaWNvc25JTW5aZDdJTWdGTklPcFE4QmgtRko4T3JZakYxOGktYnM1R1JVMXZLemZvbDNNLUdqUUxUbXNUcGxjYzRrak5tLVJMeGVBTGdTdklpN1h6bFJWZ0pSZmRrenR1WW9WMktraDdwa3ll?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-01T14:42:00+00:00",
+      "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "LZ-StoreTracker Dezember 2026: Die Tegut-Welle rollt: Das hat sich in den Filialnetzen getan",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRVFZcHZlMDE3QVl3REhxM0licUt6cXlTVmRKR0JVMjhyNGs1OG9iTXE1SlVGSWFta2Rmc0ItaXN0SksxWUk5UmtMRE5LVEMzN19yRjV6NlQwNG5PRmx3aGlsZXE2cHNPSTJmbWwxY0JQSW1pbUZMRkJHeEhWSkxmMU94OVVvbHNzUXRtbl9PclFoeVFqejVMNTZ6cEhVRDZLWlZSXy0tZi03aVQ5M21JdTIzR000ZzNhTktpUi1BWlV6aS14QlBFQ1ZRQVIxdHNiSlJtSlgyQ3hIdk16d1E2S0ZzMl9yaEE?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-01T12:30:00+00:00",
-      "score": 63,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Rockstar vs. KI: Warum GTA 6 ein Statement gegen den Automatisierungs-Hype ist",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOGVJbGlSRWV5aTFtVXRST3Q4MmRqMVNmNTVBRnNUcGZlRHRhRWpWbHhpUzVKRGxYaFkxSGR5WV9zYkFGRHFrWEItT2dVSC1Cdk4yQ1NJM095RVdXQlg3Y3FySk9YbDlYU1ZOeHFVSzRoQ3ot?oc=5",
-      "source": "t3n",
-      "source_url": "https://t3n.de",
-      "published": "2026-12-01T11:55:00+00:00",
-      "score": 63,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Nach Versace-Übernahme: Prada-Konzern wird zur 1913 Group",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RaVR6aGFHSFM1cjFJQjdQSXVVRmdqcmY1cTNVU29NakFTMi1XZzlvMEk5UEZ6Y1lFbm5CbmtTZEFzZ0h4NEE0S3dSQThhSlZGWkVpYkdmMWVjRGY2ektMZ2lGeGdNQ004NmVPREZyQ0hGa0k?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-01T17:20:53+00:00",
-      "score": 62,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 14,
+        "Quelle": 16,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Marketing: Aldi stichelt in KI-Weihnachtskampagne erneut gegen App-Rabatte",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYjFpZG43aHBtY25qRktMVFprQzJUb29GMzRjMXNPME1obU9hQU50MkxfRGQ0Tmg0QTBwaEJRcER4djE3SWhPWmZPYVlrU3NsT2VEYVJhb21mMDdwYjhDZDVqUV92ZDJjSzR0RTdSV2h4OGZuUnRKNmo5a24tOWl6QW9jRENZM3NQY1NDVF9YbXRLbDY2VlpHVlRQVXgxbU41RDJsQlJaZ3YwWXJ2MkFEdFFTMFllSnlsMFlueFlBdGtKVlNJYzFKX3IwREhSUTBl?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-01T10:18:00+00:00",
-      "score": 62,
-      "category": "KI & Technologie",
+      "title": "US-Cyber-Week: Onlineumsatz steigt auf 48,6 Mrd. Dollar",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzBlNjY0Ni0zRHdLSDIyZ211WmM0MVpDQXZYN2NhM3k4endEVzN2eHA1QXBpNnhWSU1rRUNsNlBod3N0RTlrck1qeEtNczU2N2lZUVNlMnVkdF9XbnprV0I1U1dQcUx0NFd4RVNlbEpvWFF6akctbTRUNDduTGFGUVdtOEU4ejNobElLTnYwU2pYN3owUUlHLVp6THVFM0k?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-03T06:11:41+00:00",
+      "score": 60,
+      "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Fertigung und Rechenpower: Strategieentwurf für industrielle KI in Europa",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MTlZBcExIRGNLdGN0YUJ3SWR3MS1PenpYdGRkQllfdEJ6eElsbThqZGJDM0c5YnN3OTdvaWtUSkU1Z0dUVG9kdXB6dGVCb2dmWXlvZC0xdEZnSkxWZW9xMmVZb3JhdmJ1V0hMYlpWLVFWQQ?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-01T01:16:36+00:00",
-      "score": 62,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "OpenAI: Deshalb zweifeln die Investoren an dem KI-Entwickler",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZnd6dTlPZVFVeDIxeFlKN3c1d1ZnZWFQaTdaY2Z5QVhjNWd1YllDS2YwdW5WYUVXeVk3NHZONFN4U2pfN3RwWlhwWlNCNkNRSVNDWHpKVUd1RjF0b2Q0ZHNodW4wRFBwbHZyUTdndExHbFk5R2VBaC0xSWlob1Nvdk0zZWZaOTRIZzRxOHdLSVk1ZzJkaW85NEtjWXFmN3ZfQklhWmt5QW4zRGRlWXR3?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-01T15:08:00+00:00",
-      "score": 61,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 12,
-        "Aktualität": 14,
+        "Quelle": 16,
+        "Aktualität": 15,
         "Tragweite (Schlüsselwörter)": 5
       }
     }
