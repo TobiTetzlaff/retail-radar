@@ -1,17 +1,77 @@
 {
-  "generated_at": "2026-12-03T08:05:47.306625+00:00",
+  "generated_at": "2026-12-04T15:16:04.980465+00:00",
   "window_days": 7,
-  "candidate_count": 153,
-  "errors_count": 0,
+  "candidate_count": 135,
+  "errors_count": 4,
   "articles": [
     {
-      "title": "Salesforce hebt nach Rekordumsatz die Prognose für das Geschäftsjahr an",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11SkFLX0RJbnVfdWozUVU2dWs5VWtUWW1Rd29LOW1aRl9PaUx1a01ZcXpBQXhSTXNybjBaUGV4N0h0NzBWTVAxYXp1Wkdlc2dYTHJleDZxUTlvRmdNWm8zUHdxVWZpeFo2Z3phZDZZam9zeWpD?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-03T00:56:52+00:00",
-      "score": 63,
+      "title": "Agentic Commerce: So sollen Dots Kunden beim Shoppen helfen",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcDdXaFVIdENaUEpGZEZQZ2stdnRpcDcxMVRFZ01lQV96ODB6MVk2YVFld2tqdFVXR0xTYzVsVlVlUWE3c3BBTGNhMWFpVEJ5cmQ4b3Z5N2xiUm9yR21mM2pvdmlRTDVUMUdlNG5xMnBkTHFRcm1YWUpnRHE0aUJGdkNwV1NBd2hIbERQYzhwRlh3dzdxV19nMmt3T2lXQ1l2eklZUXJ5MV9Eb1l0ZjRRSlhfRnR6aFBSMmFkVFFtWmUtbkk0WEE?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-03T11:12:00+00:00",
+      "score": 67,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Kriminalität im Handel: Tesco rollt Meldeplattform aus",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcS1hcnItYUhxZktwcUNEXzVENm8xbU5WRW9YRnpZY0FOcjVyRjVRRmtvTmV6eG9nUWJJRGZweFRrVlBKd1pJa3J5M0RmbGV4ZlU2U3NEbkNDUTFtYkJrbFctd3JEanJNNHFReE9DbWNGODVZaWFSeDFZRjcxQ01TQ1lKRVZqNWQ0NVFqR19kbGloTDJwdG1UOGQ0VjdoMHMyaW9jenMwZ01Fbnk5bENRLUZoQlpBWkJ6RW4zaFR6T3U?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-04T13:34:01+00:00",
+      "score": 64,
+      "category": "E-Commerce",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Ifo-Umfrage: Einzelhandel erwartet wenig vom Weihnachtsgeschäft",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTndLZlF1RjkxdFpyRTJvdzU1d3VQbUZadENuUEV5YjZmYUtKZjd2b3Zaa0xfRlNlYkczRmVIVFY1aHFvanAzRVNEdExWRFEwYWgyTlpNRXBacmJBOXYxS19CQUd1UWxEU0Qwend4R01ub3NxSWxTUkV6dTA5eERSNXdfdjN5YXN5dWhuQy03b1lwLVV1eUx1Y0wzZ0J5NjBobjloYUNTSzNXb0wtNjN6SlA2UFF4VFVLZVpNVG5iUDBwVzg?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-04T10:47:00+00:00",
+      "score": 64,
       "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Prognose für 2027: Wasgau rechnet mit unwägbarem Geschäftsjahr",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmJBbVVGLWtmWjJoRW1QWWYxUGktNzVPWWRtNzhIQmJfSFdndUx1SWQ2Q2luLUd6SHJ0S2lreDI5Q0VUNnEtZVYyZFlDbTVySk1Ka3VuLU9Cb1JfTG9XeFktVmg0SnJPeE50NV9NMUdENzA1X0tHRU03aE1EZEZUeUpvMk1XbndVQjFwbW9pT3hRaWdJdGY4QzJ4YkFXcGVxTEVUS3ViSllXbmVPZUxZQ2p3OW93TFgzNy13c0RWZElOMTdr?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-04T10:00:00+00:00",
+      "score": 64,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Retouren im Onlinehandel: Warum die virtuelle Anprobe jetzt wichtiger wird",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEpoOTlxamhHVE5kSnFMbXBXaURHN2t3RktneU5hUUpFS3puenc0S3EzT1h6bmcyV0ktTW9Ma081ZnBjZXJSUzNZOFNmRUhzUnRVMGhvRmFoN2JObjUtcl9ON2hFeWw1TVBkVDhqckRESVRTRmJIZW9ueF9nWmVsMEJ5cHY1Q2xtTGpCY2VTWjl4N3FCZkJVNERka2ptbTRiTDBwOA?oc=5",
+      "source": "t3n",
+      "source_url": "https://t3n.de",
+      "published": "2026-12-04T09:00:56+00:00",
+      "score": 63,
+      "category": "Logistik",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
@@ -20,13 +80,28 @@
       }
     },
     {
-      "title": "Künstliche Intelligenz: Kampf gegen KI-Songflut: So wehren sich Spotify und Co.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWVvUWk0OHVyQzllSXF4X1l3TWJDNUt3eWlxRmE2dUJlSVltVzg3UjFyblV2b2g4R0wzQS1HamNMdVlJb2lGUE5lR1ZkeGRlUTRSU0hWWFJLRmFDc1o3UHUxU3hfYm9UX1Zlam1OZHJRVlFOSWM1U2NKb3cyYWUxWlF3OHh0dGgybzlJUUJ2UmpIOFMwODJ0UUNfbmVqeEYyYzBnZWQyZ0ZOZWlQdk1xeVhyNHVuY0djWko4S2syT2dmdkRKVDlscmNVN21UbHN1SkxfZA?oc=5",
+      "title": "Nahversorgung: Edeka Südwest experimentiert mit teilautonomen Kleinstandorten",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSUtTeHBYcE04ZXNtdnFjMmlfVVNQWjh4bmpDMlU5TEtma3hCSEtZLWEwY0N2S0ZhR1BzYjZGc1FxblJUQm5DcEp2OTdrLUNzbTVFbE1XcUNLMU5PcVVlaVFfUTFmWXpHdzVzbEtlY3pCSjhTVEQ5Nm1ISkhZaFVmc1NESGFUdXUwRHZySE9XRGp2ek1ObzJId2dfeUhLajZVeEhvQ1ZJU1VOVGZQZldVNkVTX19WSUIwU1g2dk1BLXJaODA2YTdvdlBXY0J6NHNVMlpxMGF3?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-04T07:00:00+00:00",
+      "score": 63,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Konsum in Europa: Umsätze im Einzelhandel steigen stärker als erwartet",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2o0N3dmWjRMb05vVTZZQWxxbERMNGtfVU4xU1NsZTZsYWttb2V2b2xZU0xyeHBoWUtMWmw1MW1rZC1rOXdkR044RE5wT3JjQm1RTkJqT2xqZkdEcG1qcjREQ01BSzFSSklMWDJlbFV0ck1iYU13dUhZUVRSeUctWFZ1eVRlblh4Y2RMYXhpODFfTEpjMnJVNGtSWUpFU3dHUnprZjRCb3AwODItek1MTzFCcDFFQWZ1VmM0UFpoaTZvZms?oc=5",
       "source": "WirtschaftsWoche",
       "source_url": "https://www.wiwo.de",
-      "published": "2026-12-03T03:45:04+00:00",
+      "published": "2026-12-04T10:34:16+00:00",
       "score": 62,
-      "category": "KI & Technologie",
+      "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 12,
@@ -35,29 +110,29 @@
       }
     },
     {
-      "title": "OpenAI schaltet seine KI-Assistenten Dots weltweit für ChatGPT Plus frei",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByc2p3eXc4aVBKQ0tnSVVZVWR3QWpzZVBBUmFVc0xvVk5XZnVUZ09sSGF0SjQ0WVVCSXpFSW1JVXNjUVZxcndXcVQxb1RHSmxwZnAyWkhtNXVWQm5zaU1FWWhRY01kWXhBdVpJNmMtek5BZy01OUE?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-02T15:10:17+00:00",
+      "title": "Eigenmarke Herzstücke: Schokolade von Edeka holt nur kleinen Umsatzanteil",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTDZ5OERfYXBkUmVZZFYybWpWRVFSc1Z3TzhUNVAzbVRmU19zNWwwUjdoQjNUMzJHekpoMFpSYWFaQnF2MjhWYXhpX3E3Ujd1RUVsdlByOHpPM1M2SWw5dl9OR09PaXFVa2cyZFpPZExxYkg2UVpoU2xVSUE2TDNfaTI5M1R2dXYzcUFNcXlBVVNMcnR3c25mbXRyX29GRTdwZ19LN1d2XzR3djFMQlkxQ1RwR2dNbjBKbXRmQVNpQmc4SXhwcnRndlpKcFcxTXBXellMWA?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-03T15:00:00+00:00",
+      "score": 62,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Schokoladenproduzent: Ritter Sport integriert KI in Prozesse",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVWZZdjUwdDlFWjkxTk5lMjhNc0RQdDl2dUtuZTB3empzWkp2bVROWVRXR3dPQnlHZzlENU1tbUJWUy1zUHB0SG9QX0RhbDM2TGY3WXpoVzlsc3U1NU11ZWNQdWNGQWhTcTVqNjBfOTZ4c2JyTlNDRGotaFBHSkhvSXBDV0FVVVhGS0hoZGdqYTVGeFZpeUtrMV9nbWJ6aXlFS2ptU2M4cU5iakphb1NTUnFOUTdpY0I4SjZQMDhvdWdOREphNm5R?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-03T14:00:00+00:00",
       "score": 62,
       "category": "KI & Technologie",
       "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Marktdaten : Spielwarenkauf verlagert sich",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU1sNzVHbXFxT1NENmJlWXRKcmdGdExrdjJGbUtfeTFVdVFndWliM3FvbHViMXdKNTQxblI5ak94NFoyYlZwVlZxZDM5Z2VmMkVJVkpyWVdQck9rUVQ2OW5BME1sdjJNbTdxX1AxYTkxNGsyNVA4VTByekhzQkh6aGNSMmlXWVZieE9SMm9UTDVHSTJkRjdpc2NnRElTQklfRXVPeg?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-02T10:02:00+00:00",
-      "score": 62,
-      "category": "Logistik",
-      "score_detail": {
         "Thema": 24,
         "Quelle": 20,
         "Aktualität": 13,
@@ -65,92 +140,17 @@
       }
     },
     {
-      "title": "Bio-Handel: Superbiomarkt baut Filialnetz aus",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVpCdndRdWhIQkl6WUJ0RjdXSzRGTnZBVG50cUhWUGhob0xQalBSRS1qcTlBc0loQkwydms4bDhvbEhyNS1ER2QwZm16NlQxVy1uck5sdEFpRFVUSVE3Q21GVWNwaTNPcWpoWGJreFJNcG5lSHpFNVZMdkZoa0xhRlFrR3ZtdlNuYzZmT2lMYl8xd0d3TzFtd2RYTDNSaGF5Mnl6dmtCNGRQUQ?oc=5",
+      "title": "Handelskonzern: Müller macht Heidi Klum zum Parfümerie-Testimonial",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlR3cGtKYlE4YVhpVXVVcHQ1TFFmRWZFVkMtN0JHZi1QM1ozT1FGeHd4RnRHdEFkQUxvVEZYYWM1a3FvbGtqZWdaUjlwdHgxb2tVOUZHcUNMZ0x4RTdLS2dqOHh5ZmF5ZFltOVlJSTZ6dHkxSHdWOG1USVMwZ0p4cGVrcXh3cXVFY044QldmTy10LWg5ZVk4VFlPc2tHbV9RVElJYnltRGlVb1ItbmZCVUlLajR6UEZGcFVmU05Ib04zMFVPZUxmMQ?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-02T09:11:45+00:00",
+      "published": "2026-12-03T13:15:00+00:00",
       "score": 62,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
         "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Studie: Gesündere Süßwaren punkten bei Verbrauchern",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOazZGcWg1dmpYMHAwQmdCNzFHamkwbEFudUJTbEdDbWFmSDVibkZkLWhfalhQZGVFaFlqd2szSzBrdmxQeU1TS1pSX3lrX3Zlb1NJcXJUNFctUHJKSU41dlF4a1hyaWIwbU8ycXVTNjhqZ0l3OWRTVzlCOUhKZEVYT0VNZEVKekVDZi1BTXJ4QnJVZE41bWdXR3BHZUVQTVpkRnE3YnV0bTNYUFU2X2VZa0l3VGZ3Qk5lbEI2cVBCLUpYLUJS?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-02T08:21:00+00:00",
-      "score": 62,
-      "category": "Konsumenten",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Walmart lässt KI-Agenten einkaufen – in deutschen Shops bremst das Kundenkonto",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0VYSWxma3ppM1hFREJiR3hGQTBSZEtFZkdQZm45U1lPVENfLTVjQVpnOTh6RnhydmhKNDlZWEdHUlc3VW92ZkhDdW1Od2VhWWJEUjVYNk1mdE9tMFotQmx0YzBsZU9KR0ZwaV9lYlFlTWVGdTV1ZDk4T3I0eUQzUW5fcjRrdDI4WElIYU9uT1dTVy1sSUlWWW1PS0FoZXVldEQ5SGdIb1FZYjU5Vnhv?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-01T10:26:08+00:00",
-      "score": 62,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 11,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Onlinehandel im Oktober: Umsatz real 6,1 Prozent im Plus",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXVGREZWbzNjWFkwZkJtcXl0X1ZjWDJ3N2FqdHF2Ujh2ZHo1Ni1yUTdVaWhIZ19OZHdBNEIyV19OTkc2MEkwdjEyTTFlYTBaTkJCb08tcDRxNG1wSFdnQ2RXcEw4RkE1c2ZhVXVqdEpSazR1U2lLbXd0eHVsc2VXbE5fRlQ1MDRZUjIydDJtME1pSVh5?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-01T06:05:20+00:00",
-      "score": 62,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 11,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Schlachthof-Übernahme - Kartellamt hat Bedenken bei Verkauf von Vion-Standort Waldkraiburg",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXVCTF9FVWZjUGFaUkV5NG81VzlsNGdYaGI3elNVR0hFdXpKRGhjdHIwa0JRbFFiYnJjQldIZmZ1NWo1SC1LeERvTHNEcXpWU1RYcnQ0cEYwb1RVRXRMZmpmRmNMRnh5amZCdFIyZ05sVlpnZlZub2NXdGZDaWNvc25JTW5aZDdJTWdGTklPcFE4QmgtRko4T3JZakYxOGktYnM1R1JVMXZLemZvbDNNLUdqUUxUbXNUcGxjYzRrak5tLVJMeGVBTGdTdklpN1h6bFJWZ0pSZmRrenR1WW9WMktraDdwa3ll?oc=5",
-      "source": "Lebensmittelpraxis.de",
-      "source_url": "https://lebensmittelpraxis.de",
-      "published": "2026-12-01T14:42:00+00:00",
-      "score": 61,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 11,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "US-Cyber-Week: Onlineumsatz steigt auf 48,6 Mrd. Dollar",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzBlNjY0Ni0zRHdLSDIyZ211WmM0MVpDQXZYN2NhM3k4endEVzN2eHA1QXBpNnhWSU1rRUNsNlBod3N0RTlrck1qeEtNczU2N2lZUVNlMnVkdF9XbnprV0I1U1dQcUx0NFd4RVNlbEpvWFF6akctbTRUNDduTGFGUVdtOEU4ejNobElLTnYwU2pYN3owUUlHLVp6THVFM0k?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-03T06:11:41+00:00",
-      "score": 60,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 15,
         "Tragweite (Schlüsselwörter)": 5
       }
     }
