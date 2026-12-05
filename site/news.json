@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T15:16:04.980465+00:00",
+  "generated_at": "2026-12-05T15:53:18.560118+00:00",
   "window_days": 7,
-  "candidate_count": 135,
-  "errors_count": 4,
+  "candidate_count": 167,
+  "errors_count": 0,
   "articles": [
     {
       "title": "Agentic Commerce: So sollen Dots Kunden beim Shoppen helfen",
@@ -10,10 +10,85 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-03T11:12:00+00:00",
-      "score": 67,
+      "score": 65,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 10,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Onlinehändler Auprotec beantragt Insolvenz – Angebote sind weiter online",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81aXMyRi1vdmdTWnZIZnFtenJXR3YxX1AtTDU0WkhCQ0dqODhlR3kxNlBvUGF1Mll4MnlZTUZpWEtkcGFCMzIzMmJibUV0M0cySFFSTzhBOTdnX1lIdWRRdk9RbF80S25UaW9rVw?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-05T04:21:48+00:00",
+      "score": 62,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Ifo-Umfrage: Einzelhandel erwartet wenig vom Weihnachtsgeschäft",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTndLZlF1RjkxdFpyRTJvdzU1d3VQbUZadENuUEV5YjZmYUtKZjd2b3Zaa0xfRlNlYkczRmVIVFY1aHFvanAzRVNEdExWRFEwYWgyTlpNRXBacmJBOXYxS19CQUd1UWxEU0Qwend4R01ub3NxSWxTUkV6dTA5eERSNXdfdjN5YXN5dWhuQy03b1lwLVV1eUx1Y0wzZ0J5NjBobjloYUNTSzNXb0wtNjN6SlA2UFF4VFVLZVpNVG5iUDBwVzg?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-04T10:47:00+00:00",
+      "score": 61,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Prognose für 2027: Wasgau rechnet mit unwägbarem Geschäftsjahr",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmJBbVVGLWtmWjJoRW1QWWYxUGktNzVPWWRtNzhIQmJfSFdndUx1SWQ2Q2luLUd6SHJ0S2lreDI5Q0VUNnEtZVYyZFlDbTVySk1Ka3VuLU9Cb1JfTG9XeFktVmg0SnJPeE50NV9NMUdENzA1X0tHRU03aE1EZEZUeUpvMk1XbndVQjFwbW9pT3hRaWdJdGY4QzJ4YkFXcGVxTEVUS3ViSllXbmVPZUxZQ2p3OW93TFgzNy13c0RWZElOMTdr?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-04T10:00:00+00:00",
+      "score": 61,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Retouren im Onlinehandel: Warum die virtuelle Anprobe jetzt wichtiger wird",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEpoOTlxamhHVE5kSnFMbXBXaURHN2t3RktneU5hUUpFS3puenc0S3EzT1h6bmcyV0ktTW9Ma081ZnBjZXJSUzNZOFNmRUhzUnRVMGhvRmFoN2JObjUtcl9ON2hFeWw1TVBkVDhqckRESVRTRmJIZW9ueF9nWmVsMEJ5cHY1Q2xtTGpCY2VTWjl4N3FCZkJVNERka2ptbTRiTDBwOA?oc=5",
+      "source": "t3n",
+      "source_url": "https://t3n.de",
+      "published": "2026-12-04T09:00:56+00:00",
+      "score": 61,
+      "category": "Logistik",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Nahversorgung: Edeka Südwest experimentiert mit teilautonomen Kleinstandorten",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSUtTeHBYcE04ZXNtdnFjMmlfVVNQWjh4bmpDMlU5TEtma3hCSEtZLWEwY0N2S0ZhR1BzYjZGc1FxblJUQm5DcEp2OTdrLUNzbTVFbE1XcUNLMU5PcVVlaVFfUTFmWXpHdzVzbEtlY3pCSjhTVEQ5Nm1ISkhZaFVmc1NESGFUdXUwRHZySE9XRGp2ek1ObzJId2dfeUhLajZVeEhvQ1ZJU1VOVGZQZldVNkVTX19WSUIwU1g2dk1BLXJaODA2YTdvdlBXY0J6NHNVMlpxMGF3?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-04T07:00:00+00:00",
+      "score": 61,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 24,
         "Quelle": 20,
         "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
@@ -24,88 +99,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcS1hcnItYUhxZktwcUNEXzVENm8xbU5WRW9YRnpZY0FOcjVyRjVRRmtvTmV6eG9nUWJJRGZweFRrVlBKd1pJa3J5M0RmbGV4ZlU2U3NEbkNDUTFtYkJrbFctd3JEanJNNHFReE9DbWNGODVZaWFSeDFZRjcxQ01TQ1lKRVZqNWQ0NVFqR19kbGloTDJwdG1UOGQ0VjdoMHMyaW9jenMwZ01Fbnk5bENRLUZoQlpBWkJ6RW4zaFR6T3U?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-04T13:34:01+00:00",
-      "score": 64,
+      "published": "2026-12-04T06:00:00+00:00",
+      "score": 61,
       "category": "E-Commerce",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Ifo-Umfrage: Einzelhandel erwartet wenig vom Weihnachtsgeschäft",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTndLZlF1RjkxdFpyRTJvdzU1d3VQbUZadENuUEV5YjZmYUtKZjd2b3Zaa0xfRlNlYkczRmVIVFY1aHFvanAzRVNEdExWRFEwYWgyTlpNRXBacmJBOXYxS19CQUd1UWxEU0Qwend4R01ub3NxSWxTUkV6dTA5eERSNXdfdjN5YXN5dWhuQy03b1lwLVV1eUx1Y0wzZ0J5NjBobjloYUNTSzNXb0wtNjN6SlA2UFF4VFVLZVpNVG5iUDBwVzg?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-04T10:47:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Prognose für 2027: Wasgau rechnet mit unwägbarem Geschäftsjahr",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmJBbVVGLWtmWjJoRW1QWWYxUGktNzVPWWRtNzhIQmJfSFdndUx1SWQ2Q2luLUd6SHJ0S2lreDI5Q0VUNnEtZVYyZFlDbTVySk1Ka3VuLU9Cb1JfTG9XeFktVmg0SnJPeE50NV9NMUdENzA1X0tHRU03aE1EZEZUeUpvMk1XbndVQjFwbW9pT3hRaWdJdGY4QzJ4YkFXcGVxTEVUS3ViSllXbmVPZUxZQ2p3OW93TFgzNy13c0RWZElOMTdr?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-04T10:00:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Retouren im Onlinehandel: Warum die virtuelle Anprobe jetzt wichtiger wird",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEpoOTlxamhHVE5kSnFMbXBXaURHN2t3RktneU5hUUpFS3puenc0S3EzT1h6bmcyV0ktTW9Ma081ZnBjZXJSUzNZOFNmRUhzUnRVMGhvRmFoN2JObjUtcl9ON2hFeWw1TVBkVDhqckRESVRTRmJIZW9ueF9nWmVsMEJ5cHY1Q2xtTGpCY2VTWjl4N3FCZkJVNERka2ptbTRiTDBwOA?oc=5",
-      "source": "t3n",
-      "source_url": "https://t3n.de",
-      "published": "2026-12-04T09:00:56+00:00",
-      "score": 63,
-      "category": "Logistik",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Nahversorgung: Edeka Südwest experimentiert mit teilautonomen Kleinstandorten",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSUtTeHBYcE04ZXNtdnFjMmlfVVNQWjh4bmpDMlU5TEtma3hCSEtZLWEwY0N2S0ZhR1BzYjZGc1FxblJUQm5DcEp2OTdrLUNzbTVFbE1XcUNLMU5PcVVlaVFfUTFmWXpHdzVzbEtlY3pCSjhTVEQ5Nm1ISkhZaFVmc1NESGFUdXUwRHZySE9XRGp2ek1ObzJId2dfeUhLajZVeEhvQ1ZJU1VOVGZQZldVNkVTX19WSUIwU1g2dk1BLXJaODA2YTdvdlBXY0J6NHNVMlpxMGF3?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-04T07:00:00+00:00",
-      "score": 63,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Konsum in Europa: Umsätze im Einzelhandel steigen stärker als erwartet",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2o0N3dmWjRMb05vVTZZQWxxbERMNGtfVU4xU1NsZTZsYWttb2V2b2xZU0xyeHBoWUtMWmw1MW1rZC1rOXdkR044RE5wT3JjQm1RTkJqT2xqZkdEcG1qcjREQ01BSzFSSklMWDJlbFV0ck1iYU13dUhZUVRSeUctWFZ1eVRlblh4Y2RMYXhpODFfTEpjMnJVNGtSWUpFU3dHUnprZjRCb3AwODItek1MTzFCcDFFQWZ1VmM0UFpoaTZvZms?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-04T10:34:16+00:00",
-      "score": 62,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 12,
-        "Aktualität": 15,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -115,42 +115,42 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-03T15:00:00+00:00",
-      "score": 62,
+      "score": 60,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Schokoladenproduzent: Ritter Sport integriert KI in Prozesse",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVWZZdjUwdDlFWjkxTk5lMjhNc0RQdDl2dUtuZTB3empzWkp2bVROWVRXR3dPQnlHZzlENU1tbUJWUy1zUHB0SG9QX0RhbDM2TGY3WXpoVzlsc3U1NU11ZWNQdWNGQWhTcTVqNjBfOTZ4c2JyTlNDRGotaFBHSkhvSXBDV0FVVVhGS0hoZGdqYTVGeFZpeUtrMV9nbWJ6aXlFS2ptU2M4cU5iakphb1NTUnFOUTdpY0I4SjZQMDhvdWdOREphNm5R?oc=5",
+      "title": "Margarine-Hersteller: Rama-Produzent Flora Food verliert in Deutschland Umsatz",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV2dVcldFem92eUhsaU1qTnFFbDRjb2tOakwyTWk3b1d4NUUzRkg3eU55cEdMNVVJM09HOXYzQ054cFdHTzJVSjU0ZFNVRGV5eVNHcHktSU95anMxNnU5MmN5T2syVWQ2VzlXMUpuVFEzTFpxRTBpLTRyOWU0MTlRR3BDWURWeURncmFwUS1DUVk3Qk10NlFwNm44QW1Wd1B4RjZSYU8xN01tcFI1TWE5c0xJWmdOaHZraGhlRnNHcXN2a1VGUmNlM1lVcDgzekZPU3hETy1jWHJ3Zw?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-03T14:00:00+00:00",
-      "score": 62,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Handelskonzern: Müller macht Heidi Klum zum Parfümerie-Testimonial",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlR3cGtKYlE4YVhpVXVVcHQ1TFFmRWZFVkMtN0JHZi1QM1ozT1FGeHd4RnRHdEFkQUxvVEZYYWM1a3FvbGtqZWdaUjlwdHgxb2tVOUZHcUNMZ0x4RTdLS2dqOHh5ZmF5ZFltOVlJSTZ6dHkxSHdWOG1USVMwZ0p4cGVrcXh3cXVFY044QldmTy10LWg5ZVk4VFlPc2tHbV9RVElJYnltRGlVb1ItbmZCVUlLajR6UEZGcFVmU05Ib04zMFVPZUxmMQ?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-03T13:15:00+00:00",
-      "score": 62,
+      "published": "2026-12-03T15:00:00+00:00",
+      "score": 60,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 13,
+        "Aktualität": 11,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Was Kunden und Händler 2027 erwartet",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2RteGZGNDVVeHloVWg1UnQ5ZWdWa2cyWC1SNWN4ZDI4ZlU0dk11eFhxVUxVbzNZbkY0WWo3ZGFKNlZHb0UtUFZ4eWVhOWxkOE40cVNXY3FqamtVUzFvbTIwOHNyLUV2c2k0RzVPQTdsZWNfZDdQdTFzWXVHLXZYc3NNWlJablA0cHZoRG93MWtabTVmU1puVWNuRlQyVlNlMzd3b1k3dlZUUQ?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-05T08:06:07+00:00",
+      "score": 59,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 16,
+        "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
     }
