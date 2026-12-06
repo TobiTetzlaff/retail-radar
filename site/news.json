@@ -1,21 +1,81 @@
 {
-  "generated_at": "2026-12-05T15:53:18.560118+00:00",
+  "generated_at": "2026-12-06T15:55:03.568301+00:00",
   "window_days": 7,
-  "candidate_count": 167,
+  "candidate_count": 180,
   "errors_count": 0,
   "articles": [
+    {
+      "title": "Pierce will rund 50 Filialen von POLO Motorrad aus der Insolvenz übernehmen",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIbVZsUUItZFNGZVdXMDZLZ1piMHdEa1hHWFJDdmpITHpoSEI1S0wyN0E2X2VqQzk1MVVfZS1wNHQtQmlId0ZnZkdkQTd4V0VoWjZJT2JYdklLZVRQVzlYc3pRcUpOQkEzYjVhLV9zNDhtT0U?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-06T02:26:32+00:00",
+      "score": 68,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
     {
       "title": "Agentic Commerce: So sollen Dots Kunden beim Shoppen helfen",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcDdXaFVIdENaUEpGZEZQZ2stdnRpcDcxMVRFZ01lQV96ODB6MVk2YVFld2tqdFVXR0xTYzVsVlVlUWE3c3BBTGNhMWFpVEJ5cmQ4b3Z5N2xiUm9yR21mM2pvdmlRTDVUMUdlNG5xMnBkTHFRcm1YWUpnRHE0aUJGdkNwV1NBd2hIbERQYzhwRlh3dzdxV19nMmt3T2lXQ1l2eklZUXJ5MV9Eb1l0ZjRRSlhfRnR6aFBSMmFkVFFtWmUtbkk0WEE?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-03T11:12:00+00:00",
-      "score": 65,
+      "score": 63,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 10,
+        "Aktualität": 8,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Zalando: KI und Multi-App-Strategie als Wachstumstreiber",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVlRpUERuMU9ab2tHb1RxZEwtTkxvNjg5OXlpVThqUUFtSmxTbE5GN29JR0hVUzBKaWg4YlRTVGtqZk5VbFVaUl9aaG92QURmZDNVSWdENkF5SDl3QS1aT3dWdFRybGxfMHpoMUg0dUt1ZXJEc1ZpenltLTNUNmNhMFVfRFhuU3RKcmRpNmhUYUxqcjRrZUtTYnJaRm9oRjdwcDJSaFRvZG40Zw?oc=5",
+      "source": "stores+shops",
+      "source_url": "https://www.stores-shops.de",
+      "published": "2026-12-03T08:00:00+00:00",
+      "score": 63,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 8,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Baden-Württemberg: Gesündere Schokolade und bessere Verpackungen: So profitieren Kunden im Supermarkt von der Arbeit des KI-Forschungszentrums",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVjE5dXk1cjIxQTREVzhWcHlLRUFrRV9sSjQ0ME96aG5TMlo1QmVfV1V4R0pteXRqekVyTDlZcG9yZlF2VjNfNVVBb0l0bzVaajFBdXluT29DX1pmQjVSUFlHOV9kYjhJdXBoQVdtUzMzZzFULVFTUVBfM0h1T0duRm5kV2IwUmZKRVp0X3NTclk3Wlh1YjVYcTFzeDZHOExYeUtNaFRKemhiaXotbGJ6Wk83MmJVVmpDUXBLWU9VNk50SVIzemp5UkxLMnh1YXlMdUowX1VkLXhFSUlvZDktN1k0RWdtN19mWEdyTlh2NGZpaXNsY3VQZjRZdkFyVTdUMU11ZDZUNzd2UGFuSWxZMzJqUU9lNnlfV2tLMjJqUXF0dw?oc=5",
+      "source": "tagesschau.de",
+      "source_url": "https://www.tagesschau.de",
+      "published": "2026-12-06T11:58:46+00:00",
+      "score": 62,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 12,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Künstliche Intelligenz: OpenAI und Anthropic beschleunigen Schutz vor Kryptografie-Angriffen",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ194dEgxN1I4X2ZtSkNUUzVhMVdjeWVJbmxQVVd0eWM5Ymg2emZSR2dnMG9iS3BkSVF6WTZFYjF1Mm9lV3labUFIVTRrY2U2SmdkbjlxYUNqaHBzdXlIeWtobmVrSGg5eW9tN2QtaUM5Zkg4OVA3UzNreWRrb1NVMHE5Q3JrSkY4RHBjMWo0TV9OOTFfM3h4anZBUEdjMXJFVlh4b3BRcGE0SU92akpuNGdicmd1SjBPY1BOWEQ4cFZmLUNLMUpKUjM3V2tOOE1HLW5MenFPa19kZw?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-06T08:41:37+00:00",
+      "score": 61,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 12,
+        "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -25,12 +85,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-05T04:21:48+00:00",
-      "score": 62,
+      "score": 60,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 14,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -40,12 +100,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-04T10:47:00+00:00",
-      "score": 61,
+      "score": 59,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -55,12 +115,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-04T10:00:00+00:00",
-      "score": 61,
+      "score": 59,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -70,12 +130,12 @@
       "source": "t3n",
       "source_url": "https://t3n.de",
       "published": "2026-12-04T09:00:56+00:00",
-      "score": 61,
+      "score": 59,
       "category": "Logistik",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -85,72 +145,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-04T07:00:00+00:00",
-      "score": 61,
+      "score": 59,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Kriminalität im Handel: Tesco rollt Meldeplattform aus",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcS1hcnItYUhxZktwcUNEXzVENm8xbU5WRW9YRnpZY0FOcjVyRjVRRmtvTmV6eG9nUWJJRGZweFRrVlBKd1pJa3J5M0RmbGV4ZlU2U3NEbkNDUTFtYkJrbFctd3JEanJNNHFReE9DbWNGODVZaWFSeDFZRjcxQ01TQ1lKRVZqNWQ0NVFqR19kbGloTDJwdG1UOGQ0VjdoMHMyaW9jenMwZ01Fbnk5bENRLUZoQlpBWkJ6RW4zaFR6T3U?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-04T06:00:00+00:00",
-      "score": 61,
-      "category": "E-Commerce",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Eigenmarke Herzstücke: Schokolade von Edeka holt nur kleinen Umsatzanteil",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTDZ5OERfYXBkUmVZZFYybWpWRVFSc1Z3TzhUNVAzbVRmU19zNWwwUjdoQjNUMzJHekpoMFpSYWFaQnF2MjhWYXhpX3E3Ujd1RUVsdlByOHpPM1M2SWw5dl9OR09PaXFVa2cyZFpPZExxYkg2UVpoU2xVSUE2TDNfaTI5M1R2dXYzcUFNcXlBVVNMcnR3c25mbXRyX29GRTdwZ19LN1d2XzR3djFMQlkxQ1RwR2dNbjBKbXRmQVNpQmc4SXhwcnRndlpKcFcxTXBXellMWA?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-03T15:00:00+00:00",
-      "score": 60,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 11,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Margarine-Hersteller: Rama-Produzent Flora Food verliert in Deutschland Umsatz",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV2dVcldFem92eUhsaU1qTnFFbDRjb2tOakwyTWk3b1d4NUUzRkg3eU55cEdMNVVJM09HOXYzQ054cFdHTzJVSjU0ZFNVRGV5eVNHcHktSU95anMxNnU5MmN5T2syVWQ2VzlXMUpuVFEzTFpxRTBpLTRyOWU0MTlRR3BDWURWeURncmFwUS1DUVk3Qk10NlFwNm44QW1Wd1B4RjZSYU8xN01tcFI1TWE5c0xJWmdOaHZraGhlRnNHcXN2a1VGUmNlM1lVcDgzekZPU3hETy1jWHJ3Zw?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-03T15:00:00+00:00",
-      "score": 60,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 11,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Was Kunden und Händler 2027 erwartet",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2RteGZGNDVVeHloVWg1UnQ5ZWdWa2cyWC1SNWN4ZDI4ZlU0dk11eFhxVUxVbzNZbkY0WWo3ZGFKNlZHb0UtUFZ4eWVhOWxkOE40cVNXY3FqamtVUzFvbTIwOHNyLUV2c2k0RzVPQTdsZWNfZDdQdTFzWXVHLXZYc3NNWlJablA0cHZoRG93MWtabTVmU1puVWNuRlQyVlNlMzd3b1k3dlZUUQ?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-05T08:06:07+00:00",
-      "score": 59,
-      "category": "Konsumenten",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 14,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 5
       }
     }
