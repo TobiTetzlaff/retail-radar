@@ -1,157 +1,157 @@
 {
-  "generated_at": "2026-12-06T15:55:03.568301+00:00",
+  "generated_at": "2026-12-07T20:06:38.338202+00:00",
   "window_days": 7,
-  "candidate_count": 180,
+  "candidate_count": 182,
   "errors_count": 0,
   "articles": [
+    {
+      "title": "HDE-Konsumbarometer: Verbraucherlaune trübt sich zum Jahresende ein",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjRDdkt3WDYyODg4ejNnSmdmMFpoeWJla2FaZVJxY0l5Y1U3SWlObzBGeDBiYXJRXzRyUElxcFNiRERKcTJCaXBpN2JwMHdyblBoSHYtRHVkMk41Y3JkUDJwVjFkS0pqZkhJVHRWTk85Y0E0TThpX1NMV3lYVjRoTjhfS041eG03dDZWWHZUSzgzLWhGbnh1QXVyNmUwdWY1YWRpYTZfbExHc0lEbXVnWFhoY1djd3lhcl9NWURyZGxMVVBWU1VhTw?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-07T10:27:00+00:00",
+      "score": 69,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Studie: So steht es um die Markentreue der Verbraucher",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVl9kRmlrbmdkOHlzb0x5UjJKYlNXUmstY3N3WTVhR2t5VUNJRVZqX2tsTGFXcFdreFBMUlV2Um9yei1UMmRMYnhnNTNkaVJLU2hUQ0FyVXJEVHByb3I4aVRtUlJnMHdkRjdyUko2X0paZHpSTHZnTDdUNHFfZ2hGQUxnMkF2Y2RhWG5zczFwWlJtYVJWcEtLdkVBblRmOUdFV0xBUUdwUmhEMnFSbVdGRW8zdGdrZw?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-07T07:00:00+00:00",
+      "score": 69,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "HDE-Konsumbarometer im Dezember: Verbraucherstimmung trübt sich zum Jahresende leicht ein – 2026 bleibt enttäuschend – Handelsverband Deutschland (HDE)",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTmZNLTRuWXZEQ1NhaXFQTDNzZVJoa1pSZ0YwR2hNVTQxaVhDUjAtMFRWSjVwbUZNakJsRHBmckJybGhjczZFdDNlbTlNa2RSUk5qNkM5OE8xRzJ0MjczVE9pVGo3dWFHeXI2UXR3RXNKSFczZFdEZG95UXlOQkp5blUzaUp0OXRsdXQ4SDJJTGt5Nk5sbjl0YzlYbnlrSGR1N2dsWjBLNkMySVdCZHd5TkNucjN1N1ZXRjJKeGZ2a09RLTJEMXl3em44ekhuV2Z2Q3pfMUd6YW5NakhmaldtdHBCZ3hRc2VmYXR1dzhiWnBRQnBYZ0t5cm4wMVRNZFk?oc=5",
+      "source": "Handelsverband Deutschland (HDE)",
+      "source_url": "https://einzelhandel.de",
+      "published": "2026-12-07T06:56:43+00:00",
+      "score": 67,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 18,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Logistik und IT - Nagel-Group verlagert Software in die SAP-Cloud",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU2hKZUpJcm9oU1NSNm81S3YzY0ZXVFI2ZW1kWnd2YndVamVTdUhRQmhSakJ2ZnkyVk5KMUZTeXNkMjllc2xkbGZTMlN2ZnBTWWs1cjduUVNDcnh6S3hrTnpMbkhjVllWczVHaXVuVl96b2pDZlNlNUpxdC1mVTBxdlg2ZkcxYllSY3R5em91RWdyRUxpMDdRWW1sSjBrTHE3ekI2bzdGQ053VDBMSVBIOExzbnlXT211Zi00YjY4clRVbzIxSVFGelJOci03VmY5Zl94VmxR?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-07T14:41:00+00:00",
+      "score": 66,
+      "category": "Logistik",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 16,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "HDE-Konsumbarometer - Verbraucherstimmung sinkt zum Jahresende 2026 unter Vorjahresniveau",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOenRlT3d5bnRMUHVISlYtUHBYTndDQWhMWTI1Y1JoaGlxRktUMDNsNUV0MklkNnhjb25TbHRubkdwdzk4eFgwcV9HbmpaMWdkdGc2VFNrdjNFRUM1X3JuOUpWZGtwdXJONDJvQ08xUks1RExGTlFsaTdsdzNJZXk5SzNDbUxwR2FrZmpxdEg0NndCYkZKR0RZZk10MTQ1NV95emZUaG9QT0NoSTJBc2N4dUdPSFFlUlBjN2JvaVRSOXVMY3duTkRNazgwNkJjQVVQSFVMU2xySEI1cmc?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-07T12:57:00+00:00",
+      "score": 65,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 16,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Signet Jewelers: Online schlägt Filialen, Umsatz sinkt um 3,3%",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0pMR3N5T2hBTk1BNmVjZ0VNekFCZExUai1FVGh3MHM1cUF0TGxZM0RmcFlaMHBFay1pMjU4QVdWOG45Q0ZqSllqdlhtRnBNbFl5UG9fN2tINkFOQ1NJbE1GQ21wVy1XU01qVXdMdF9vY0hmU1FPOWF6NkVUNksySUM2ZWtpUXVPRFR1eWRYOA?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-07T06:09:15+00:00",
+      "score": 65,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 16,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
     {
       "title": "Pierce will rund 50 Filialen von POLO Motorrad aus der Insolvenz übernehmen",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIbVZsUUItZFNGZVdXMDZLZ1piMHdEa1hHWFJDdmpITHpoSEI1S0wyN0E2X2VqQzk1MVVfZS1wNHQtQmlId0ZnZkdkQTd4V0VoWjZJT2JYdklLZVRQVzlYc3pRcUpOQkEzYjVhLV9zNDhtT0U?oc=5",
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-06T02:26:32+00:00",
-      "score": 68,
+      "score": 65,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 14,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Agentic Commerce: So sollen Dots Kunden beim Shoppen helfen",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcDdXaFVIdENaUEpGZEZQZ2stdnRpcDcxMVRFZ01lQV96ODB6MVk2YVFld2tqdFVXR0xTYzVsVlVlUWE3c3BBTGNhMWFpVEJ5cmQ4b3Z5N2xiUm9yR21mM2pvdmlRTDVUMUdlNG5xMnBkTHFRcm1YWUpnRHE0aUJGdkNwV1NBd2hIbERQYzhwRlh3dzdxV19nMmt3T2lXQ1l2eklZUXJ5MV9Eb1l0ZjRRSlhfRnR6aFBSMmFkVFFtWmUtbkk0WEE?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-03T11:12:00+00:00",
-      "score": 63,
+      "title": "Agentic AI in der Cyberabwehr: kontrolliert starten, wirtschaftlich skalieren",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN0FacEVsSXI1U3o0T1hiaUY3UFJfQ1NBd2NBUmJueWgwZlNQY29USHFscHZ2b3ZFcS05ZHlxOWhBQnJvR2xidXV4c2lOeXRjZVZRYUNfSVNjNHVXeUp4a1o0OTc2NEJOSW9zaU91Zi1hSVlKdWFoQzhNQkN5VGdTdlg2N0w0TWJBX3V2ck5ETVhDLUFWM25paXpmYWMtSUpfczc1eDZGTENVNGVNSmhNYTJseUl4N0tNb090bVgzbUxNSjJQNGU0ZTk2S1RPVThGRVBQanpHamtVeUpv?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://how-to-business.handelsblatt.com",
+      "published": "2026-12-07T16:36:57+00:00",
+      "score": 64,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 8,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Zalando: KI und Multi-App-Strategie als Wachstumstreiber",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVlRpUERuMU9ab2tHb1RxZEwtTkxvNjg5OXlpVThqUUFtSmxTbE5GN29JR0hVUzBKaWg4YlRTVGtqZk5VbFVaUl9aaG92QURmZDNVSWdENkF5SDl3QS1aT3dWdFRybGxfMHpoMUg0dUt1ZXJEc1ZpenltLTNUNmNhMFVfRFhuU3RKcmRpNmhUYUxqcjRrZUtTYnJaRm9oRjdwcDJSaFRvZG40Zw?oc=5",
-      "source": "stores+shops",
-      "source_url": "https://www.stores-shops.de",
-      "published": "2026-12-03T08:00:00+00:00",
-      "score": 63,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 8,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Baden-Württemberg: Gesündere Schokolade und bessere Verpackungen: So profitieren Kunden im Supermarkt von der Arbeit des KI-Forschungszentrums",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVjE5dXk1cjIxQTREVzhWcHlLRUFrRV9sSjQ0ME96aG5TMlo1QmVfV1V4R0pteXRqekVyTDlZcG9yZlF2VjNfNVVBb0l0bzVaajFBdXluT29DX1pmQjVSUFlHOV9kYjhJdXBoQVdtUzMzZzFULVFTUVBfM0h1T0duRm5kV2IwUmZKRVp0X3NTclk3Wlh1YjVYcTFzeDZHOExYeUtNaFRKemhiaXotbGJ6Wk83MmJVVmpDUXBLWU9VNk50SVIzemp5UkxLMnh1YXlMdUowX1VkLXhFSUlvZDktN1k0RWdtN19mWEdyTlh2NGZpaXNsY3VQZjRZdkFyVTdUMU11ZDZUNzd2UGFuSWxZMzJqUU9lNnlfV2tLMjJqUXF0dw?oc=5",
-      "source": "tagesschau.de",
-      "source_url": "https://www.tagesschau.de",
-      "published": "2026-12-06T11:58:46+00:00",
-      "score": 62,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 12,
+        "Quelle": 14,
         "Aktualität": 15,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Künstliche Intelligenz: OpenAI und Anthropic beschleunigen Schutz vor Kryptografie-Angriffen",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ194dEgxN1I4X2ZtSkNUUzVhMVdjeWVJbmxQVVd0eWM5Ymg2emZSR2dnMG9iS3BkSVF6WTZFYjF1Mm9lV3labUFIVTRrY2U2SmdkbjlxYUNqaHBzdXlIeWtobmVrSGg5eW9tN2QtaUM5Zkg4OVA3UzNreWRrb1NVMHE5Q3JrSkY4RHBjMWo0TV9OOTFfM3h4anZBUEdjMXJFVlh4b3BRcGE0SU92akpuNGdicmd1SjBPY1BOWEQ4cFZmLUNLMUpKUjM3V2tOOE1HLW5MenFPa19kZw?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-06T08:41:37+00:00",
-      "score": 61,
-      "category": "KI & Technologie",
+      "title": "Nährwertkennzeichnung: Verbraucher verstehen Nutri-Score oft falsch",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQnJTVVVEbW5sRksyOXFDWEJITUp6UFdVN3Jha1J5S1ItZ1IzUFIxWTJqekI4c3ZHS1NIY0RlMVJ0Nk1mSWprUVdoaHgyeXBYRjNiYjI3cE93WWd2LXFYUmtJT1dxcGV4VWhlU3ZVZXRCM3Z1bmhBRm1QZllvZ2ZHOU8xZ0ZpdmRnb0hZcUFOQ2FVcm5wOTVUd1B0bHN2am5UQng5NF8yRjhIbTdSS2VUTllFV0phSVRzNW5XSDRrZGNXNUhaLUVkNEpRU1Q?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-07T14:43:59+00:00",
+      "score": 64,
+      "category": "Konsumenten",
       "score_detail": {
-        "Thema": 30,
-        "Quelle": 12,
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Auprotec-Insolvenz: 2,5 Mio. eBay-Verkäufe, Shops online",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmltZXhzbWc5dS13Ui1GVFpkUGgtSnpra2ZNSjZVQVZnTTdNZURRNHRadzhqbnozTEl2eDVEVUNuUmtfRWRGUUV3bmFrQzdPRURxVDZybzdoRHlROFIxdU9QTmRUT0E2c0FFbFJUUDdBMWdEMnp6WVctRkt3dWlPRFZIRW5yeVREQmxHU25tWk1KNFRldlE?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-07T06:12:00+00:00",
+      "score": 64,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 16,
         "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Onlinehändler Auprotec beantragt Insolvenz – Angebote sind weiter online",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81aXMyRi1vdmdTWnZIZnFtenJXR3YxX1AtTDU0WkhCQ0dqODhlR3kxNlBvUGF1Mll4MnlZTUZpWEtkcGFCMzIzMmJibUV0M0cySFFSTzhBOTdnX1lIdWRRdk9RbF80S25UaW9rVw?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-05T04:21:48+00:00",
-      "score": 60,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Ifo-Umfrage: Einzelhandel erwartet wenig vom Weihnachtsgeschäft",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTndLZlF1RjkxdFpyRTJvdzU1d3VQbUZadENuUEV5YjZmYUtKZjd2b3Zaa0xfRlNlYkczRmVIVFY1aHFvanAzRVNEdExWRFEwYWgyTlpNRXBacmJBOXYxS19CQUd1UWxEU0Qwend4R01ub3NxSWxTUkV6dTA5eERSNXdfdjN5YXN5dWhuQy03b1lwLVV1eUx1Y0wzZ0J5NjBobjloYUNTSzNXb0wtNjN6SlA2UFF4VFVLZVpNVG5iUDBwVzg?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-04T10:47:00+00:00",
-      "score": 59,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Prognose für 2027: Wasgau rechnet mit unwägbarem Geschäftsjahr",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmJBbVVGLWtmWjJoRW1QWWYxUGktNzVPWWRtNzhIQmJfSFdndUx1SWQ2Q2luLUd6SHJ0S2lreDI5Q0VUNnEtZVYyZFlDbTVySk1Ka3VuLU9Cb1JfTG9XeFktVmg0SnJPeE50NV9NMUdENzA1X0tHRU03aE1EZEZUeUpvMk1XbndVQjFwbW9pT3hRaWdJdGY4QzJ4YkFXcGVxTEVUS3ViSllXbmVPZUxZQ2p3OW93TFgzNy13c0RWZElOMTdr?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-04T10:00:00+00:00",
-      "score": 59,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Retouren im Onlinehandel: Warum die virtuelle Anprobe jetzt wichtiger wird",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdEpoOTlxamhHVE5kSnFMbXBXaURHN2t3RktneU5hUUpFS3puenc0S3EzT1h6bmcyV0ktTW9Ma081ZnBjZXJSUzNZOFNmRUhzUnRVMGhvRmFoN2JObjUtcl9ON2hFeWw1TVBkVDhqckRESVRTRmJIZW9ueF9nWmVsMEJ5cHY1Q2xtTGpCY2VTWjl4N3FCZkJVNERka2ptbTRiTDBwOA?oc=5",
-      "source": "t3n",
-      "source_url": "https://t3n.de",
-      "published": "2026-12-04T09:00:56+00:00",
-      "score": 59,
-      "category": "Logistik",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Nahversorgung: Edeka Südwest experimentiert mit teilautonomen Kleinstandorten",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSUtTeHBYcE04ZXNtdnFjMmlfVVNQWjh4bmpDMlU5TEtma3hCSEtZLWEwY0N2S0ZhR1BzYjZGc1FxblJUQm5DcEp2OTdrLUNzbTVFbE1XcUNLMU5PcVVlaVFfUTFmWXpHdzVzbEtlY3pCSjhTVEQ5Nm1ISkhZaFVmc1NESGFUdXUwRHZySE9XRGp2ek1ObzJId2dfeUhLajZVeEhvQ1ZJU1VOVGZQZldVNkVTX19WSUIwU1g2dk1BLXJaODA2YTdvdlBXY0J6NHNVMlpxMGF3?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-04T07:00:00+00:00",
-      "score": 59,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 5
       }
     }
   ]
