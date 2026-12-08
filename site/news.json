@@ -1,21 +1,51 @@
 {
-  "generated_at": "2026-12-07T20:06:38.338202+00:00",
+  "generated_at": "2026-12-08T18:57:56.694773+00:00",
   "window_days": 7,
-  "candidate_count": 182,
+  "candidate_count": 168,
   "errors_count": 0,
   "articles": [
+    {
+      "title": "Firmenpleiten: Mehr als 26.000 Firmen melden Insolvenz an",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2loN0E2bndBMkFHTlFiZmpYSGhDUmNSTmxqOHlJY0ZhbUVINjFhdDZCeEZSTFhCSWZvSDZnQ2xvbHoybXNZY0hKcHhCdjdkRjMtZFVIaHBycC1NMUxGd2ZOSjMzUHVsN2lCQTNPSnlhSVpDWWRfVl9tSTItTzNIUGRUX0pOWC1Od1Q3ZVFzUnNWa2EtV2t0MUZkWDUtQzI3REU0VE11REJqTnhCeFVGeTJYWW05SjIwYy1pNWdR?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-08T14:08:39+00:00",
+      "score": 69,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Wettbewerbsrecht: KI-Agenten können Onlinehandel gefährlich werden",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYlBPZ25udmZwQ0p5ZENJSHJBSVVvZy1FOWUzbjE2U0Rsa2FFZkx2TER0QjNTYVlNbV9iRTF5MjZsalZadEdmUWQ3RV9ZSW1hZ0dpZHVlVnBZdVRLOEdONGxnNEowMmVHNDl3TG5lbjRrSFh4YzU5a0EtVHJNd2J3eXlKVXNnU1FGSVFlZlFjaW1DZEhFY3dNSFZxYnhsZXBia1IyUDN0NG8zeUp5RF9kbHN6RDA4VzMwb1VESm1FYVhiZTVxUDM4ald3?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-08T12:22:00+00:00",
+      "score": 69,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
     {
       "title": "HDE-Konsumbarometer: Verbraucherlaune trübt sich zum Jahresende ein",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjRDdkt3WDYyODg4ejNnSmdmMFpoeWJla2FaZVJxY0l5Y1U3SWlObzBGeDBiYXJRXzRyUElxcFNiRERKcTJCaXBpN2JwMHdyblBoSHYtRHVkMk41Y3JkUDJwVjFkS0pqZkhJVHRWTk85Y0E0TThpX1NMV3lYVjRoTjhfS041eG03dDZWWHZUSzgzLWhGbnh1QXVyNmUwdWY1YWRpYTZfbExHc0lEbXVnWFhoY1djd3lhcl9NWURyZGxMVVBWU1VhTw?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-07T10:27:00+00:00",
-      "score": 69,
+      "score": 67,
       "category": "Konsumenten",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -25,12 +55,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-07T07:00:00+00:00",
-      "score": 69,
+      "score": 67,
       "category": "Konsumenten",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -40,11 +70,56 @@
       "source": "Handelsverband Deutschland (HDE)",
       "source_url": "https://einzelhandel.de",
       "published": "2026-12-07T06:56:43+00:00",
-      "score": 67,
+      "score": 65,
       "category": "Konsumenten",
       "score_detail": {
         "Thema": 30,
         "Quelle": 18,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Übernahme - VDK Group übernimmt Kältetechnik-Spezialisten RS Kälte-Klima",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUGpmV1FGaUgwMGxkV3lodjJMa1Z6WnVQc1ZFa3M4QjVxd3U0dzRFQ09ObkhZNVp5SnZ6T2h0bTlzbTFsdWN3TjNoNzNncEZYSlVLdFB4SVpsMU50SDJuMENZSkczckJzZlE4M1RJZ1BubjN6WG0tNUQzRnlRUVVObkhBV0RSU0F0QmU0SVhFVlJlVzJKOFd3ZWdyU1ZtZFRfZmxpdUM5VmZ3TlVLM01UVWpSYlBONmcwSUNPcXZUYmI3dkMtVVhBdC1TaU9hem5iZW5KOVVqbFRkOHotR3RFXzVkYWg?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-08T08:55:00+00:00",
+      "score": 64,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 16,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Bauhaus automatisiert Wareneingang im Zentrallager",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3NqTXhGTk8zc0JUbGNXVDl4LTB0WnFHVTNaS3JaM0FRYVBLZWZ4cGo0ejljTGtMNnB4MDlfU0stWEtvWENYLVN4dFpLUC04WS1hSllTSnZEeTQxNlhjX0ROUzlPWXlkMjJJVmNiSFMyalhzV05CMlVtRFY4R08tTTJSOHJPWUR5MWhXQk4yUVBHSXZRa1prYUtPQU5WLU1ZRnc0SGJn?oc=5",
+      "source": "stores+shops",
+      "source_url": "https://www.stores-shops.de",
+      "published": "2026-12-08T12:26:35+00:00",
+      "score": 63,
+      "category": "Logistik",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Statistisches Bundesamt: Konsumgüterindustrie produziert weniger",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbUNVU3hyOWxtSUM1Um9DS01GQk9UTEYzNURjbllPcHlPNGg4TDZMRC16bzZ4NlJrZG55TzlqaGhHVVBkdWxNb3FBUGlmbHFEMUlYWlNmN3FUVnRsQVRKck51UEtLYmF1RTM1TXBJU2VTZDd1Z0lnYTRWRVhjbTNhb2I2Tmg2Sk5KNndkSlo4MV9PemxxejYzZVNuNTFXM0hUYVVYcUctMW5ZZTg1NUFXN2x5dS0wSHFGN3ZnU2M4Zy0wcS1IUlVVSA?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-08T09:40:00+00:00",
+      "score": 63,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
         "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
@@ -55,12 +130,12 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-07T14:41:00+00:00",
-      "score": 66,
+      "score": 63,
       "category": "Logistik",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 15,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -70,88 +145,13 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-07T12:57:00+00:00",
-      "score": 65,
+      "score": 63,
       "category": "Konsumenten",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Signet Jewelers: Online schlägt Filialen, Umsatz sinkt um 3,3%",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0pMR3N5T2hBTk1BNmVjZ0VNekFCZExUai1FVGh3MHM1cUF0TGxZM0RmcFlaMHBFay1pMjU4QVdWOG45Q0ZqSllqdlhtRnBNbFl5UG9fN2tINkFOQ1NJbE1GQ21wVy1XU01qVXdMdF9vY0hmU1FPOWF6NkVUNksySUM2ZWtpUXVPRFR1eWRYOA?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-07T06:09:15+00:00",
-      "score": 65,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Pierce will rund 50 Filialen von POLO Motorrad aus der Insolvenz übernehmen",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIbVZsUUItZFNGZVdXMDZLZ1piMHdEa1hHWFJDdmpITHpoSEI1S0wyN0E2X2VqQzk1MVVfZS1wNHQtQmlId0ZnZkdkQTd4V0VoWjZJT2JYdklLZVRQVzlYc3pRcUpOQkEzYjVhLV9zNDhtT0U?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-06T02:26:32+00:00",
-      "score": 65,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 11,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Agentic AI in der Cyberabwehr: kontrolliert starten, wirtschaftlich skalieren",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN0FacEVsSXI1U3o0T1hiaUY3UFJfQ1NBd2NBUmJueWgwZlNQY29USHFscHZ2b3ZFcS05ZHlxOWhBQnJvR2xidXV4c2lOeXRjZVZRYUNfSVNjNHVXeUp4a1o0OTc2NEJOSW9zaU91Zi1hSVlKdWFoQzhNQkN5VGdTdlg2N0w0TWJBX3V2ck5ETVhDLUFWM25paXpmYWMtSUpfczc1eDZGTENVNGVNSmhNYTJseUl4N0tNb090bVgzbUxNSjJQNGU0ZTk2S1RPVThGRVBQanpHamtVeUpv?oc=5",
-      "source": "Handelsblatt",
-      "source_url": "https://how-to-business.handelsblatt.com",
-      "published": "2026-12-07T16:36:57+00:00",
-      "score": 64,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Nährwertkennzeichnung: Verbraucher verstehen Nutri-Score oft falsch",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQnJTVVVEbW5sRksyOXFDWEJITUp6UFdVN3Jha1J5S1ItZ1IzUFIxWTJqekI4c3ZHS1NIY0RlMVJ0Nk1mSWprUVdoaHgyeXBYRjNiYjI3cE93WWd2LXFYUmtJT1dxcGV4VWhlU3ZVZXRCM3Z1bmhBRm1QZllvZ2ZHOU8xZ0ZpdmRnb0hZcUFOQ2FVcm5wOTVUd1B0bHN2am5UQng5NF8yRjhIbTdSS2VUTllFV0phSVRzNW5XSDRrZGNXNUhaLUVkNEpRU1Q?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-07T14:43:59+00:00",
-      "score": 64,
-      "category": "Konsumenten",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Auprotec-Insolvenz: 2,5 Mio. eBay-Verkäufe, Shops online",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmltZXhzbWc5dS13Ui1GVFpkUGgtSnpra2ZNSjZVQVZnTTdNZURRNHRadzhqbnozTEl2eDVEVUNuUmtfRWRGUUV3bmFrQzdPRURxVDZybzdoRHlROFIxdU9QTmRUT0E2c0FFbFJUUDdBMWdEMnp6WVctRkt3dWlPRFZIRW5yeVREQmxHU25tWk1KNFRldlE?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-07T06:12:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 10
       }
     }
   ]
