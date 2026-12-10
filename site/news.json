@@ -1,62 +1,32 @@
 {
-  "generated_at": "2026-12-09T21:34:47.272497+00:00",
+  "generated_at": "2026-12-10T23:24:40.629267+00:00",
   "window_days": 7,
-  "candidate_count": 166,
+  "candidate_count": 173,
   "errors_count": 0,
   "articles": [
+    {
+      "title": "KI-Empfehlungen im Onlinehandel: Wo Kunden Personalisierung als aufdringlich empfinden",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1kxc2xiYWxyakFJaXZHQVowaTFzT29rREhkb2JvNlZoZW5NMURfUnBSX2xiTG0zSWRIamNpcE1rUy1tazF2c0lZLWlYbDVXWjFZRTEzZVg3MkRFeGpETGJQQVpSNVlWQWRQN2RuUzZCekg0a3VTa2FwQmdCZnNYNzEyX3lXTTUtM2NrS2JyczZDNzdPNG1HaVhCMXNCVWpaTWNRcHFmWE1hZ0o0T3R4ekJlNVZWVmZxcVE?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-10T13:47:17+00:00",
+      "score": 71,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 36,
+        "Quelle": 16,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
     {
       "title": "Multi-Temperaturzonen-Lager: Nagel-Group schafft mehr Kapazitäten für Tiefkühllogistik",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObFE4VUxYV0ZoWE40aVFIOXZidmVKc085SGZpbUdNLWxodUk5eWNHQUs3Q1lMSlpBUDFpWDk4dXdfa21vY3J1SWpZYl80RFBqNnZqTHc1aGFfblQyYzZGWkQ0YkJpWXFJaXdBSUdXRjhnV3dlVUNRLW56NnRsdXZVNDJfX0NBSXUtM3VacEtzWkhHSUVCLWZuYzFhbU9RNG85SlNSR1pEM2JaYlBEQVIxSGF5VlE2YzBldThHTUlGQnFYMU5PNVRmZF9ONFk0TUVPcWFHdXNWMnEta1BaaU1ZX3l4eFB4OUxGemRGa2ln?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-09T15:00:00+00:00",
-      "score": 69,
+      "score": 67,
       "category": "Logistik",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Kaufhauskonzern: Insolvenzverwalter von Galeria mit Verkaufsprozess zufrieden",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWExCa2duMGZ0cDVPaHM2MUczTTVlbl9pQkJselk2ZGNVU2JFZ1pOaTM5YWg1RmhBR09URUdkUEdFMVl6NFNIcXZ4aEI5dVlXd295Nm1ZQWxVSzN4WTFOU2Vib1BValVMc25SVGcydy1IWjNMeTA1WXpoeDRRVmRCdHV5S1FURHBLdUtFR1Q1ak1UQzBsRnRLRlRUdjdkeGNRcDFBM0I3c3A0LVZjVFU0RVdTOEtDRThHVmpIMXR4V2RhdlVsTzRUR0FUZHVNOWItMHNodQ?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-09T14:03:00+00:00",
-      "score": 68,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Ströer vor Übernahme: Finanzinvestoren bewerten Konzern mit 2,5 Milliarden Euro",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLSTdfazFBd05MREdhbDE2Y0RSTmE1RjNHM2dEazFHRkJpTWhfYzFuOGRhcEtFY0J6T1BOeXNnTFFaNnV4blNXQkpYYWlPLWNPdzI4VHkwamhjaDYzOVNJWlVCT3JUaTdwZnE1eVhzc2g5TlUwZk01Wlh4TGdOQQ?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-09T13:57:00+00:00",
-      "score": 67,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 15
-      }
-    },
-    {
-      "title": "Wettbewerbsrecht: KI-Agenten können Onlinehandel gefährlich werden",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYlBPZ25udmZwQ0p5ZENJSHJBSVVvZy1FOWUzbjE2U0Rsa2FFZkx2TER0QjNTYVlNbV9iRTF5MjZsalZadEdmUWQ3RV9ZSW1hZ0dpZHVlVnBZdVRLOEdONGxnNEowMmVHNDl3TG5lbjRrSFh4YzU5a0EtVHJNd2J3eXlKVXNnU1FGSVFlZlFjaW1DZEhFY3dNSFZxYnhsZXBia1IyUDN0NG8zeUp5RF9kbHN6RDA4VzMwb1VESm1FYVhiZTVxUDM4ald3?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-08T12:22:00+00:00",
-      "score": 67,
-      "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
@@ -65,11 +35,26 @@
       }
     },
     {
-      "title": "Firmenpleiten: Mehr als 26.000 Firmen melden Insolvenz an",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2loN0E2bndBMkFHTlFiZmpYSGhDUmNSTmxqOHlJY0ZhbUVINjFhdDZCeEZSTFhCSWZvSDZnQ2xvbHoybXNZY0hKcHhCdjdkRjMtZFVIaHBycC1NMUxGd2ZOSjMzUHVsN2lCQTNPSnlhSVpDWWRfVl9tSTItTzNIUGRUX0pOWC1Od1Q3ZVFzUnNWa2EtV2t0MUZkWDUtQzI3REU0VE11REJqTnhCeFVGeTJYWW05SjIwYy1pNWdR?oc=5",
+      "title": "Galeria-Insolvenzverwalter Frank Kebekus plant aktuell mit nur noch 45 Filialen",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMloxR09xQkpNd2FXckRsTWVTdHNmdXJ2TUNmU2dwN0ZQdUEwUGtpY3JjWXBzM0FWcHNXS0NTdzI4bTREaU9hY1lfTWw0U3J3MVQzLUdhMTdjcXNpemtob05ESUN3cThKTUVNTVotYVdOVU1vSGhuRzl1dV9WLUhma1VrRlBUV0p3NkZsOU5vVmVoMUFCa3R2eGkzNWtIcUhOTF9pZHpVamxpTlNHSnQ1M25qangxbkVMQkxhbUNicUdxbUI2SW9iWUFDOTZwUQ?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-10T12:45:00+00:00",
+      "score": 66,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 12,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Kaufhauskonzern: Insolvenzverwalter von Galeria mit Verkaufsprozess zufrieden",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWExCa2duMGZ0cDVPaHM2MUczTTVlbl9pQkJselk2ZGNVU2JFZ1pOaTM5YWg1RmhBR09URUdkUEdFMVl6NFNIcXZ4aEI5dVlXd295Nm1ZQWxVSzN4WTFOU2Vib1BValVMc25SVGcydy1IWjNMeTA1WXpoeDRRVmRCdHV5S1FURHBLdUtFR1Q1ak1UQzBsRnRLRlRUdjdkeGNRcDFBM0I3c3A0LVZjVFU0RVdTOEtDRThHVmpIMXR4V2RhdlVsTzRUR0FUZHVNOWItMHNodQ?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-08T12:51:00+00:00",
+      "published": "2026-12-09T14:03:00+00:00",
       "score": 66,
       "category": "Handelsstrategie",
       "score_detail": {
@@ -80,28 +65,28 @@
       }
     },
     {
-      "title": "Ikea-Filialen: 25 Häuser werden mit Made4net zu Versandlagern",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2ozQ21CVGtTMkkxSm9HWWxJNTBpV29VVndvWDZBZ2ZvV1VVaXRYWHFrVThXZnk5bXQ1NVVoMTdMbzYwTkZaYVRYaVNVbmNpTzNQZUtXOTVWWnY0VjlpR1gxMVczZ2dpRm9tbjdFZ1VvM3FQZXpjOUVLZDVHNE9FWURJTXJOemliU2J3VUJZOA?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-09T06:10:22+00:00",
+      "title": "Ströer vor Übernahme: Finanzinvestoren bewerten Konzern mit 2,5 Milliarden Euro",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLSTdfazFBd05MREdhbDE2Y0RSTmE1RjNHM2dEazFHRkJpTWhfYzFuOGRhcEtFY0J6T1BOeXNnTFFaNnV4blNXQkpYYWlPLWNPdzI4VHkwamhjaDYzOVNJWlVCT3JUaTdwZnE1eVhzc2g5TlUwZk01Wlh4TGdOQQ?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-09T13:57:00+00:00",
       "score": 65,
       "category": "Handelsstrategie",
       "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 15
       }
     },
     {
-      "title": "HDE-Konsumbarometer: Verbraucherlaune trübt sich zum Jahresende ein",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWjRDdkt3WDYyODg4ejNnSmdmMFpoeWJla2FaZVJxY0l5Y1U3SWlObzBGeDBiYXJRXzRyUElxcFNiRERKcTJCaXBpN2JwMHdyblBoSHYtRHVkMk41Y3JkUDJwVjFkS0pqZkhJVHRWTk85Y0E0TThpX1NMV3lYVjRoTjhfS041eG03dDZWWHZUSzgzLWhGbnh1QXVyNmUwdWY1YWRpYTZfbExHc0lEbXVnWFhoY1djd3lhcl9NWURyZGxMVVBWU1VhTw?oc=5",
+      "title": "Wettbewerbsrecht: KI-Agenten können Onlinehandel gefährlich werden",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYlBPZ25udmZwQ0p5ZENJSHJBSVVvZy1FOWUzbjE2U0Rsa2FFZkx2TER0QjNTYVlNbV9iRTF5MjZsalZadEdmUWQ3RV9ZSW1hZ0dpZHVlVnBZdVRLOEdONGxnNEowMmVHNDl3TG5lbjRrSFh4YzU5a0EtVHJNd2J3eXlKVXNnU1FGSVFlZlFjaW1DZEhFY3dNSFZxYnhsZXBia1IyUDN0NG8zeUp5RF9kbHN6RDA4VzMwb1VESm1FYVhiZTVxUDM4ald3?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-07T10:27:00+00:00",
+      "published": "2026-12-08T12:22:00+00:00",
       "score": 65,
-      "category": "Konsumenten",
+      "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
@@ -110,11 +95,11 @@
       }
     },
     {
-      "title": "Firmeninsolvenzen 2026: 26.200 Pleiten, höchster Stand seit 2012",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlRxWGtyNWd0Nkh1RWNPNklmSnNkLWw0dno1UlRyc19Ta3Rvb2F6QW9LaGk2XzM5ZjNWX0VyNlFhd2xLRkcxRlVha0dBRldfenlLZE02cjNwd05rNngyTjBmc05Wb0RIcHV2Z0doX01VOEo4d05ZTEw0SUlpaDNuRktHUjQ3VklVaEhkYmpQejJkd3hWOWc?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-09T06:10:22+00:00",
+      "title": "Non-Food-Discounter - Gläubiger stimmen Insolvenzplan für Mäc Geiz zu",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN2pYOFdnOGNIcmRVOXVVYXpDVnNvZ0paM2ktUUEtYzZGSUFfU29mUWJIWl9hWUpQaTFaOV9wNF9NVk9oazZWeDFOQUJMdjREVGFpLTNFSms5TmhWOTJ0WE04T3dONmQ5eURQWmJhYlotd25IOHAwY3hfQXFjdWVPaWlrdFFVcjh2d3lNd25jWS0ydW5LZnlQdmFMUkp5M1pPRzdISTdUYXFfREFNMDdhWnBwa0FlM2ZNS3ZmS2w3UWdkQkNXZnU2THo3cE1aWkVRN2dzMkN5WmMybzBGcFR3?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-10T15:50:00+00:00",
       "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
@@ -125,28 +110,43 @@
       }
     },
     {
-      "title": "Studie: So steht es um die Markentreue der Verbraucher",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVl9kRmlrbmdkOHlzb0x5UjJKYlNXUmstY3N3WTVhR2t5VUNJRVZqX2tsTGFXcFdreFBMUlV2Um9yei1UMmRMYnhnNTNkaVJLU2hUQ0FyVXJEVHByb3I4aVRtUlJnMHdkRjdyUko2X0paZHpSTHZnTDdUNHFfZ2hGQUxnMkF2Y2RhWG5zczFwWlJtYVJWcEtLdkVBblRmOUdFV0xBUUdwUmhEMnFSbVdGRW8zdGdrZw?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-07T07:00:00+00:00",
+      "title": "Pan-EU: Amazon-Umlagerungen lösen Umsatzsteuerpflichten aus",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0FYT1ZxSE0xck9kQzFlXzl5bHJSX2k3encwRWh2OC10ekotbmZqa2lQb1lhLThCTE82clFMdFlUMWc1QlRnRElaT3ZYdGY0ZGRTRW9CZ3VwUWhKS1VNb01ZVTMxbncyTFFXNS1tM1dZMlZOclcycGlzdTJfZkJ6aUtURTIxMGE2ZWhaYUNBQUFkS1RuRFpaZVdJdGF3cEE?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-10T06:11:06+00:00",
       "score": 64,
-      "category": "Konsumenten",
+      "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 9,
+        "Quelle": 16,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Baustart: Nagel-Group schafft mehr Kapazitäten für Tiefkühllogistik",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2NpdGdxdWV2LWlTU05hQk5UMW1YUF9aNGVrQm9SejNDOFFLNmxid3ZkdUFiQ2JkT0VKb1Y1aTBCTVpySWs2c2lnaFozXzZmLUZYWGhHMWhPTGhRc1dhWlVfWGI5TGFJWkJub0FKY1Zqb2U1X0VKVXJsOUhvTTJQMDRxT29pVHNrME5qdWhOOF9JX0VXdTRoa3FLdkVLMEZGRG9qeFVNckt5dUtXd1lEeHN2UGJWUElUTFBzVjFCYU5ZcG5fX0JyZmlRWV9fNUlOeVBmSA?oc=5",
+      "title": "Firmenpleiten: Mehr als 26.000 Firmen melden Insolvenz an",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2loN0E2bndBMkFHTlFiZmpYSGhDUmNSTmxqOHlJY0ZhbUVINjFhdDZCeEZSTFhCSWZvSDZnQ2xvbHoybXNZY0hKcHhCdjdkRjMtZFVIaHBycC1NMUxGd2ZOSjMzUHVsN2lCQTNPSnlhSVpDWWRfVl9tSTItTzNIUGRUX0pOWC1Od1Q3ZVFzUnNWa2EtV2t0MUZkWDUtQzI3REU0VE11REJqTnhCeFVGeTJYWW05SjIwYy1pNWdR?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-09T15:00:00+00:00",
+      "published": "2026-12-08T12:51:00+00:00",
+      "score": 64,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 10,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Recruiting: Aldi Nord bei KI-Einsatz nicht transparent",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV3gySVdjUXNnMlc2cG5yZ2pXTHBuVThHX0lFX1FCZ2tZOEp1UTNCYXlzNzNyd3E5YklJVTl5RXdBbFg4a1c1NTg4dzZUZllsNDZ1Mlc4UW1tMnRaZTlXeGNvcjdRWUMzR2pGa1p5b1NTN2t1SEdZWGtrakMwNGJNTXYyVFBtQjMyTDZuWlh0T1RtNTBVcHl1TmhlZWFxNTZyU2s3LWZwaGxTRVk?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-10T15:00:00+00:00",
       "score": 63,
-      "category": "Logistik",
+      "category": "KI & Technologie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
