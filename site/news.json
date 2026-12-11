@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T23:24:40.629267+00:00",
+  "generated_at": "2026-12-11T23:51:39.178661+00:00",
   "window_days": 7,
-  "candidate_count": 173,
+  "candidate_count": 167,
   "errors_count": 0,
   "articles": [
     {
@@ -10,13 +10,28 @@
       "source": "etailment",
       "source_url": "https://www.etailment.de",
       "published": "2026-12-10T13:47:17+00:00",
-      "score": 71,
+      "score": 69,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 36,
         "Quelle": 16,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Nonfood-Discounter: Gläubiger billigen Insolvenzplan für Mäc-Geiz",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdnZ2VG10TXhlYWNNODhUajJoRWNyc1F4TEFMbFdMdlBmUHBKcW4zRXRPbFQ5V0daRUNUWTRiNW5VZU9ySzVtMTE1V01MajRfdUxPakF0MS1SVHdWNmNBQ2hPQTlGVTB4MlZPX3BpOHZ3ZUtWOTN3RWs1WTB3bTkxX0N2eGtaNm5KZUpma3Q2SEEwMEMwRU9sekphRzFRMVNkV1BZVDRHTWxybzM2SmktdmJYNkplOXAtU3ZmelJBcGtIZ0RmSE1VdA?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-11T11:26:00+00:00",
+      "score": 68,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
@@ -25,26 +40,26 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-09T15:00:00+00:00",
-      "score": 67,
+      "score": 65,
       "category": "Logistik",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Galeria-Insolvenzverwalter Frank Kebekus plant aktuell mit nur noch 45 Filialen",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMloxR09xQkpNd2FXckRsTWVTdHNmdXJ2TUNmU2dwN0ZQdUEwUGtpY3JjWXBzM0FWcHNXS0NTdzI4bTREaU9hY1lfTWw0U3J3MVQzLUdhMTdjcXNpemtob05ESUN3cThKTUVNTVotYVdOVU1vSGhuRzl1dV9WLUhma1VrRlBUV0p3NkZsOU5vVmVoMUFCa3R2eGkzNWtIcUhOTF9pZHpVamxpTlNHSnQ1M25qangxbkVMQkxhbUNicUdxbUI2SW9iWUFDOTZwUQ?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-10T12:45:00+00:00",
-      "score": 66,
+      "title": "Übernahme ohne LEH-Allgäu - Kartellamt bremst Rewe: Pläne für Feneberg geändert",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdDNFQ04zSk5UMVdGXy1DMGVkT25KMnBKTVF4bFA0SDAwSXRVS0RMY3dBcGtJT0NlWllxYVBpTVdYN1Q4MmdLblpHLXI3Sk43bV9UVE04Vnd6cnBwRWVoZUFVeDFfRktVVkhEY2xKQzJYcy0xbEgyWVVJZjRHSGt4NVdRWTlIenlhaFVxaUotVENqYktvTnB4M1pRVDNMbEpMU1o4WHlCQTJkVmJ2dnRPVmp6M3lYNTlULWRKbXNlbm5ZdVdlelFtSWctN2hvdUhWbDlzOUtOUTFEYWE5UmJlZndNQmhtUUZUMDVnZ2JR?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-11T07:39:00+00:00",
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
-        "Thema": 30,
-        "Quelle": 12,
+        "Thema": 24,
+        "Quelle": 16,
         "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 10
       }
@@ -55,12 +70,42 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-09T14:03:00+00:00",
-      "score": 66,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Was die Cyber Week dem Handel über Agentic Commerce sagt",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUo4YW0zSU0wUjJjQW5xNGhnS3d2ZHhTUUdxcTVWUGlBZktERXBkb0lDWDExY094QV9UZHBhN0JhemlFNGlmUVF1MndGVElrTldqcEwtMlZVaC1DQmsyT243dVVCbUFRR1hyN1ZYZ3lyZlpNejdYd1Ryc09sYV9qUnJ5VFRJSm93RnJEZlF5UFNnZXZEeGdSSHRBWVRlVTFsTFVMb1FtLWdhZw?oc=5",
+      "source": "stores+shops",
+      "source_url": "https://www.stores-shops.de",
+      "published": "2026-12-11T11:23:59+00:00",
+      "score": 63,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Galeria: Insolvenzverwalter Kebekus plant aktuell mit nur noch 45 Filialen",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFFsalR2YkMxR3R3RVluN3FXbGMwTGc4VXNjR25DcEZ0QUdwM1l6cU1oYWxKdVRjbTlJeDRBWV9yWGlBTkFiZGM2ZGxLVlNnN0labmdRSFFKelB6Z05tdkhSQ0Z6YUdmSWlMVlRmcHhkU0lUNm1panl6c2E5MWg1R01Pa2dWTDF3TlhOeTFOS2l3eDBiT093akx0azNZNUNsTF9qWW1GeThEYzQ0N0hPVHVsYmRZM3A5UUM3OTJncnQ4UktxX1E?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-10T07:47:42+00:00",
+      "score": 63,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 12,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -70,12 +115,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-09T13:57:00+00:00",
-      "score": 65,
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 14,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 15
       }
     },
@@ -85,73 +130,28 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-08T12:22:00+00:00",
-      "score": 65,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Non-Food-Discounter - Gläubiger stimmen Insolvenzplan für Mäc Geiz zu",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN2pYOFdnOGNIcmRVOXVVYXpDVnNvZ0paM2ktUUEtYzZGSUFfU29mUWJIWl9hWUpQaTFaOV9wNF9NVk9oazZWeDFOQUJMdjREVGFpLTNFSms5TmhWOTJ0WE04T3dONmQ5eURQWmJhYlotd25IOHAwY3hfQXFjdWVPaWlrdFFVcjh2d3lNd25jWS0ydW5LZnlQdmFMUkp5M1pPRzdISTdUYXFfREFNMDdhWnBwa0FlM2ZNS3ZmS2w3UWdkQkNXZnU2THo3cE1aWkVRN2dzMkN5WmMybzBGcFR3?oc=5",
-      "source": "Lebensmittelpraxis.de",
-      "source_url": "https://lebensmittelpraxis.de",
-      "published": "2026-12-10T15:50:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Pan-EU: Amazon-Umlagerungen lösen Umsatzsteuerpflichten aus",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0FYT1ZxSE0xck9kQzFlXzl5bHJSX2k3encwRWh2OC10ekotbmZqa2lQb1lhLThCTE82clFMdFlUMWc1QlRnRElaT3ZYdGY0ZGRTRW9CZ3VwUWhKS1VNb01ZVTMxbncyTFFXNS1tM1dZMlZOclcycGlzdTJfZkJ6aUtURTIxMGE2ZWhaYUNBQUFkS1RuRFpaZVdJdGF3cEE?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-10T06:11:06+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Firmenpleiten: Mehr als 26.000 Firmen melden Insolvenz an",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2loN0E2bndBMkFHTlFiZmpYSGhDUmNSTmxqOHlJY0ZhbUVINjFhdDZCeEZSTFhCSWZvSDZnQ2xvbHoybXNZY0hKcHhCdjdkRjMtZFVIaHBycC1NMUxGd2ZOSjMzUHVsN2lCQTNPSnlhSVpDWWRfVl9tSTItTzNIUGRUX0pOWC1Od1Q3ZVFzUnNWa2EtV2t0MUZkWDUtQzI3REU0VE11REJqTnhCeFVGeTJYWW05SjIwYy1pNWdR?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-08T12:51:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Recruiting: Aldi Nord bei KI-Einsatz nicht transparent",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV3gySVdjUXNnMlc2cG5yZ2pXTHBuVThHX0lFX1FCZ2tZOEp1UTNCYXlzNzNyd3E5YklJVTl5RXdBbFg4a1c1NTg4dzZUZllsNDZ1Mlc4UW1tMnRaZTlXeGNvcjdRWUMzR2pGa1p5b1NTN2t1SEdZWGtrakMwNGJNTXYyVFBtQjMyTDZuWlh0T1RtNTBVcHl1TmhlZWFxNTZyU2s3LWZwaGxTRVk?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-10T15:00:00+00:00",
       "score": 63,
       "category": "KI & Technologie",
       "score_detail": {
-        "Thema": 24,
+        "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 14,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Insolvenzen in Deutschland steigen im September um 13,4 Prozent",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVjdHX1dfcjRVSDIxM3lsOVF2eG9GQ1hTV2FiM2RGVmNvbEluLXhhTGRZN1pqTE5mTmllY0QxTjNNQ1djR0gxamZjcERiU1JINnB3NEw1RnFFelRLaFFEMHFJd0hqTUFteVJNZ1o3ZWZCVFNzUkk5SktiSFZwVHc?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-11T11:27:24+00:00",
+      "score": 62,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
       }
     }
   ]
