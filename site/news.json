@@ -1,21 +1,36 @@
 {
-  "generated_at": "2026-12-12T22:39:25.814482+00:00",
+  "generated_at": "2026-12-13T22:08:04.737410+00:00",
   "window_days": 7,
   "candidate_count": 158,
   "errors_count": 0,
   "articles": [
+    {
+      "title": "Pharma: AstraZeneca bereitet Milliarden-Übernahme von Rhythm vor",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1pGQVJvX3NiWXh5Z2EtY3lVYm1CeUVWOWNyNXIwdGlYdllqRXlyQmc1Ymsta2NtUDF3SGRWeTZSQW1WMFlYNERINUpOMFFCY0kzSkRnaWR0TlNUZS10eWJlZTV1Nk5kZW5ObWxnSnIzRDczY2phcG02V1pmbThaWGwxdGlvcDdfMlNpT3RpZGhiaVM4Zm9waXN1UUQxdVR6dmJKeUx1Y1RVdHM2RFJSSW5GUmhwenJram5lRWo2UUNGUkdXMGFRdkxR?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "published": "2026-12-13T08:22:57+00:00",
+      "score": 67,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 15
+      }
+    },
     {
       "title": "KI-Empfehlungen im Onlinehandel: Wo Kunden Personalisierung als aufdringlich empfinden",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1kxc2xiYWxyakFJaXZHQVowaTFzT29rREhkb2JvNlZoZW5NMURfUnBSX2xiTG0zSWRIamNpcE1rUy1tazF2c0lZLWlYbDVXWjFZRTEzZVg3MkRFeGpETGJQQVpSNVlWQWRQN2RuUzZCekg0a3VTa2FwQmdCZnNYNzEyX3lXTTUtM2NrS2JyczZDNzdPNG1HaVhCMXNCVWpaTWNRcHFmWE1hZ0o0T3R4ekJlNVZWVmZxcVE?oc=5",
       "source": "etailment",
       "source_url": "https://www.etailment.de",
       "published": "2026-12-10T13:47:17+00:00",
-      "score": 67,
+      "score": 65,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 36,
         "Quelle": 16,
-        "Aktualität": 10,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -25,12 +40,12 @@
       "source": "WirtschaftsWoche",
       "source_url": "https://www.wiwo.de",
       "published": "2026-12-12T03:02:07+00:00",
-      "score": 66,
+      "score": 64,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 36,
         "Quelle": 12,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -40,12 +55,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-11T11:26:00+00:00",
-      "score": 66,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -55,72 +70,27 @@
       "source": "etailment",
       "source_url": "https://www.etailment.de",
       "published": "2026-12-12T08:04:16+00:00",
-      "score": 65,
+      "score": 63,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Multi-Temperaturzonen-Lager: Nagel-Group schafft mehr Kapazitäten für Tiefkühllogistik",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObFE4VUxYV0ZoWE40aVFIOXZidmVKc085SGZpbUdNLWxodUk5eWNHQUs3Q1lMSlpBUDFpWDk4dXdfa21vY3J1SWpZYl80RFBqNnZqTHc1aGFfblQyYzZGWkQ0YkJpWXFJaXdBSUdXRjhnV3dlVUNRLW56NnRsdXZVNDJfX0NBSXUtM3VacEtzWkhHSUVCLWZuYzFhbU9RNG85SlNSR1pEM2JaYlBEQVIxSGF5VlE2YzBldThHTUlGQnFYMU5PNVRmZF9ONFk0TUVPcWFHdXNWMnEta1BaaU1ZX3l4eFB4OUxGemRGa2ln?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-09T15:00:00+00:00",
-      "score": 63,
-      "category": "Logistik",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 8,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Übernahme ohne LEH-Allgäu - Kartellamt bremst Rewe: Pläne für Feneberg geändert",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdDNFQ04zSk5UMVdGXy1DMGVkT25KMnBKTVF4bFA0SDAwSXRVS0RMY3dBcGtJT0NlWllxYVBpTVdYN1Q4MmdLblpHLXI3Sk43bV9UVE04Vnd6cnBwRWVoZUFVeDFfRktVVkhEY2xKQzJYcy0xbEgyWVVJZjRHSGt4NVdRWTlIenlhaFVxaUotVENqYktvTnB4M1pRVDNMbEpMU1o4WHlCQTJkVmJ2dnRPVmp6M3lYNTlULWRKbXNlbm5ZdVdlelFtSWctN2hvdUhWbDlzOUtOUTFEYWE5UmJlZndNQmhtUUZUMDVnZ2JR?oc=5",
-      "source": "Lebensmittelpraxis.de",
-      "source_url": "https://lebensmittelpraxis.de",
-      "published": "2026-12-11T07:39:00+00:00",
-      "score": 62,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
         "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 10
+        "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Galeria: Insolvenzverwalter Frank Kebekus plant aktuell mit nur noch 45 Filialen",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMloxR09xQkpNd2FXckRsTWVTdHNmdXJ2TUNmU2dwN0ZQdUEwUGtpY3JjWXBzM0FWcHNXS0NTdzI4bTREaU9hY1lfTWw0U3J3MVQzLUdhMTdjcXNpemtob05ESUN3cThKTUVNTVotYVdOVU1vSGhuRzl1dV9WLUhma1VrRlBUV0p3NkZsOU5vVmVoMUFCa3R2eGkzNWtIcUhOTF9pZHpVamxpTlNHSnQ1M25qangxbkVMQkxhbUNicUdxbUI2SW9iWUFDOTZwUQ?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-10T14:15:42+00:00",
-      "score": 62,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 12,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Kaufhauskonzern: Insolvenzverwalter von Galeria mit Verkaufsprozess zufrieden",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWExCa2duMGZ0cDVPaHM2MUczTTVlbl9pQkJselk2ZGNVU2JFZ1pOaTM5YWg1RmhBR09URUdkUEdFMVl6NFNIcXZ4aEI5dVlXd295Nm1ZQWxVSzN4WTFOU2Vib1BValVMc25SVGcydy1IWjNMeTA1WXpoeDRRVmRCdHV5S1FURHBLdUtFR1Q1ak1UQzBsRnRLRlRUdjdkeGNRcDFBM0I3c3A0LVZjVFU0RVdTOEtDRThHVmpIMXR4V2RhdlVsTzRUR0FUZHVNOWItMHNodQ?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-09T14:03:00+00:00",
+      "title": "IBM sieht im Quantencomputing 30 Milliarden US-Dollar Umsatzpotenzial pro Jahr",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TRzN5Q2NWNGtZaHl4TWNEcWtiME4ycnQtTDRLWEpURDlHUmtXejBDVmk1aWNoektOVTZFa0tYUnB3SUdBWkZjYUUxbUxzSWlLSzNWZ0VGTGdLbEQ3dkhhdEhTZXFtSURQSW1nMWNBZUNUSGZOZkE?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-13T11:31:06+00:00",
       "score": 62,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 8,
+        "Quelle": 14,
+        "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -129,7 +99,7 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNG5jMDRsSFgwWk1CclUzMlBlcm5VUFg0RHRxVklQQTVvUklCSFVlY3l1LXZKUEhmUzNaMVRJZTBqUXgtYVBIQVZHTGxKM1NpZHNIYmZhQ2swWjRJSDlrU2s2SVN2QW0tUWR5LTdYT0FMSTF1OUpSQnhvTEMxQUphOHRTdDE5Y3dnRUMtelNveEhnUTQwbm9wZGdjZGR1XzdiQVhZbFdFdzY3M29oUWd2MFpQanZ0LS1vRy1JY2lFLXBFY3lGUVg0dXcyVUVKZw?oc=5",
       "source": "WirtschaftsWoche",
       "source_url": "https://www.wiwo.de",
-      "published": "2026-12-12T21:14:49+00:00",
+      "published": "2026-12-13T21:38:31+00:00",
       "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
@@ -140,18 +110,48 @@
       }
     },
     {
-      "title": "Was die Cyber Week dem Handel über Agentic Commerce sagt",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbUo4YW0zSU0wUjJjQW5xNGhnS3d2ZHhTUUdxcTVWUGlBZktERXBkb0lDWDExY094QV9UZHBhN0JhemlFNGlmUVF1MndGVElrTldqcEwtMlZVaC1DQmsyT243dVVCbUFRR1hyN1ZYZ3lyZlpNejdYd1Ryc09sYV9qUnJ5VFRJSm93RnJEZlF5UFNnZXZEeGdSSHRBWVRlVTFsTFVMb1FtLWdhZw?oc=5",
-      "source": "stores+shops",
-      "source_url": "https://www.stores-shops.de",
-      "published": "2026-12-11T11:23:59+00:00",
+      "title": "Multi-Temperaturzonen-Lager: Nagel-Group schafft mehr Kapazitäten für Tiefkühllogistik",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObFE4VUxYV0ZoWE40aVFIOXZidmVKc085SGZpbUdNLWxodUk5eWNHQUs3Q1lMSlpBUDFpWDk4dXdfa21vY3J1SWpZYl80RFBqNnZqTHc1aGFfblQyYzZGWkQ0YkJpWXFJaXdBSUdXRjhnV3dlVUNRLW56NnRsdXZVNDJfX0NBSXUtM3VacEtzWkhHSUVCLWZuYzFhbU9RNG85SlNSR1pEM2JaYlBEQVIxSGF5VlE2YzBldThHTUlGQnFYMU5PNVRmZF9ONFk0TUVPcWFHdXNWMnEta1BaaU1ZX3l4eFB4OUxGemRGa2ln?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-09T15:00:00+00:00",
       "score": 61,
-      "category": "KI & Technologie",
+      "category": "Logistik",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 6,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Hier müsste es eine Filiale geben: Das besagt das Postgesetz",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2J4Q3loUFpOUmtxRHFyQ2x6RDhUZW5oeHZiaFVYY21iOWlkdnRBdG52M1RmZ0dpLXpWOVBIUy0xMUFuMUxHUnM2Um5VMll0NWJvaEhhOV9McURxRHlIS24tMTdFYzBxU09RS1E0alVNYk9kdE94SUpldWNLeEYweFZGMGdJNTBCOEdUQXpIM3E5Q0IzMkJ3Ym8tMmVkVHNmMGhSSThWWHN5OHBFZ0xGTg?oc=5",
+      "source": "tagesschau.de",
+      "source_url": "https://www.tagesschau.de",
+      "published": "2026-12-13T14:07:20+00:00",
+      "score": 60,
+      "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 5
+        "Quelle": 12,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Galeria: Insolvenzverwalter Frank Kebekus plant aktuell mit nur noch 45 Filialen",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMloxR09xQkpNd2FXckRsTWVTdHNmdXJ2TUNmU2dwN0ZQdUEwUGtpY3JjWXBzM0FWcHNXS0NTdzI4bTREaU9hY1lfTWw0U3J3MVQzLUdhMTdjcXNpemtob05ESUN3cThKTUVNTVotYVdOVU1vSGhuRzl1dV9WLUhma1VrRlBUV0p3NkZsOU5vVmVoMUFCa3R2eGkzNWtIcUhOTF9pZHpVamxpTlNHSnQ1M25qangxbkVMQkxhbUNicUdxbUI2SW9iWUFDOTZwUQ?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-10T14:15:42+00:00",
+      "score": 60,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 12,
+        "Aktualität": 8,
+        "Tragweite (Schlüsselwörter)": 10
       }
     }
   ]
