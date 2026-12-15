@@ -1,157 +1,157 @@
 {
-  "generated_at": "2026-12-13T22:08:04.737410+00:00",
+  "generated_at": "2026-12-15T02:31:35.957336+00:00",
   "window_days": 7,
-  "candidate_count": 158,
-  "errors_count": 0,
+  "candidate_count": 143,
+  "errors_count": 1,
   "articles": [
+    {
+      "title": "LZ AI Day: KI bringt die Branche zusammen",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdV93bGlHb1ZkdnZjYm5oN1VfMF9SVW93TnN5eUEwbEtPa0NEelpmZ1ktYk1OaDY5OWZrSjNwa1Bla18xRGNhT2x1THhEY2E2NU41TnprVW5wZFhULUZHX2tKa091dmtsYks0MDlNVVdKbFcta25ISFRmOXE3TEdfRVQwSVk4T1Byams2NGx6WmJVc1N6cDZlSVZTWUlQTXVtTjE2MkU1TENSOUVJR1E?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-14T06:00:00+00:00",
+      "score": 68,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
     {
       "title": "Pharma: AstraZeneca bereitet Milliarden-Übernahme von Rhythm vor",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1pGQVJvX3NiWXh5Z2EtY3lVYm1CeUVWOWNyNXIwdGlYdllqRXlyQmc1Ymsta2NtUDF3SGRWeTZSQW1WMFlYNERINUpOMFFCY0kzSkRnaWR0TlNUZS10eWJlZTV1Nk5kZW5ObWxnSnIzRDczY2phcG02V1pmbThaWGwxdGlvcDdfMlNpT3RpZGhiaVM4Zm9waXN1UUQxdVR6dmJKeUx1Y1RVdHM2RFJSSW5GUmhwenJram5lRWo2UUNGUkdXMGFRdkxR?oc=5",
       "source": "Handelsblatt",
       "source_url": "https://www.handelsblatt.com",
       "published": "2026-12-13T08:22:57+00:00",
-      "score": 67,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 14,
-        "Aktualität": 14,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 15
       }
     },
     {
-      "title": "KI-Empfehlungen im Onlinehandel: Wo Kunden Personalisierung als aufdringlich empfinden",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1kxc2xiYWxyakFJaXZHQVowaTFzT29rREhkb2JvNlZoZW5NMURfUnBSX2xiTG0zSWRIamNpcE1rUy1tazF2c0lZLWlYbDVXWjFZRTEzZVg3MkRFeGpETGJQQVpSNVlWQWRQN2RuUzZCekg0a3VTa2FwQmdCZnNYNzEyX3lXTTUtM2NrS2JyczZDNzdPNG1HaVhCMXNCVWpaTWNRcHFmWE1hZ0o0T3R4ekJlNVZWVmZxcVE?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-10T13:47:17+00:00",
-      "score": 65,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 36,
-        "Quelle": 16,
-        "Aktualität": 8,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Künstliche Intelligenz: OpenAI: Neues KI-Modell besser bei Video und Programmieren",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYjJidHdqbGpKNURKZ2V5UjZKbTVkdkZ6Y0t6RFFOM3pCeVBENVdEel9tbXFpb19NUVp2N3JJZGxXSHotbHVTbHI2dTMyZnBYcnFIOTg2STc1ZDJjX2l6ckNhNnhpR0ZNT2p6X0paaDdCSVhsOU8wdHlmeDk3TEowdWx4VG5yLTBCdDA0TzM5YWVGQ3VhNUVIRU1jMHdzWHdRRGMtV2lmemduNlB5ZW5ZTHRUVzNscmw4dTgyNEZtb0JYdnFCSjNPS2k5aE1xcEtaeGMteThQN1Brdw?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-12T03:02:07+00:00",
-      "score": 64,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 36,
-        "Quelle": 12,
-        "Aktualität": 11,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Nonfood-Discounter: Gläubiger billigen Insolvenzplan für Mäc-Geiz",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdnZ2VG10TXhlYWNNODhUajJoRWNyc1F4TEFMbFdMdlBmUHBKcW4zRXRPbFQ5V0daRUNUWTRiNW5VZU9ySzVtMTE1V01MajRfdUxPakF0MS1SVHdWNmNBQ2hPQTlGVTB4MlZPX3BpOHZ3ZUtWOTN3RWs1WTB3bTkxX0N2eGtaNm5KZUpma3Q2SEEwMEMwRU9sekphRzFRMVNkV1BZVDRHTWxybzM2SmktdmJYNkplOXAtU3ZmelJBcGtIZ0RmSE1VdA?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-11T11:26:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "KI-Einkaufsassistent als Kundenbindungstool",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRThuTlJYVVlmMGFaQVpYdFNCSXdwVWJkeUxUSEtyWG1vQ293c01XTzNSTVRNaDVUdnpmS290V0tILVdseXJVN0lYUDl0d1NKQkFuMWVEcXdseEV2c01vYUxhdHFqbFFuMk5Edy04ZFhsckJ1SmVLNnlDajJPNjFPU193?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-12T08:04:16+00:00",
-      "score": 63,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "IBM sieht im Quantencomputing 30 Milliarden US-Dollar Umsatzpotenzial pro Jahr",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TRzN5Q2NWNGtZaHl4TWNEcWtiME4ycnQtTDRLWEpURDlHUmtXejBDVmk1aWNoektOVTZFa0tYUnB3SUdBWkZjYUUxbUxzSWlLSzNWZ0VGTGdLbEQ3dkhhdEhTZXFtSURQSW1nMWNBZUNUSGZOZkE?oc=5",
+      "title": "Oracle steigert Cloud-Umsatz um 80 Prozent und zieht Investitionen vor",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IeG5sZVdJMTdUWWxyZ2pnX2U4MUttalZGX2Q2YXBMbDdJbE13cFdkR2RRd3Y4UDFTTWVfem9zbGx5QlJPdGtISXk4bU9oVU50Q0VkOTNOYW1sWFhBZ0hlVElBejhYMWtKTUpzZw?oc=5",
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
-      "published": "2026-12-13T11:31:06+00:00",
-      "score": 62,
+      "published": "2026-12-15T01:54:02+00:00",
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 14,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Residenz Heinz Winkler meldet Insolvenz an: Betrieb läuft vorerst weiter",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNG5jMDRsSFgwWk1CclUzMlBlcm5VUFg0RHRxVklQQTVvUklCSFVlY3l1LXZKUEhmUzNaMVRJZTBqUXgtYVBIQVZHTGxKM1NpZHNIYmZhQ2swWjRJSDlrU2s2SVN2QW0tUWR5LTdYT0FMSTF1OUpSQnhvTEMxQUphOHRTdDE5Y3dnRUMtelNveEhnUTQwbm9wZGdjZGR1XzdiQVhZbFdFdzY3M29oUWd2MFpQanZ0LS1vRy1JY2lFLXBFY3lGUVg0dXcyVUVKZw?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-13T21:38:31+00:00",
-      "score": 61,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 12,
         "Aktualität": 15,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Multi-Temperaturzonen-Lager: Nagel-Group schafft mehr Kapazitäten für Tiefkühllogistik",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObFE4VUxYV0ZoWE40aVFIOXZidmVKc085SGZpbUdNLWxodUk5eWNHQUs3Q1lMSlpBUDFpWDk4dXdfa21vY3J1SWpZYl80RFBqNnZqTHc1aGFfblQyYzZGWkQ0YkJpWXFJaXdBSUdXRjhnV3dlVUNRLW56NnRsdXZVNDJfX0NBSXUtM3VacEtzWkhHSUVCLWZuYzFhbU9RNG85SlNSR1pEM2JaYlBEQVIxSGF5VlE2YzBldThHTUlGQnFYMU5PNVRmZF9ONFk0TUVPcWFHdXNWMnEta1BaaU1ZX3l4eFB4OUxGemRGa2ln?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-09T15:00:00+00:00",
-      "score": 61,
-      "category": "Logistik",
+      "title": "Nvidia setzt KI-Agenten von Perplexity zur internen Prozessautomatisierung ein",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LVUF3VFRaOV9NS3NDb0EtLW9IRkk1Q3BnWFQtVkR1VEt0MUozc1RKbEVicUF2SDNxVDJOby1DNjRjQXpBZzQ3SEZteUFXS2I2TE1Ha29XMVVmWjJIeVUzMWpCTDVMWlJXOTBKcWgyNDlaUkcweTRj?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-14T15:41:06+00:00",
+      "score": 63,
+      "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 6,
+        "Quelle": 14,
+        "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Hier müsste es eine Filiale geben: Das besagt das Postgesetz",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2J4Q3loUFpOUmtxRHFyQ2x6RDhUZW5oeHZiaFVYY21iOWlkdnRBdG52M1RmZ0dpLXpWOVBIUy0xMUFuMUxHUnM2Um5VMll0NWJvaEhhOV9McURxRHlIS24tMTdFYzBxU09RS1E0alVNYk9kdE94SUpldWNLeEYweFZGMGdJNTBCOEdUQXpIM3E5Q0IzMkJ3Ym8tMmVkVHNmMGhSSThWWHN5OHBFZ0xGTg?oc=5",
-      "source": "tagesschau.de",
-      "source_url": "https://www.tagesschau.de",
-      "published": "2026-12-13T14:07:20+00:00",
-      "score": 60,
+      "title": "Größeres Sortiment: Joybuy automatisiert Logistikzentrum in Oberhausen",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMEpwUzZ4UklCZVdFMFZmRll1TmR1YkdfOHJqMFJiRXNFeTBEMEJWX0xCWjZmRXV2aGgzQzh3OVczRk1ZTWdmX1R6Y3JXR3Qxdkhrc2VSTklQeW1EaEtiMG1mcmpTSi1OdXJ3UlNxYVIxYTZ1QnNpY0syMk9RSDhHajJ2Q0ctekZfTFAzSHZXRFNGZENnZHhaTUpxcVRZOVBPOVk1X0R4WGxOaGN5TnVCNjdzV0F4OTNzWFJzNU4ycHJmRFpKdnQtX0sxbWJDdHZ2N2hrQ1VKSQ?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-14T13:30:00+00:00",
+      "score": 63,
+      "category": "Logistik",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Ifo-Institut: Steigende Energiepreise bremsen Konsum",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDVJY3hyU2NTZnBrdkgxNHhpLWctRTZVNTFSNlZnVWFpYl9BZHpFNDFSekhXazU1TGZ3V2d6c3B5WHl6N1VRUk9BSGZsX2ZkaVN5aW9QZ2FMdlMwRk0tLTQyYjU1SldNOUd0M1NiVWtfUFlKYWxKZ2dRS3lxOEJmR21kbkRkV1Y1TVJVSlFZbWx2SlJDN1I3bm9fd3Z3RnhOTGN2X1c5ZXQ3Qmg4NElhM1VMNA?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-14T12:24:00+00:00",
+      "score": 63,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Technologie: Das trauen die Konzerne ihren neuen KI-Agenten schon zu",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFZUbmVoc21LX2FxR1E0ZUM0bjVhczI1dXZ5Y2xFQVk2cDlhMzNxdU5vaWxTa1YwLTlOajFFcGNYcEpNWGJJMG5hRDVkN3F2VGgwdDJoWTRhLVdmTWdRTUtRMnVDUkFYS1AzbkxaMC05UTd2TDduMzZNVG9NXzBSQkJ4UUItUkRQdURCZE9KM2dCZ3VRd3pScEdiSGxrTVd4TmRjT0VQRk9JOHdBVFlxWkg1dHh3QlJPYU9kSkdxTQ?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "published": "2026-12-14T11:54:00+00:00",
+      "score": 63,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Unternehmensinsolvenzen: 2.200 Fälle, 13,4 Prozent mehr",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcUd2dEVGRFRhTWd5TVlLd2VQZTZNNDRtc3djdDk1OXJxRWZ6ZEtUXzFtdE1jc1Q4RE5Fa0RaaXBnc2VCanBFMFBxM0lzcG5neUdhcjlQYzVGSmR1a1B4dFEzamJrZ01yLVpTYWdfQ0ZvcDJ2REdSTU4tV1NLWDBZVE5xQU9sOXZ1aGc4?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-14T06:11:05+00:00",
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 12,
-        "Aktualität": 14,
+        "Quelle": 16,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Galeria: Insolvenzverwalter Frank Kebekus plant aktuell mit nur noch 45 Filialen",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMloxR09xQkpNd2FXckRsTWVTdHNmdXJ2TUNmU2dwN0ZQdUEwUGtpY3JjWXBzM0FWcHNXS0NTdzI4bTREaU9hY1lfTWw0U3J3MVQzLUdhMTdjcXNpemtob05ESUN3cThKTUVNTVotYVdOVU1vSGhuRzl1dV9WLUhma1VrRlBUV0p3NkZsOU5vVmVoMUFCa3R2eGkzNWtIcUhOTF9pZHpVamxpTlNHSnQ1M25qangxbkVMQkxhbUNicUdxbUI2SW9iWUFDOTZwUQ?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-10T14:15:42+00:00",
-      "score": 60,
-      "category": "Handelsstrategie",
+      "title": "Konsumverhalten: 60 Prozent kaufen seltener in Warenhäusern als früher",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHRwNTRqSmlqZnB3THZJXzFZaTl5R1pDckNsOFJMaVdvdEJvNjg3RWE3c19Gck41WU54Qk5pTFNka1lxRFBmbnRLYmcwanlXb0JhQUMxOFRubXhiSzhsQmdKTXdEbU5UR0JXaVBLand0VXZhVWJ2T0tMb2Nxd3ppYl9CSlBGa3U2ZlA3TXJtMVJSQmFFeVpaMVZZemZHbDFTYXdiblREZThRV3UtbTIxU0IzTXBHTXpVUmlCWUpsclc0ZWlXLXpJWU5XOEl2Zw?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-14T09:31:00+00:00",
+      "score": 62,
+      "category": "Konsumenten",
       "score_detail": {
-        "Thema": 30,
-        "Quelle": 12,
-        "Aktualität": 8,
-        "Tragweite (Schlüsselwörter)": 10
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Verbraucherumfrage: Welche Fleischprodukte zu Weihnachten hoch im Kurs stehen",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM1pONFhkeFJBY3A4dEV2YW9sRHAtZmhCSzYtWmwyRjFYeHVjeURKSlpJVWVfTXV2NEVVTF96SG1SLWFtZ2xSMDdaZXFQb3FOcWpKcFJySU5uRzlVQzJuTkxfQVpYemZnT1lXck1ZRjFwVTFpUmdMZEJfMnc4elBwOUFqSkpTU1Q0RjR6bjFBeW14eHB3TmdDa0VaU2xTa2h2Q3VWMWFYdEpnYktXMHlGUXZTS2Q4UFI1cGQxT2tIRmxoWUt6WjRLQXZzdS1ZcUFlSktObA?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-14T08:35:00+00:00",
+      "score": 62,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
       }
     }
   ]
