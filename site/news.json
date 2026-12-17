@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T17:30:30.167206+00:00",
+  "generated_at": "2026-12-17T13:40:21.850462+00:00",
   "window_days": 7,
-  "candidate_count": 186,
-  "errors_count": 0,
+  "candidate_count": 158,
+  "errors_count": 1,
   "articles": [
     {
       "title": "Insolvenz im Allgäu - Rewe zieht Anmeldung für Feneberg-Übernahme zurück",
@@ -10,12 +10,12 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-15T14:02:00+00:00",
-      "score": 74,
+      "score": 72,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 15
       }
     },
@@ -25,12 +25,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-16T11:06:00+00:00",
-      "score": 68,
+      "score": 67,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 14,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -40,13 +40,28 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-16T10:05:00+00:00",
-      "score": 68,
+      "score": 67,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 14,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "OpenAI & Co.: Fünf US-Staaten fordern Stopp für Hochrisiko-KI",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObG5QRVFqREZZOTdaSHNGa3ZlQkZXS2o5YXNiTTJwblVZR281SGJTWHBsSk1YNTgwT0pGUXllaTVIQnk1XzRwaGtTSXVuUXhGMWxmM2g1cU8zdHFXV0otZ1hKb0VJSktMZXAtdDZSaFVCU0tsX2x3OXcyeTQyY2lQYlhYZWpVWm5LZVJBSWo3UWhvUTNiLUU5SHlFd0kyUFZWRERRVmRUSFdjcmhoaGc?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-17T06:10:47+00:00",
+      "score": 65,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 16,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
@@ -54,14 +69,29 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2xqTVR1RG80a2prb1VaSkVVYXgzb1JtZ0Y0clVZMGJIOHpSZ21LUmNTdHRhWTRTTDduT2RzdUR4Z1FxeXEzOWN1alJOVmowMUFaNmhUMDJUSG1GdXplaTlJVkFTaDlHdlhtVFp5elRyRTZPRGZhVzFKaXJrNU5ROWczTkF2d3dXcFM2YW9CMG9ibXRQVm1yR012LXYyV1NaWGg5dmtybmZXQ0U?oc=5",
       "source": "WirtschaftsWoche",
       "source_url": "https://www.wiwo.de",
-      "published": "2026-12-16T11:49:28+00:00",
-      "score": 66,
+      "published": "2026-12-16T12:01:11+00:00",
+      "score": 65,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 12,
-        "Aktualität": 14,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "News aus Handel und Konsumgüter-Industrie",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEg5OEFTQVA1SHYwU21oaTZGZU52bmdoaDlvT0hfRjBIdDQ5VmFhSFdqZmVWd2stemVMYWRFN3JidnR3Y0ZBeFFCcnQ0Q2pNWlVwV1g3UUlYeHBvRWFKUlNKbFhrMjFyMkNBcXl2djYwVWQ4N040a3JEVmk5T2pPN1MtZk9WU29xd2E0MG1HZ0tCWk04WGZBcTZSY19VZWl5aFY1MUtnX1Y2ZDlkTllhUDJR?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-17T12:21:04+00:00",
+      "score": 64,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
@@ -70,12 +100,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-15T10:15:00+00:00",
-      "score": 66,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -85,12 +115,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-15T08:57:12+00:00",
-      "score": 66,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -100,12 +130,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-15T07:00:00+00:00",
-      "score": 66,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -115,42 +145,12 @@
       "source": "etailment",
       "source_url": "https://www.etailment.de",
       "published": "2026-12-16T06:06:40+00:00",
-      "score": 65,
+      "score": 63,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Amazon Leipzig: Logistikzentrum wird Schnelldreher-Lager",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWllVYXdkMUZ3YUtvNENYbkVqcEMtZlhuR25mdmhmOUY5V1FoTEgwbFVWWlZBZXRZbDdYTVJpVGYtc0lQM2tVQVBMUkZtdUZBRERGaDk2QmJSTHNaZFFkYVRLdlZla2xqTUpfVTVRMXpGc1JoVFFfaHd5QzhoVmpBaklMdFNxSEI4VU1nUXNsVUpfTWVsTWVMNQ?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-16T06:06:40+00:00",
-      "score": 65,
-      "category": "Logistik",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "LZ AI Day: KI bringt die Branche zusammen",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdV93bGlHb1ZkdnZjYm5oN1VfMF9SVW93TnN5eUEwbEtPa0NEelpmZ1ktYk1OaDY5OWZrSjNwa1Bla18xRGNhT2x1THhEY2E2NU41TnprVW5wZFhULUZHX2tKa091dmtsYks0MDlNVVdKbFcta25ISFRmOXE3TEdfRVQwSVk4T1Byams2NGx6WmJVc1N6cDZlSVZTWUlQTXVtTjE2MkU1TENSOUVJR1E?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-14T06:00:00+00:00",
-      "score": 65,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 10,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
       }
     }
