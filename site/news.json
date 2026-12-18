@@ -1,22 +1,112 @@
 {
-  "generated_at": "2026-12-17T13:40:21.850462+00:00",
+  "generated_at": "2026-12-18T13:15:17.066083+00:00",
   "window_days": 7,
-  "candidate_count": 158,
-  "errors_count": 1,
+  "candidate_count": 181,
+  "errors_count": 0,
   "articles": [
+    {
+      "title": "Konsumklima von NIM und GfK: Verbraucher sind weiter nicht in Kauflaune",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVmtZWFM4d1FESFdqbEdXaG85a3haTTl0VVREWC10cVp2TmhQbXVjbXBCb2RsT2UtbVVCYXE0YXBIVW9mM2hRV0UzaXdBcjE3VzBOVXRpclFEc29UWTMtU2pXTzZfeHVwUV9scnFVUWVOcld2dFA4Y0NjNEdLMm5LUk5kRjJRbkZjanNhelE5RWlsbHJUdHNra2tzRnlrWmNHYjRzbnNxUHladVN2b3k2TFc0MGtsUlpzdTRCSnh6OWN1X0QtelR0S0txaWI?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-18T12:27:00+00:00",
+      "score": 70,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
     {
       "title": "Insolvenz im Allgäu - Rewe zieht Anmeldung für Feneberg-Übernahme zurück",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdC1CakgzS3FrT1NRclF1RGZNN0lFb2VRSkNQVTlUV2VSWUdIZERnUC1DVnhrdVJpWGlZekxjYXBoaFJQdERCRjNQR2NoVVBiUGpzMUlzV1BYSElBeldRbktPVFNNTXRzdHR0MmFXcXQzc01hbnd1bGJLaHpPbkh5SE1WeU9KY0FNejRQQmlqbU1rZExTa1FocThfQldTZWRIeHpkUU1VWUFoRzZjNTV4NFJEc0ZJY09QVXZ1alpKV1gyZHFuZVhJYzNkaUhWWHVvSDNKSld0Wmhmb2RNM2I3ZmNVXzU?oc=5",
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-15T14:02:00+00:00",
-      "score": 72,
+      "score": 70,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 11,
+        "Aktualität": 9,
         "Tragweite (Schlüsselwörter)": 15
+      }
+    },
+    {
+      "title": "Sportlernahrung: Proteinmarkt knackt die Umsatz-Milliarde",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUDA4Skt1RVNmT2tjMzA5ek1EMDZPbnlNWnhIX2ttdlZsNHV6eWVMNVdjeTJtZ3FMM1Bjd2MwVG40c0d6c3E3dDR3bmZ3SVhxeUh4aXh6Y1ZJVlFWcFZQamhLUTlpQjVncGxPU3dibTJkeUNoWTk2U05uWHVzcjRJZXlvRkdVVVc4RS1pQzNJYldNY0JGZzQ5c1BVU0wzd0ZuSExTRmRVZ3ZUam96X2Y4cUtoVThKeHBOUTR1Umdn?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-18T07:00:00+00:00",
+      "score": 68,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Expansion: Lidl öffnet erstes Logistikzentrum in Nordmazedonien",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSm1nQWFOU2tKYXI1TFpUcXVrOU9IVzgxaFlBYzE0YzJQdzA5UVNUdlRCNEZKZ3ZJLTlVM3JIRlBtS2JYX2xob0hQWEs1LVVQSzd1NzFndUlBbG9oc3doOTFxRWo5UTZOcHZwS1pwLVFQR05VUHRMOUo3OGxNWE9tX1RVZG9QV1Z5NjgwaWRIWnhFaHB1cTlBLUlCVWdjWksyVjlTVUxVZ2IzZnJXd3FMeXZmS0l4QVhQb3dacmxPRXFLNmw2OEhQbmhjejg?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-17T13:30:00+00:00",
+      "score": 68,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Privater Konsum - Verbraucherstimmung trübt sich zum Jahresende ein",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSHdacnhQS3F6OVBmb1U0OVFyQjZIMjRhWWQxRHNsT0dSWHlNbURUXzdSS3QzLXk1bFBFN0pUZjdzSURPZW5ITHV3V0w3cnBZUTZTU0JDeEZJVFgyNUtqYWpPMnBuQVlScktDaWJPbmtid19qeXBGSDVsTlI1VW1YaC1MLXFOQjRVREtRM1NlT28wX2ZCd3BHRlMxV1EwRThXd3ZNMzIwWUpfUXlTeEYxS0tPNkFXaE5mRmxSaXJwYjBxUTZ4Q0tUZnJqYzl4WFY2NTJwSWgxV0VuZw?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-18T12:22:00+00:00",
+      "score": 66,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 16,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Proteinmarkt knackt die Umsatzmilliarde: Wie Händler davon profitieren können",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVEFiaTlueWVlZGRkd1JDUllEaG0zUm9QS3FoN0dlTWszUGwwZjR4Qkh6UUF0dVQtQU1GVmh2SHNtdjBydEhzTFhVTExaakd6bmpXRTRCNTgwa0doRklvRDY0U2Q0Ukl2MVllUS04aXJ4MmM2Y1hkUGhEQ2diVXJDcFpBMDBDU3NqVzE0UHg5WlctQWpSbEFyMzF3djEwZXF4YUR3VXRsa2RCSkh5QUZWLTl5NTZISDNhWlY3OTJPVl9lTmZLeUVZcVM3OGtOR3VDTHpCV0E1TGZ4UVFocVNmR2RfYTB2UVZnRVljWlJpa3dsd1JOQWZWWHpSY2twVWNlamNjVVJWeVozZw?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-18T12:58:00+00:00",
+      "score": 65,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 16,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Baumarkt-Branche - Kartellamt erlaubt Toom Übernahme von 21 Hellweg-Märkten",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQakh5S0pwMGNfTWM0OTlnZzBYWFl0TFM5QVA1aDdvNUJodXB3Nm9MQ3JfVkRKT2RPLTdOREZhM0FXVWh3UXc2RUxTZERXYXVkbWhhcDVsanhBSjlFTGxVUHA3dHRHRjRhU1M3MnMzM0p1ZXpWam1oOHRRYmpETDRFaXk4WEZ3U0RNZEhPdUZjVUZFZk1XNWh0TlZSU3VtakVsejVVUmdLZHd5bTJpNmRULWRSaU1tMHdFM0p5YzB6b2ZIN3k3TzNnTWYwbkRrSEdfRWdsVWdNc0s2c3FrRFN0bjQzanpldw?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-18T09:03:00+00:00",
+      "score": 65,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 16,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
@@ -25,68 +115,23 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-16T11:06:00+00:00",
-      "score": 67,
+      "score": 65,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Möglicher Mega-Deal: Imperial Brands lehnt erstes Übernahmeangebot ab",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYWpORWJqLUhPSzhVc2NmWkkybXI0bmNXYkxQbWM5YVVtcjVFV24xS0RhMkZxYzhEc2tHM2xISXpVenhpRU1CSENkeFFkTy1sQldfMDBoUGFQNmRfdWhhV3JLd0dXcmxTdW54QktTOHVkSlhPSERybFBMWFdRcWJCVzhLTkZ4eGJ6MnQ4VFYtZGdBTHR5V0RhcUkyamZSOVZqMzBLWDYwOERfbjlJcXBaQVdfOG4zXzlZc0EwT2VYeDhEVjRBZnZYbzJsajRNV1p4?oc=5",
+      "title": "Handelskonzern: Migros verkauft Schweizer Großbäckerei",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblVMa0FQWUhaZllFdTlRdk9mdjNVRHZLaU9pQVFZc19ndlc2bTdmaFFHN2VNTnV6ZXNmMTZWQk1PcUZheXViVlNGX1Y5eHVadHVoeWllNFFjSTlNS2R6cTVGM3o3XzFTX0xERUVqbVE2R1p1MUdsVllZLVBISGNPR0NCTjA2T3k0M0xjTjlNN1RJV2U1c3lhcEpnQnRzLUd0UTUxeVY0RW10YTR2OC1TZzFDbnZVMDRR?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-16T10:05:00+00:00",
-      "score": 67,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "OpenAI & Co.: Fünf US-Staaten fordern Stopp für Hochrisiko-KI",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObG5QRVFqREZZOTdaSHNGa3ZlQkZXS2o5YXNiTTJwblVZR281SGJTWHBsSk1YNTgwT0pGUXllaTVIQnk1XzRwaGtTSXVuUXhGMWxmM2g1cU8zdHFXV0otZ1hKb0VJSktMZXAtdDZSaFVCU0tsX2x3OXcyeTQyY2lQYlhYZWpVWm5LZVJBSWo3UWhvUTNiLUU5SHlFd0kyUFZWRERRVmRUSFdjcmhoaGc?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-17T06:10:47+00:00",
-      "score": 65,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Logistik-Unicorn: Berliner Start-up Forto meldet Insolvenz an",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2xqTVR1RG80a2prb1VaSkVVYXgzb1JtZ0Y0clVZMGJIOHpSZ21LUmNTdHRhWTRTTDduT2RzdUR4Z1FxeXEzOWN1alJOVmowMUFaNmhUMDJUSG1GdXplaTlJVkFTaDlHdlhtVFp5elRyRTZPRGZhVzFKaXJrNU5ROWczTkF2d3dXcFM2YW9CMG9ibXRQVm1yR012LXYyV1NaWGg5dmtybmZXQ0U?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-16T12:01:11+00:00",
-      "score": 65,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 12,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "News aus Handel und Konsumgüter-Industrie",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEg5OEFTQVA1SHYwU21oaTZGZU52bmdoaDlvT0hfRjBIdDQ5VmFhSFdqZmVWd2stemVMYWRFN3JidnR3Y0ZBeFFCcnQ0Q2pNWlVwV1g3UUlYeHBvRWFKUlNKbFhrMjFyMkNBcXl2djYwVWQ4N040a3JEVmk5T2pPN1MtZk9WU29xd2E0MG1HZ0tCWk04WGZBcTZSY19VZWl5aFY1MUtnX1Y2ZDlkTllhUDJR?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-17T12:21:04+00:00",
+      "published": "2026-12-18T10:52:00+00:00",
       "score": 64,
-      "category": "Konsumenten",
+      "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
@@ -95,63 +140,18 @@
       }
     },
     {
-      "title": "Elektronikhändler: Alle Saturn-Filialen schließen bundesweit – nur eine bleibt",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa3NhODNadUtZOVR2M2dEWkRNelhsbFpIeF9USXE1ckNZWDZEWjdnaVBhUHhzS0twMUl6enVlSGxZZmlkdjkyTE1nVVNLclhpaWI4eWJPOEUxYXQtcjdGOTFZZTVyQ2toNGxBdEQyWGpvcDB6d3Zlc1NuX25sUHVHeEFWV3BidUxKR1ptRFRNVUJoZ2JrVi13OGxVbVJSVUwteC1zN2VnME4zaWVtbUNOX0xNWnYtUUNQb1hQY1dTb3ltZEx1TmpqSXl2VWphZW9tX1lBag?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-15T10:15:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Firmenpleiten: Das waren die größten Insolvenzen 2026",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1FZVVgtRVlQQXNrS0l5M1VDYzJkQUswNDVYdG9XdGRkUlBqMmY5VEtLeDdqNk12YWdiTUFqV1pxTVBoamlGb2ZReVkyQkkyZHpxLXRMSE15UkpDc0VhUkZXTVduU3l1aThBb3hDS2tpalRzamZRcFdETWpVN3U4dnRzbjdEbnpwblBOeFpXOTlSczVU?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-15T08:57:12+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Unternehmenspleiten: Das waren die wichtigsten Insolvenzen des Jahres 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONHQ2ZWQ4bTNpNUo4dXR5NzlFODZRNDlQbWcyNHBVVnAtSFZjTk1KM2hxWmMwVF8wakF4YlNrQlVUaWdfV0dLMUlHcEtYZGRtNmFZeWRCSGJZMmh4ME9sVjktTlNXaUxUbHdtYTV6cmNFLW15cjhvU3pxRnNUSVRMQXUzUl95X00tUzh2YkxRZzVwUkZ4REJRdEV4Sm80TWFScHNQdUJIWU1sZDlSZzRCaE1mMlRNWUNvX3UyNUtpYjVtcEVOSXYxUjBIYl9HZkUw?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-15T07:00:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Südkorea startet „AI for All“ als kostenlosen KI-Dienst",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0lwVnhxbVRzZGpvZmpkS0FsVG9iMkROQldPbFhHUFBYMHYxQUJqaWo1dzZ5bEszWHRaLXdLcjJEeGYxWUpQdTVXeXd0eEk2MkcxQnJaZk9CdjV3bFg5WHlSNUl0YmFmQXlFZFZTR1EzUmhWaFBuXzZWM3VNSzlxZDZJeURNbFE?oc=5",
+      "title": "Forto-Insolvenz: Fracht läuft, 2022 noch 2,1 Mrd. Dollar wert",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFNNbWM5Y0JncS0tVkdxMUN1V0ZnMmcxdWdGWXB0SFJ4ZnFKQ1Rqa2wwd2FfcXJiUm9oY0NHTG13TnVvVlhXNWpOTElOdnJ4X3RZQ2Yya3g1b0JJT2FCdUdvczNmMy1nWEZiNU41MkJ6X0xWRng5MElpNG5ocTFzZXNha0JZQ2M2eDZfdmZhQy1XQ0JpZVd5YlZHaFFDSlRxQUFzTGR2RU5zeThOdGpaUQ?oc=5",
       "source": "etailment",
       "source_url": "https://www.etailment.de",
-      "published": "2026-12-16T06:06:40+00:00",
-      "score": 63,
-      "category": "KI & Technologie",
+      "published": "2026-12-18T06:09:23+00:00",
+      "score": 64,
+      "category": "Handelsstrategie",
       "score_detail": {
-        "Thema": 30,
+        "Thema": 24,
         "Quelle": 16,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 5
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
       }
     }
   ]
