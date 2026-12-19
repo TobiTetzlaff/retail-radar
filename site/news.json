@@ -1,21 +1,36 @@
 {
-  "generated_at": "2026-12-18T13:15:17.066083+00:00",
+  "generated_at": "2026-12-19T12:41:27.290387+00:00",
   "window_days": 7,
-  "candidate_count": 181,
-  "errors_count": 0,
+  "candidate_count": 160,
+  "errors_count": 2,
   "articles": [
+    {
+      "title": "Fusionskontrolle: Rewe meldet Feneberg-Übernahme neu an",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXdZYzFPeERsYTVMc1gzM2pxZFNzWFktbDF4OUNlc2dXSUVDX1RfNVdCNjIxaU9Da0M3V21JVXhWd3RKTUk3NldIcC1OU2dvd3YyQWttQUJLeTd3WkZqZmtBNzZPWWU5MWthUElmQTcxN2JBVV8wRE9RbHZMNnRPc3FDZFhpYVNKRWpjUmVOZkE5Q0lnUm91cWlXdHJHVEdiYXZLeGZlSkJXNWljRVREeXlvSXM3X05s?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-18T12:30:00+00:00",
+      "score": 73,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
     {
       "title": "Konsumklima von NIM und GfK: Verbraucher sind weiter nicht in Kauflaune",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVmtZWFM4d1FESFdqbEdXaG85a3haTTl0VVREWC10cVp2TmhQbXVjbXBCb2RsT2UtbVVCYXE0YXBIVW9mM2hRV0UzaXdBcjE3VzBOVXRpclFEc29UWTMtU2pXTzZfeHVwUV9scnFVUWVOcld2dFA4Y0NjNEdLMm5LUk5kRjJRbkZjanNhelE5RWlsbHJUdHNra2tzRnlrWmNHYjRzbnNxUHladVN2b3k2TFc0MGtsUlpzdTRCSnh6OWN1X0QtelR0S0txaWI?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-18T12:27:00+00:00",
-      "score": 70,
+      "score": 68,
       "category": "Konsumenten",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 15,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -25,13 +40,28 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-15T14:02:00+00:00",
-      "score": 70,
+      "score": 68,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 9,
+        "Aktualität": 7,
         "Tragweite (Schlüsselwörter)": 15
+      }
+    },
+    {
+      "title": "LZ Audio News: Rewe meldet Feneberg-Übernahme neu an",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzBwM1o5cDJaeS1HWkJPTWpQQktLWEVGYjhMUGFnVGRMUE5OVTRsanp5RjMwNHF3allqMlVUZG1CaC1Zai1oSDg3Unh1SkNGem9TOTJKS3JqU28yRVYzODhTNG9NcUY5QWFqR1g0bzRjMllkMVlqRC1wZGJHeWpUd1B5ZkEtRXdleEZHOWVsYUJUejBsZzNHcGdFTU8yd0labjl3VWFXM204T2o0OVN4Mg?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-18T16:45:00+00:00",
+      "score": 67,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
@@ -40,12 +70,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-18T07:00:00+00:00",
-      "score": 68,
+      "score": 66,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -55,27 +85,27 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-17T13:30:00+00:00",
-      "score": 68,
+      "score": 66,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Privater Konsum - Verbraucherstimmung trübt sich zum Jahresende ein",
+      "title": "Privater Konsum - Verbraucherstimmung trübt sich ein",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSHdacnhQS3F6OVBmb1U0OVFyQjZIMjRhWWQxRHNsT0dSWHlNbURUXzdSS3QzLXk1bFBFN0pUZjdzSURPZW5ITHV3V0w3cnBZUTZTU0JDeEZJVFgyNUtqYWpPMnBuQVlScktDaWJPbmtid19qeXBGSDVsTlI1VW1YaC1MLXFOQjRVREtRM1NlT28wX2ZCd3BHRlMxV1EwRThXd3ZNMzIwWUpfUXlTeEYxS0tPNkFXaE5mRmxSaXJwYjBxUTZ4Q0tUZnJqYzl4WFY2NTJwSWgxV0VuZw?oc=5",
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-18T12:22:00+00:00",
-      "score": 66,
+      "score": 64,
       "category": "Konsumenten",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 15,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -85,12 +115,12 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-18T12:58:00+00:00",
-      "score": 65,
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 16,
-        "Aktualität": 15,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -100,57 +130,27 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-18T09:03:00+00:00",
-      "score": 65,
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 16,
-        "Aktualität": 15,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Nach Insolvenz: Das wird aus dem Traditionsstandort der Brauerei Eichbaum",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcVVPZ01YOUtHM0hVVTVwel9SeU83a1d4aENKVjJIRGthbjYyZ2tBSjZUZE5zczdORXNkR29HeXVRVUFhY3ljOERtcVJEWmROdFhmTWFlbU1BWG9ZSlJXX0NROXZsVzZTZVo3M21LZUlFcU9EMjl6NmVyT0lqb2xJelhUQi1rdlFRZ1pWMWViQWgzT2QxRHFOWExlSzJCbTdUSmo1TGlKb1VZY3F5OXdZUFdWaGhJMllrSkVjbE5xQk92YUNUazZjNWxldms3MUJBSGpV?oc=5",
+      "title": "Tabakkonzerne: Imperial lehnt auch dritte Übernahmeofferte von Altria und Japan Tobacco ab",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObU9PYVRheC0wSFk3b2x2RGlvTFBoWk9RVUVxeVN6T0ozQ053NnBpbnZqYTJ5cXFwSzZDXzR3a2Z5LWVVOXBtS1U3OTY2WWtpeXJxaXozaG5nTWlDWFhVbFlqTkxyY01QamRIN3JmVnhFU3JqWmpnQTRlWWtEY1ZhYkZpajQ3OTgza3Fmb1BvWXI5cy1JM3dRUzF1MFQzQ21yMklRVXVJSDQtYnh5WDBZZXVuVy1HdVpzaHhGMEZEYTU0RjNBUU14RXAzVTQtUXdhaGgwR2dFMS1VZ3E3WldvWlBVNFk4SlNkdUdN?oc=5",
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-16T11:06:00+00:00",
-      "score": 65,
+      "published": "2026-12-16T16:38:00+00:00",
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 11,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Handelskonzern: Migros verkauft Schweizer Großbäckerei",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblVMa0FQWUhaZllFdTlRdk9mdjNVRHZLaU9pQVFZc19ndlc2bTdmaFFHN2VNTnV6ZXNmMTZWQk1PcUZheXViVlNGX1Y5eHVadHVoeWllNFFjSTlNS2R6cTVGM3o3XzFTX0xERUVqbVE2R1p1MUdsVllZLVBISGNPR0NCTjA2T3k0M0xjTjlNN1RJV2U1c3lhcEpnQnRzLUd0UTUxeVY0RW10YTR2OC1TZzFDbnZVMDRR?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-18T10:52:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Forto-Insolvenz: Fracht läuft, 2022 noch 2,1 Mrd. Dollar wert",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFNNbWM5Y0JncS0tVkdxMUN1V0ZnMmcxdWdGWXB0SFJ4ZnFKQ1Rqa2wwd2FfcXJiUm9oY0NHTG13TnVvVlhXNWpOTElOdnJ4X3RZQ2Yya3g1b0JJT2FCdUdvczNmMy1nWEZiNU41MkJ6X0xWRng5MElpNG5ocTFzZXNha0JZQ2M2eDZfdmZhQy1XQ0JpZVd5YlZHaFFDSlRxQUFzTGR2RU5zeThOdGpaUQ?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-18T06:09:23+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 14,
+        "Aktualität": 9,
         "Tragweite (Schlüsselwörter)": 10
       }
     }
