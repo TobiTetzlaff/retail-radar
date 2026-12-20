@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T12:41:27.290387+00:00",
+  "generated_at": "2026-12-20T12:46:31.803745+00:00",
   "window_days": 7,
-  "candidate_count": 160,
-  "errors_count": 2,
+  "candidate_count": 165,
+  "errors_count": 0,
   "articles": [
     {
       "title": "Fusionskontrolle: Rewe meldet Feneberg-Übernahme neu an",
@@ -10,12 +10,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-18T12:30:00+00:00",
-      "score": 73,
+      "score": 71,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -25,68 +25,8 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-18T12:27:00+00:00",
-      "score": 68,
+      "score": 66,
       "category": "Konsumenten",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Insolvenz im Allgäu - Rewe zieht Anmeldung für Feneberg-Übernahme zurück",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdC1CakgzS3FrT1NRclF1RGZNN0lFb2VRSkNQVTlUV2VSWUdIZERnUC1DVnhrdVJpWGlZekxjYXBoaFJQdERCRjNQR2NoVVBiUGpzMUlzV1BYSElBeldRbktPVFNNTXRzdHR0MmFXcXQzc01hbnd1bGJLaHpPbkh5SE1WeU9KY0FNejRQQmlqbU1rZExTa1FocThfQldTZWRIeHpkUU1VWUFoRzZjNTV4NFJEc0ZJY09QVXZ1alpKV1gyZHFuZVhJYzNkaUhWWHVvSDNKSld0Wmhmb2RNM2I3ZmNVXzU?oc=5",
-      "source": "Lebensmittelpraxis.de",
-      "source_url": "https://lebensmittelpraxis.de",
-      "published": "2026-12-15T14:02:00+00:00",
-      "score": 68,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 7,
-        "Tragweite (Schlüsselwörter)": 15
-      }
-    },
-    {
-      "title": "LZ Audio News: Rewe meldet Feneberg-Übernahme neu an",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzBwM1o5cDJaeS1HWkJPTWpQQktLWEVGYjhMUGFnVGRMUE5OVTRsanp5RjMwNHF3allqMlVUZG1CaC1Zai1oSDg3Unh1SkNGem9TOTJKS3JqU28yRVYzODhTNG9NcUY5QWFqR1g0bzRjMllkMVlqRC1wZGJHeWpUd1B5ZkEtRXdleEZHOWVsYUJUejBsZzNHcGdFTU8yd0labjl3VWFXM204T2o0OVN4Mg?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-18T16:45:00+00:00",
-      "score": 67,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Sportlernahrung: Proteinmarkt knackt die Umsatz-Milliarde",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUDA4Skt1RVNmT2tjMzA5ek1EMDZPbnlNWnhIX2ttdlZsNHV6eWVMNVdjeTJtZ3FMM1Bjd2MwVG40c0d6c3E3dDR3bmZ3SVhxeUh4aXh6Y1ZJVlFWcFZQamhLUTlpQjVncGxPU3dibTJkeUNoWTk2U05uWHVzcjRJZXlvRkdVVVc4RS1pQzNJYldNY0JGZzQ5c1BVU0wzd0ZuSExTRmRVZ3ZUam96X2Y4cUtoVThKeHBOUTR1Umdn?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-18T07:00:00+00:00",
-      "score": 66,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Expansion: Lidl öffnet erstes Logistikzentrum in Nordmazedonien",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSm1nQWFOU2tKYXI1TFpUcXVrOU9IVzgxaFlBYzE0YzJQdzA5UVNUdlRCNEZKZ3ZJLTlVM3JIRlBtS2JYX2xob0hQWEs1LVVQSzd1NzFndUlBbG9oc3doOTFxRWo5UTZOcHZwS1pwLVFQR05VUHRMOUo3OGxNWE9tX1RVZG9QV1Z5NjgwaWRIWnhFaHB1cTlBLUlCVWdjWksyVjlTVUxVZ2IzZnJXd3FMeXZmS0l4QVhQb3dacmxPRXFLNmw2OEhQbmhjejg?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-17T13:30:00+00:00",
-      "score": 66,
-      "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
@@ -95,17 +35,62 @@
       }
     },
     {
+      "title": "LZ Audio News: Rewe meldet Feneberg-Übernahme neu an",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzBwM1o5cDJaeS1HWkJPTWpQQktLWEVGYjhMUGFnVGRMUE5OVTRsanp5RjMwNHF3allqMlVUZG1CaC1Zai1oSDg3Unh1SkNGem9TOTJKS3JqU28yRVYzODhTNG9NcUY5QWFqR1g0bzRjMllkMVlqRC1wZGJHeWpUd1B5ZkEtRXdleEZHOWVsYUJUejBsZzNHcGdFTU8yd0labjl3VWFXM204T2o0OVN4Mg?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-18T16:45:00+00:00",
+      "score": 65,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 11,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Insolvenz im Allgäu - Rewe zieht Anmeldung für Feneberg-Übernahme zurück",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdC1CakgzS3FrT1NRclF1RGZNN0lFb2VRSkNQVTlUV2VSWUdIZERnUC1DVnhrdVJpWGlZekxjYXBoaFJQdERCRjNQR2NoVVBiUGpzMUlzV1BYSElBeldRbktPVFNNTXRzdHR0MmFXcXQzc01hbnd1bGJLaHpPbkh5SE1WeU9KY0FNejRQQmlqbU1rZExTa1FocThfQldTZWRIeHpkUU1VWUFoRzZjNTV4NFJEc0ZJY09QVXZ1alpKV1gyZHFuZVhJYzNkaUhWWHVvSDNKSld0Wmhmb2RNM2I3ZmNVXzU?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-15T14:02:00+00:00",
+      "score": 65,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 16,
+        "Aktualität": 4,
+        "Tragweite (Schlüsselwörter)": 15
+      }
+    },
+    {
+      "title": "Sportlernahrung: Proteinmarkt knackt die Umsatz-Milliarde",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUDA4Skt1RVNmT2tjMzA5ek1EMDZPbnlNWnhIX2ttdlZsNHV6eWVMNVdjeTJtZ3FMM1Bjd2MwVG40c0d6c3E3dDR3bmZ3SVhxeUh4aXh6Y1ZJVlFWcFZQamhLUTlpQjVncGxPU3dibTJkeUNoWTk2U05uWHVzcjRJZXlvRkdVVVc4RS1pQzNJYldNY0JGZzQ5c1BVU0wzd0ZuSExTRmRVZ3ZUam96X2Y4cUtoVThKeHBOUTR1Umdn?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-18T07:00:00+00:00",
+      "score": 64,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 10,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
       "title": "Privater Konsum - Verbraucherstimmung trübt sich ein",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSHdacnhQS3F6OVBmb1U0OVFyQjZIMjRhWWQxRHNsT0dSWHlNbURUXzdSS3QzLXk1bFBFN0pUZjdzSURPZW5ITHV3V0w3cnBZUTZTU0JDeEZJVFgyNUtqYWpPMnBuQVlScktDaWJPbmtid19qeXBGSDVsTlI1VW1YaC1MLXFOQjRVREtRM1NlT28wX2ZCd3BHRlMxV1EwRThXd3ZNMzIwWUpfUXlTeEYxS0tPNkFXaE5mRmxSaXJwYjBxUTZ4Q0tUZnJqYzl4WFY2NTJwSWgxV0VuZw?oc=5",
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-18T12:22:00+00:00",
-      "score": 64,
+      "score": 62,
       "category": "Konsumenten",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -115,27 +100,12 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-18T12:58:00+00:00",
-      "score": 63,
+      "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 16,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Baumarkt-Branche - Kartellamt erlaubt Toom Übernahme von 21 Hellweg-Märkten",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQakh5S0pwMGNfTWM0OTlnZzBYWFl0TFM5QVA1aDdvNUJodXB3Nm9MQ3JfVkRKT2RPLTdOREZhM0FXVWh3UXc2RUxTZERXYXVkbWhhcDVsanhBSjlFTGxVUHA3dHRHRjRhU1M3MnMzM0p1ZXpWam1oOHRRYmpETDRFaXk4WEZ3U0RNZEhPdUZjVUZFZk1XNWh0TlZSU3VtakVsejVVUmdLZHd5bTJpNmRULWRSaU1tMHdFM0p5YzB6b2ZIN3k3TzNnTWYwbkRrSEdfRWdsVWdNc0s2c3FrRFN0bjQzanpldw?oc=5",
-      "source": "Lebensmittelpraxis.de",
-      "source_url": "https://lebensmittelpraxis.de",
-      "published": "2026-12-18T09:03:00+00:00",
-      "score": 63,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -145,12 +115,42 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-16T16:38:00+00:00",
-      "score": 63,
+      "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 9,
+        "Aktualität": 7,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Handelskonzern: Migros verkauft Schweizer Großbäckerei",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblVMa0FQWUhaZllFdTlRdk9mdjNVRHZLaU9pQVFZc19ndlc2bTdmaFFHN2VNTnV6ZXNmMTZWQk1PcUZheXViVlNGX1Y5eHVadHVoeWllNFFjSTlNS2R6cTVGM3o3XzFTX0xERUVqbVE2R1p1MUdsVllZLVBISGNPR0NCTjA2T3k0M0xjTjlNN1RJV2U1c3lhcEpnQnRzLUd0UTUxeVY0RW10YTR2OC1TZzFDbnZVMDRR?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-18T10:52:00+00:00",
+      "score": 60,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 11,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Baumarkt-Branche - Kartellamt erlaubt Toom Übernahme von 21 Hellweg-Märkten",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQakh5S0pwMGNfTWM0OTlnZzBYWFl0TFM5QVA1aDdvNUJodXB3Nm9MQ3JfVkRKT2RPLTdOREZhM0FXVWh3UXc2RUxTZERXYXVkbWhhcDVsanhBSjlFTGxVUHA3dHRHRjRhU1M3MnMzM0p1ZXpWam1oOHRRYmpETDRFaXk4WEZ3U0RNZEhPdUZjVUZFZk1XNWh0TlZSU3VtakVsejVVUmdLZHd5bTJpNmRULWRSaU1tMHdFM0p5YzB6b2ZIN3k3TzNnTWYwbkRrSEdfRWdsVWdNc0s2c3FrRFN0bjQzanpldw?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-18T09:03:00+00:00",
+      "score": 60,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 16,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 10
       }
     }
