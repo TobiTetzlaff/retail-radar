@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T16:01:21.876607+00:00",
+  "generated_at": "2026-12-22T14:30:30.112910+00:00",
   "window_days": 7,
-  "candidate_count": 85,
-  "errors_count": 6,
+  "candidate_count": 153,
+  "errors_count": 0,
   "articles": [
     {
       "title": "Umsatz von Second Hand-Waren im Einzelhandel 2026 bei rund 20 Milliarden Euro",
@@ -10,148 +10,148 @@
       "source": "Handelsverband Deutschland (HDE)",
       "source_url": "https://einzelhandel.de",
       "published": "2026-12-21T07:54:23+00:00",
-      "score": 72,
+      "score": 70,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 18,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Tabakkonzern: Imperial Brands lehnt auch das vierte Übernahmeangebot ab",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa0FOWFZVOFF5andydDhLTWpZWW5EOEo2LVRsakRucUIwaU9iZjNtdVhiV0s3aTdDNUFjbmwxa1h1RWYycm0ybm5HUm92S1RyaTd4emNOVGtlekNjQ1JpUmFZZ0Fqd0hRclNyRGI3WWhUNkhiTEdVMG9pYzR4djFSemdIODVTQ25wdnJ4ZS04NzdYUlZmOWN1N3B6dmFpM3JPSnRPOXRYWVp1V3pTRDQyOXJzMy1ha01pSDVIXy0yVUZHTkJTZXV0Y3k4NUJZdVh1ZVZKNlRNekNkYWFuRnFrTQ?oc=5",
-      "source": "Handelsblatt",
-      "source_url": "https://www.handelsblatt.com",
-      "published": "2026-12-21T15:25:11+00:00",
-      "score": 63,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Nordrhein-Westfalen: Weihnachtsgeschäft in NRW: Weniger Kunden, weniger Umsatz",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa3ZHVXJacU82dlk4U2tVV28wcG52azdmQjByb1l5WnU5bTN4RUtmc1RTVkNROC1LMDhKbHJOOTFtQlhDdG9Lckw3Q0tVamttb0V1N0JTYlVtaGkxWXAzdU1IWUdtTDhhcEpUUVdfdURwNU15LUlGakF0WF8tOXJHSkhtWFc4c2NhWmpZaUIzZGd2V1daR0NHaG4zdXg0M3d1NlVnRjRlR1hkZEUtU2FvZ0dKbHVIQzBacnNNaWdVVnFIcjQ3WlR1ck1n?oc=5",
-      "source": "tagesschau.de",
-      "source_url": "https://www.tagesschau.de",
-      "published": "2026-12-21T14:03:31+00:00",
-      "score": 62,
+      "title": "Konsumgüterkonzern: Reckitt senkt Umsatzprognose erneut",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMm9jYkRRUFhaREdLMFRRbURjZlZHbk01TFRYUlEwUl9OLVdZZWJvcmdaUVdxNW1VQlN0RldBZ3Z0aUMzRGxtWjZPN3BSalZaLUplWDBJVzF1Vi12S1d3bTdHcGZuWm9xV0N3eGYzTEpxY1pDMjllRHJ1SWw1d3BwYk1hOTdTVU50UkRaaWxVTWJUejRMZGhYbmc2eUNSNmtuSkZlR3h3emFlTk5GMnJ3T3g4S28xZEp1ODBzcA?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-22T08:51:00+00:00",
+      "score": 69,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
-        "Quelle": 12,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ0hraVRLSzVJSWVheGJlaHRfek9tYldxNjFqM3piUFRBanBxRUhwaV82ejl0Rm9ZYjR5d2ZJZ0hQWmZacGNNXzJYcGdVU0d6aUdFMU1tSW9CaXRGRlMwSTBkZ201bnYycG1xRUR1WmJRWGdJeVJqRHhpUURVS2VaT3M0bkFWVHJsOFhCYUZlTEJaRGQyZlJFcFdwanM2YXhZU01zWkVNNEdHNXBOMDR4ZjAzdlpoMDFnSGpfaW9qNGdZTmtnMFRlR0FQWkl6UQ?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-21T06:08:00+00:00",
-      "score": 61,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 12,
+        "Quelle": 20,
         "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Warum Agentic Commerce auch bei uns schneller kommt als erwartet",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBKUWhZMHQ2R2N0VFkwOUtVRFFJSmZ2QXlWOHByMnVnc25wQnY5OWhMdVFkX29Kdlo4cEpZckJkZmFnaWFa?oc=5",
-      "source": "t3n",
-      "source_url": "https://t3n.de",
-      "published": "2026-12-21T10:30:08+00:00",
-      "score": 58,
+      "title": "Agentic Commerce: Fast die Hälfte der Verbraucher traut Shopping-Agenten",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUVNmZVhiRjRNTlVVMWZQWWpBd01vR2Z2RGx1WUdCYlVhQVNxRU1HOVRxc0kxcmRaTHpzWlhKXzFydk9ON3RCUGxSYTgzNFowdGlZdE1TbWU1VGFCc1pWMmIxdjRaU3M2U1ZwVHlQdEVueldRX2x0WHZnNU5NbzdNVUJPWEhuaUQxalRtQjJNRTNIaWVVQTZqWDliZ1ZGZUNZVkFUSFFPMmdEOUtueWljUTJ2THBaYzRXQjhrRm9YY01hTms?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-22T06:00:00+00:00",
+      "score": 69,
       "category": "KI & Technologie",
       "score_detail": {
-        "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 15,
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Galeria-Insolvenz: Die zehn besten und schlechtesten Filialen der Warenhauskette",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOEM5Y0JGcnBNXzIyMHZyRzNLZWl5WWZ4NmwwUmozc2VZSHJac2lfbFEwMFRIczM1SzROblkzS2QxYmRfbGhCSWNXQ2dsbE90M1hVd3J1dkU2N3BneGppSVNfdnFGNXNKQkVfRF9MTWExOElXZGlyZlMxWmJiRWcwR21xbk5tSUwzSHBJX0lQQzh5MjZnOW5kYk5XWmFDUzdNOTZ5aFBOMUt2V2NhLWpTMzJncFJGcmg3OVF2TFRJREVGRVRSQTVnU0VGUVlOUQ?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-17T10:09:00+00:00",
-      "score": 58,
+      "title": "Tabakbranche: Imperial Brands lehnt auch viertes Übernahmeangebot ab",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzN4dGNrc2tzdnBRQTlHUEdiVFQxNGt2MlRMS0Y2VVdhejdZVmxBTi0yejZaVEdnVFI1TlJfNTNBSUdEaFFXTHFERy05aURKM3gwcjdNZmdRTEk1dkVzSXAxdUU0NnBQV1RSb3VwNGM3d0I0UUNjZnUxMURQaFp0cGRqR01qeWk0MzJkMTd2TWhVRHFqTUQ4Mk1UWU9TS1BXQ09VdEtab0Z6ZFBaLVlsaXZTeWJ1cjA2MHltUjZKNUl0S29PVzBrUGg3YWJKUQ?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-22T08:34:04+00:00",
+      "score": 68,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Rückblick Technologie & Logistik 2026: Ein turbulentes Jahr für Schwarz Digits",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUtSekhlcGZCcXZxMjB0QkVTSEZaOWRPTU1xQ2JWT2t3Yk03QkEtdjJkbTBZSktjT2VnS04xSThGWDJEWUNfaEpzUDg4d1pMTkRncW5Gdkp2YXB5LWp1Y1dxZ0F6MmdDQjJQeGN3Ym1rM0dfV2hVRlhpUzJ4MXlHZ1d3N2VDSllMenJ2UVNvbzMzU0R5eTktMkRId0pfSlMtd0RyQXh4RFhoT1QwQkRLX3U1VGMzMFlkMEFDSnJZZ1ZiRTZnUkRlSEdralhPNXl5UlZJOXRpdlVsUQ?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-21T06:00:00+00:00",
+      "score": 67,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Rückblick Technologie & Logistik 2026: Hacker-Angriffe erreichen neue Dimension",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0VvWng3ZEFfN2RCb0lHS1RIZ2JkRGpSbUVrTjJRNS1yUTZwWDR4a0JCbmZ5VXVKTGVNWkdQMlVLQjluZE1PWkRvYnNnSWxaRzFLZXRJRUdwbk9Fc3k2OHZuT3RFV3pQM29ySy1WdVFMVzlPNmV5T1pZR3g0bkVRMWw4TGswSTUxNlF0SWhMRzFibE5Wd1NEbnFPVXFBU0Y5M0RUUFJTaEtNdW1kTmtBT04wTFpDVENBVkFqMzVkNjBRM2syRzM2cmdHbVdRX1BldjdIRUhWY0xDZw?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-21T06:00:00+00:00",
+      "score": 67,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Tabakbranche: Altria und Japan Tobacco erhöhen erneut Übernahmegebot für Imperial Brands",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb1hEYWROWWMteTBIRm5SQjJfXzVxMjdQYXhRNXFSVkkxUUoyZFZ0QmZ5dVIwUmRjdHZoVFVJc1BTX2hPYlluMWRxUlo3SDRwMVJPNnZWMWpkUkxlQWNKMDJheTdFREtBMHNRYmZ1c2RTMVkzMnNyVHY5cVRaQ0tPUEFsSlUtNDlfRlN6aTFjSHVfTFg5U0Q2c1RYOXdoS0d2UDh6X2hFbF9MdDNMNkRTVzVhWUk3akZZRWszZy1ma2daWmIyVFhVVmtaX0JWWlZiR2xqRjd0OUZDa1owaVNZSmRFS0ZDeFJEZlhJ?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-21T10:00:00+00:00",
+      "score": 66,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Fusionskontrolle: Rewe meldet Feneberg-Übernahme neu an",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUXdZYzFPeERsYTVMc1gzM2pxZFNzWFktbDF4OUNlc2dXSUVDX1RfNVdCNjIxaU9Da0M3V21JVXhWd3RKTUk3NldIcC1OU2dvd3YyQWttQUJLeTd3WkZqZmtBNzZPWWU5MWthUElmQTcxN2JBVV8wRE9RbHZMNnRPc3FDZFhpYVNKRWpjUmVOZkE5Q0lnUm91cWlXdHJHVEdiYXZLeGZlSkJXNWljRVREeXlvSXM3X05s?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-18T12:30:00+00:00",
+      "score": 66,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
-        "Quelle": 12,
+        "Quelle": 20,
         "Aktualität": 6,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Dax aktuell: Dax startet im Plus – „KI-Sorgen und Ängste werden geringer“",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS0JrYmZsQV9tWktZRjZuWC1fYUMtMTlKTjFVVHR4LVJjVV9hUnlzS1lZa05lRHVYREZmUHJVZ25GSVZnbVVhaDFWcEpZdkdtMTVnVmtjak5feGZjT1pqVVJ1SDhYVklfdU9VUHlaZUhxUDV3YXpqYjR6bFROYkVWYmtSRENLNG9KRmpVYVZMc0IwcGV5YVljRUVmbDZOenNnQXhYbzlRVjFIaEZldXREMlBSNnZuSWEteTZGWjZQNTRLN2NGTk5iemVEQzVWdGl3dlg3MnZfMUlQSWVp?oc=5",
-      "source": "Handelsblatt",
-      "source_url": "https://www.handelsblatt.com",
-      "published": "2026-12-21T08:31:12+00:00",
-      "score": 57,
+      "title": "Amazon bindet seinen KI-Assistenten für US-Kunden bei Instinct ein",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOWDl5Q2djSHlxek1VOUlpNGFEM1hpdl9wdk8tOTdqd2xIVmJSdEtLMFVORHlOMVdtREZkc1daNEtFYnhOU1NjVjJIREcxOVFzT2ZOZThaUTlEMHloeGdHZC1ibXVBeHRWZkhEdFBJT2MyaTA?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-21T23:13:00+00:00",
+      "score": 63,
       "category": "KI & Technologie",
       "score_detail": {
-        "Thema": 24,
+        "Thema": 30,
         "Quelle": 14,
         "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Rückblick 2026 Management und Karriere : Keine Angst vor Krise und KI",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS1VEQk1QeFN1eEIwdnN3VTMzbDFJRFJDZTNKN3hQeVotcUZSOFdvS1MyNEVFYTZDZ19vaU1GUjBucXMtakV4NXBRaHoyMTRKNHRaNmxKZWh6UzVHaVJaSUpzTWxYNlJHT200QjBMOEY1SFVaWlBLU2k5SVpQM2Z1bGtoTU1JY0Vmbk4tN1MxRGlMeFNobUF0OGZRZ1V2cUM5U3ZSQTltUmw2NmtBVUQwTkFvOW5IUHJlQjY2SUVJdUdiZkozUFE?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-18T06:00:00+00:00",
-      "score": 57,
+      "title": "HelloFresh-KI: Kunden behalten 50 Prozent mehr Gerichte",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXg4R3o3ckJWV2Y4SHQ1SWVZdWw3TnI5R0hkNDJ6Mmt3ME9adnJCMVpNUUtrU19ZLVZMN1BhZHVqLUN2Mk4wWTRGU2xTUW4wcGhKUGl0WTJFM3V1STIwM2dKZE9rRFZPajRvenVzUGJZTXVVNmN6LTRGVF92bXBMejZlWWtGTHVYQm9XZlVDRlRKVHpWY01qd0tEMzZXTzA?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-21T06:06:47+00:00",
+      "score": 63,
       "category": "KI & Technologie",
       "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 8,
+        "Thema": 30,
+        "Quelle": 16,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Digitalisierung: Bericht: Emiratische Firma plant Rechenzentrum in Berlin",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMDZjcDgwX3o1VDhZVjItcVk5OUhnRjFFY202Z1hydGJSN1BiMnJQdndLa0RzblVkc0xBb2ttNFFWN3JkT05fR1YyVzZ2QXpvazJ5T3VLMFYwU2I5cVQzVDR2Z1RKQTBabVhhU1NNWGdOWXlQajZPU3hhRk1iREpLalR4d09iS3IyOVFOZnR5WWE3Y0VnNksxd3VlRFZMblhBVVlRcjR3RUc3dGx5UHgycFcxXzF3Zmp5cUFkMlBZU1RaUjZ4Xzk1ZVkxOEw?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-21T12:00:39+00:00",
-      "score": 56,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 12,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Konsumverhalten in Deutschland: Handel mit Gebrauchtwaren wird zum Milliardengeschäft",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWhTOWRmdGFFVzJ0eTh4a0RxN3J2RWRQRFNnM1RjUGdxeDY3bmJtdDVCT19sZTc5bmR6cWhBSjZYdHdmTmUzcVZvc3hjdkFZcXlucklLOVFEdkd0akdVbHpYNzJCSTFFVTJlVW50Nms2NWltS0p0Nk9vNl9wdGdxUUpBbDFMNkJLOUxCTGczZTJ2NUp1QUVZMWFZS0gtYVdUZHRTbmpqMXdwc2hrMTdYaXllQQ?oc=5",
-      "source": "RP Online",
-      "source_url": "https://rp-online.de",
-      "published": "2026-12-21T08:52:00+00:00",
-      "score": 56,
-      "category": "Konsumenten",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 8,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 10
       }
     }
   ]
