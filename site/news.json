@@ -1,21 +1,51 @@
 {
-  "generated_at": "2026-12-23T14:14:02.895300+00:00",
+  "generated_at": "2026-12-24T14:16:31.396294+00:00",
   "window_days": 7,
-  "candidate_count": 138,
-  "errors_count": 3,
+  "candidate_count": 134,
+  "errors_count": 1,
   "articles": [
+    {
+      "title": "Galeria-Insolvenz: Bernd Beetz strebt offenbar erneute Übernahme an",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wWWE4SzhzMmowOHNfZFZyRkJ3UmxWNjBmMWZLX2NtLWstNU9wSnZjaURBR2FCblJvOW1CWjRweC1fVFU1TFFOZlo3WjFzS2l3NzZsWlVpaWlWczRDc1QzTlhOdm1oN2FVczh0Z2ZCMFd6dlpS?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-23T23:07:00+00:00",
+      "score": 73,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 15
+      }
+    },
+    {
+      "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM09xN1NQYkVRb18tcDhaSGFXVWJnLWRYb3JoaU1Wb3NrTEdsUGNwVmZhWEt3c2ljZERvVjZVYk55RVBXVjZIZkdZM2Frc3RRLWhIbU5NN3RucHZWYnk0b0Job0twem5rTGp6dlZ0cjhDMG5DenRUME1MYWk3b0tWdTQwNVhrYXVnRkpWUjZqVGZ3aXN3bEdrMWp4UmNDcVZoZW9jRjVLRlRPc25IRG1FY2NBSnJWcWJQMGJ6akFtZEdXdnlUMXNJX0ZSbmE?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-23T23:59:17+00:00",
+      "score": 72,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 36,
+        "Quelle": 12,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
     {
       "title": "Jahresrückblick - Diese Übernahmen und Fusionen sorgten 2026 für Schlagzeilen",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOVZya0hlOC1wMVVVNXFjQ0FpZXFRN3NoS19Rc0ZOdS1kX3BpOGpYV1JhQy1mY01lQzdsYTVZeVhzRHlOeFR4VkJ0Z2J3NElqMHdzUlAzSmZFYi1UbUV1TUdpMGJGLWp1UFpVVzdVcTRmVWFiUmdzV0JfU0J0RGlERHBiRE1RRlVrMFlBX0FhdHhIVURIOHZzSHBCWk5FMkRlSjRsX05ZM0kzbEIxMVg0R1BvcXRkeFExbEtERTgxRXpfTXhpbERfN21iNFlOWFRmLV9zWnFjOHpwUTh0UE9lNUxoQTB3S2F1TUowamJrTQ?oc=5",
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-23T09:26:00+00:00",
-      "score": 71,
+      "score": 68,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 15,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -25,12 +55,12 @@
       "source": "Handelsverband Deutschland (HDE)",
       "source_url": "https://einzelhandel.de",
       "published": "2026-12-21T07:54:23+00:00",
-      "score": 68,
+      "score": 66,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 18,
-        "Aktualität": 10,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -40,12 +70,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-22T14:30:56+00:00",
-      "score": 67,
+      "score": 65,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -55,12 +85,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-22T08:51:00+00:00",
-      "score": 67,
+      "score": 65,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -70,21 +100,6 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-22T06:00:00+00:00",
-      "score": 67,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Rückblick Technologie & Logistik 2026: Hacker-Angriffe erreichen neue Dimension",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0VvWng3ZEFfN2RCb0lHS1RIZ2JkRGpSbUVrTjJRNS1yUTZwWDR4a0JCbmZ5VXVKTGVNWkdQMlVLQjluZE1PWkRvYnNnSWxaRzFLZXRJRUdwbk9Fc3k2OHZuT3RFV3pQM29ySy1WdVFMVzlPNmV5T1pZR3g0bkVRMWw4TGswSTUxNlF0SWhMRzFibE5Wd1NEbnFPVXFBU0Y5M0RUUFJTaEtNdW1kTmtBT04wTFpDVENBVkFqMzVkNjBRM2syRzM2cmdHbVdRX1BldjdIRUhWY0xDZw?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-21T06:00:00+00:00",
       "score": 65,
       "category": "KI & Technologie",
       "score_detail": {
@@ -95,62 +110,47 @@
       }
     },
     {
-      "title": "Logistik: Dachser expandiert in Frankreich",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaElUYS0wck40NXpDX3lSeG9kRWRqQWJ6U25oQ3Nkb0xXU1p2MUFfdW1wNzd4SXFwVDEtdk5pMjNQZXZnS2ZOeFZ2a3pySTAxR1J3RHB0M3BMektkWUdZWVk3eTBNSmhxRXdjaGJNX2x5aDkyZDVXNnY0dmJ0TDJfalFyZFBRWFZHa3hCQUJ5dUc4Y0JyQW1oVHRaX3JteDNkMFB3WTVzU1Z6WnY1ZmVJ?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-23T12:39:00+00:00",
-      "score": 64,
-      "category": "Logistik",
+      "title": "OpenAI-Chef Sam Altman fordert neue US-Bundesbehörde für KI-Sicherheit",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aSmVkdVR0M3RobUZMa0NMc1dCN2E5bUVjd0RsUFo4STlYOXg2WEl6UlhUcktQTTQ3Z29na3NMbGhKb3dqTTBULVoxdG1DMXJ3ODB0Y3RLZ0NjeHVadVk3UFhJNFBkY2Q4dS1sV2haNTBHekFCdEE?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-24T03:11:02+00:00",
+      "score": 63,
+      "category": "KI & Technologie",
       "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 15,
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Biker Outfit: Vorläufige Insolvenz mit 547.000 Euro Schulden",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTE5INms5V3ZMdkk2V0FBTDFYMWlLOV9RaHpSS2Vjb0JNVWd4YlpfdWxxRUUtY1BCd0N2Zjg4cS1BbHRFampCZklGZlhXQTEyVTZvN29hWE5IdTljUmVXTGw0VlRDanBSLVRiTFRqd2I3ZHM5VzBzLUhPdThrTE53RVRzTEwwRHJ1bmxsdkVzRGFNdml4TTJBRFJtUHhHWml3Y25SejFn?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-23T06:09:57+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
+      "title": "Rückblick Technologie & Logistik 2026: Hacker-Angriffe erreichen neue Dimension",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0VvWng3ZEFfN2RCb0lHS1RIZ2JkRGpSbUVrTjJRNS1yUTZwWDR4a0JCbmZ5VXVKTGVNWkdQMlVLQjluZE1PWkRvYnNnSWxaRzFLZXRJRUdwbk9Fc3k2OHZuT3RFV3pQM29ySy1WdVFMVzlPNmV5T1pZR3g0bkVRMWw4TGswSTUxNlF0SWhMRzFibE5Wd1NEbnFPVXFBU0Y5M0RUUFJTaEtNdW1kTmtBT04wTFpDVENBVkFqMzVkNjBRM2syRzM2cmdHbVdRX1BldjdIRUhWY0xDZw?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-21T06:00:00+00:00",
+      "score": 63,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 8,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Athener Riviera: Mini-Dubai am Meer? Athens Mega-Projekt kostet Milliarden",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV3Z5VUd6NFhpVk5CU0hHaWtkSjZ4OXdtTXFycWRnR01uTGQtVUQ0bFZnR0plTVBfRU5Ka283RVoxUXBUb09sYXMzVzZUdzEzQ2Vwd2lPdWtPLWVxWm1JLVVsU1pOZGlkazcwZ25hUEpGamphbjVzeE9WWjdEdVd6NXpKYW5VNVUtc1RvSlUwaEtsYWZxWkZaRmVCOElBSGtfWjVPZm1ScGJneWl3SkhLZ1JDX2Zhb0RqTHRBYy1jNDJXZ3dCdWhvRTJEVVdhSUhnS2c?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "published": "2026-12-24T04:00:32+00:00",
+      "score": 62,
+      "category": "KI & Technologie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 16,
+        "Quelle": 14,
         "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Tabakbranche: Imperial Brands lehnt auch viertes Übernahmeangebot ab",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzN4dGNrc2tzdnBRQTlHUEdiVFQxNGt2MlRMS0Y2VVdhejdZVmxBTi0yejZaVEdnVFI1TlJfNTNBSUdEaFFXTHFERy05aURKM3gwcjdNZmdRTEk1dkVzSXAxdUU0NnBQV1RSb3VwNGM3d0I0UUNjZnUxMURQaFp0cGRqR01qeWk0MzJkMTd2TWhVRHFqTUQ4Mk1UWU9TS1BXQ09VdEtab0Z6ZFBaLVlsaXZTeWJ1cjA2MHltUjZKNUl0S29PVzBrUGg3YWJKUQ?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-21T10:00:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Tabakbranche: Altria und Japan Tobacco erhöhen erneut Übernahmegebot für Imperial Brands",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb1hEYWROWWMteTBIRm5SQjJfXzVxMjdQYXhRNXFSVkkxUUoyZFZ0QmZ5dVIwUmRjdHZoVFVJc1BTX2hPYlluMWRxUlo3SDRwMVJPNnZWMWpkUkxlQWNKMDJheTdFREtBMHNRYmZ1c2RTMVkzMnNyVHY5cVRaQ0tPUEFsSlUtNDlfRlN6aTFjSHVfTFg5U0Q2c1RYOXdoS0d2UDh6X2hFbF9MdDNMNkRTVzVhWUk3akZZRWszZy1ma2daWmIyVFhVVmtaX0JWWlZiR2xqRjd0OUZDa1owaVNZSmRFS0ZDeFJEZlhJ?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-21T10:00:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 10
       }
     }
