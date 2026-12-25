@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T14:16:31.396294+00:00",
+  "generated_at": "2026-12-25T14:12:59.341667+00:00",
   "window_days": 7,
-  "candidate_count": 134,
-  "errors_count": 1,
+  "candidate_count": 135,
+  "errors_count": 2,
   "articles": [
     {
       "title": "Galeria-Insolvenz: Bernd Beetz strebt offenbar erneute Übernahme an",
@@ -10,28 +10,28 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-23T23:07:00+00:00",
-      "score": 73,
+      "score": 71,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 15
       }
     },
     {
-      "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM09xN1NQYkVRb18tcDhaSGFXVWJnLWRYb3JoaU1Wb3NrTEdsUGNwVmZhWEt3c2ljZERvVjZVYk55RVBXVjZIZkdZM2Frc3RRLWhIbU5NN3RucHZWYnk0b0Job0twem5rTGp6dlZ0cjhDMG5DenRUME1MYWk3b0tWdTQwNVhrYXVnRkpWUjZqVGZ3aXN3bEdrMWp4UmNDcVZoZW9jRjVLRlRPc25IRG1FY2NBSnJWcWJQMGJ6akFtZEdXdnlUMXNJX0ZSbmE?oc=5",
+      "title": "Imperial Brands: Altria plant Übernahme für 36 Milliarden Euro für den Gauloises-Konzern",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTW9SMlh2RU42LTBUNnVEYnFETUVnWWVZRmZpT2hhR3hRd0JQVjc1bHRSQTVkMzdUM1NnWGxyc3JMYUVNRzhGVVRZU25pZE5Ua2hLR2VaclZ0WkczSXN2cUlMOUJFanBHZ1h6cFpWXzdXR3libXZPSGVQQ01ON2I5MG04X2VtZHhFV2hzbUx3Sm1JbWkxYl9rYlF4UmpiU1BBZ0lMS09FcC0zdFRYYmV3M29xR01tS1B4MHJiajB0NnR6d1FaaElkNUJJMGx6RWMwYUZ3bktFNjNuX1Rl?oc=5",
       "source": "WirtschaftsWoche",
       "source_url": "https://www.wiwo.de",
-      "published": "2026-12-23T23:59:17+00:00",
-      "score": 72,
-      "category": "KI & Technologie",
+      "published": "2026-12-25T10:06:00+00:00",
+      "score": 66,
+      "category": "Handelsstrategie",
       "score_detail": {
-        "Thema": 36,
+        "Thema": 24,
         "Quelle": 12,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 10
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 15
       }
     },
     {
@@ -40,27 +40,12 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-23T09:26:00+00:00",
-      "score": 68,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Umsatz von Second Hand-Waren im Einzelhandel 2026 bei rund 20 Milliarden Euro",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdTl6Y2F2WDlldzRodi1FQzhhOXk5cTlxbGZfbEZLa254RzdKYktLY25aaWhleVJ6SUtiRF8xZk14cVRuamFwaHg3R1VYd0xCY3kxSUZvUEpTR3JoWEpXVUJNaFdQRXlxM0tKa01oNjNFdmd4RnlRdWhuZUpvYi15b0tqQTdLVFNpNW5rb3FZdVZGSnZmc1ptUWY4SlpNSk5Td1BqV1V4bUZ4WW11SGxKdXpRNVk4TXdKa1lHckoweG96ck43UnlMZURJVEs?oc=5",
-      "source": "Handelsverband Deutschland (HDE)",
-      "source_url": "https://einzelhandel.de",
-      "published": "2026-12-21T07:54:23+00:00",
       "score": 66,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
-        "Quelle": 18,
-        "Aktualität": 8,
+        "Quelle": 16,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -70,12 +55,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-22T14:30:56+00:00",
-      "score": 65,
+      "score": 63,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 11,
+        "Aktualität": 9,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -85,12 +70,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-22T08:51:00+00:00",
-      "score": 65,
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 10,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -100,36 +85,6 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-22T06:00:00+00:00",
-      "score": 65,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 10,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "OpenAI-Chef Sam Altman fordert neue US-Bundesbehörde für KI-Sicherheit",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aSmVkdVR0M3RobUZMa0NMc1dCN2E5bUVjd0RsUFo4STlYOXg2WEl6UlhUcktQTTQ3Z29na3NMbGhKb3dqTTBULVoxdG1DMXJ3ODB0Y3RLZ0NjeHVadVk3UFhJNFBkY2Q4dS1sV2haNTBHekFCdEE?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-24T03:11:02+00:00",
-      "score": 63,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Rückblick Technologie & Logistik 2026: Hacker-Angriffe erreichen neue Dimension",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0VvWng3ZEFfN2RCb0lHS1RIZ2JkRGpSbUVrTjJRNS1yUTZwWDR4a0JCbmZ5VXVKTGVNWkdQMlVLQjluZE1PWkRvYnNnSWxaRzFLZXRJRUdwbk9Fc3k2OHZuT3RFV3pQM29ySy1WdVFMVzlPNmV5T1pZR3g0bkVRMWw4TGswSTUxNlF0SWhMRzFibE5Wd1NEbnFPVXFBU0Y5M0RUUFJTaEtNdW1kTmtBT04wTFpDVENBVkFqMzVkNjBRM2syRzM2cmdHbVdRX1BldjdIRUhWY0xDZw?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-21T06:00:00+00:00",
       "score": 63,
       "category": "KI & Technologie",
       "score_detail": {
@@ -140,18 +95,63 @@
       }
     },
     {
-      "title": "Athener Riviera: Mini-Dubai am Meer? Athens Mega-Projekt kostet Milliarden",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV3Z5VUd6NFhpVk5CU0hHaWtkSjZ4OXdtTXFycWRnR01uTGQtVUQ0bFZnR0plTVBfRU5Ka283RVoxUXBUb09sYXMzVzZUdzEzQ2Vwd2lPdWtPLWVxWm1JLVVsU1pOZGlkazcwZ25hUEpGamphbjVzeE9WWjdEdVd6NXpKYW5VNVUtc1RvSlUwaEtsYWZxWkZaRmVCOElBSGtfWjVPZm1ScGJneWl3SkhLZ1JDX2Zhb0RqTHRBYy1jNDJXZ3dCdWhvRTJEVVdhSUhnS2c?oc=5",
-      "source": "Handelsblatt",
-      "source_url": "https://www.handelsblatt.com",
-      "published": "2026-12-24T04:00:32+00:00",
+      "title": "Nandoo-Insolvenz: B2B-Shop offline, Kauliebe verkauft weiter",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXBmbjhvSHVkVl9iQU13TmRuUzRnSE1ZUDdubnlyb3RyWnJxYXJ1VjBSaWtBNmQxaU9MUE01WElFWFBwVlNvcVAtMlNzbWpYdEtGU1FYRTc0YnRnWkVTLXNCLTBDVVg2Yzkydkx1NXdwSkpkbGdHaXQ0aEZxLTlPTUlPLTdxdFRNWjN1dDNrcw?oc=5",
+      "source": "etailment",
+      "source_url": "https://www.etailment.de",
+      "published": "2026-12-24T06:09:52+00:00",
       "score": 62,
-      "category": "KI & Technologie",
+      "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 14,
+        "Quelle": 16,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "OpenAI-Chef Sam Altman fordert neue US-Bundesbehörde für KI-Sicherheit",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aSmVkdVR0M3RobUZMa0NMc1dCN2E5bUVjd0RsUFo4STlYOXg2WEl6UlhUcktQTTQ3Z29na3NMbGhKb3dqTTBULVoxdG1DMXJ3ODB0Y3RLZ0NjeHVadVk3UFhJNFBkY2Q4dS1sV2haNTBHekFCdEE?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-24T03:11:02+00:00",
+      "score": 61,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 12,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Rückblick Technologie & Logistik 2026: Ein turbulentes Jahr für Schwarz Digits",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUtSekhlcGZCcXZxMjB0QkVTSEZaOWRPTU1xQ2JWT2t3Yk03QkEtdjJkbTBZSktjT2VnS04xSThGWDJEWUNfaEpzUDg4d1pMTkRncW5Gdkp2YXB5LWp1Y1dxZ0F6MmdDQjJQeGN3Ym1rM0dfV2hVRlhpUzJ4MXlHZ1d3N2VDSllMenJ2UVNvbzMzU0R5eTktMkRId0pfSlMtd0RyQXh4RFhoT1QwQkRLX3U1VGMzMFlkMEFDSnJZZ1ZiRTZnUkRlSEdralhPNXl5UlZJOXRpdlVsUQ?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-21T06:00:00+00:00",
+      "score": 61,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 6,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Rückblick Technologie & Logistik 2026: Hacker-Angriffe erreichen neue Dimension",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0VvWng3ZEFfN2RCb0lHS1RIZ2JkRGpSbUVrTjJRNS1yUTZwWDR4a0JCbmZ5VXVKTGVNWkdQMlVLQjluZE1PWkRvYnNnSWxaRzFLZXRJRUdwbk9Fc3k2OHZuT3RFV3pQM29ySy1WdVFMVzlPNmV5T1pZR3g0bkVRMWw4TGswSTUxNlF0SWhMRzFibE5Wd1NEbnFPVXFBU0Y5M0RUUFJTaEtNdW1kTmtBT04wTFpDVENBVkFqMzVkNjBRM2syRzM2cmdHbVdRX1BldjdIRUhWY0xDZw?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-21T06:00:00+00:00",
+      "score": 61,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 20,
+        "Aktualität": 6,
+        "Tragweite (Schlüsselwörter)": 5
       }
     }
   ]
