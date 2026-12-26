@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T14:12:59.341667+00:00",
+  "generated_at": "2026-12-26T13:37:51.182575+00:00",
   "window_days": 7,
-  "candidate_count": 135,
-  "errors_count": 2,
+  "candidate_count": 132,
+  "errors_count": 0,
   "articles": [
     {
       "title": "Galeria-Insolvenz: Bernd Beetz strebt offenbar erneute Übernahme an",
@@ -10,27 +10,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-23T23:07:00+00:00",
-      "score": 71,
+      "score": 68,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 15
-      }
-    },
-    {
-      "title": "Imperial Brands: Altria plant Übernahme für 36 Milliarden Euro für den Gauloises-Konzern",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTW9SMlh2RU42LTBUNnVEYnFETUVnWWVZRmZpT2hhR3hRd0JQVjc1bHRSQTVkMzdUM1NnWGxyc3JMYUVNRzhGVVRZU25pZE5Ua2hLR2VaclZ0WkczSXN2cUlMOUJFanBHZ1h6cFpWXzdXR3libXZPSGVQQ01ON2I5MG04X2VtZHhFV2hzbUx3Sm1JbWkxYl9rYlF4UmpiU1BBZ0lMS09FcC0zdFRYYmV3M29xR01tS1B4MHJiajB0NnR6d1FaaElkNUJJMGx6RWMwYUZ3bktFNjNuX1Rl?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-25T10:06:00+00:00",
-      "score": 66,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 12,
-        "Aktualität": 15,
+        "Aktualität": 9,
         "Tragweite (Schlüsselwörter)": 15
       }
     },
@@ -40,12 +25,57 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-23T09:26:00+00:00",
-      "score": 66,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 10,
+        "Aktualität": 8,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Imperial Brands: Altria plant Übernahme für 36 Milliarden Euro für den Gauloises-Konzern",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTW9SMlh2RU42LTBUNnVEYnFETUVnWWVZRmZpT2hhR3hRd0JQVjc1bHRSQTVkMzdUM1NnWGxyc3JMYUVNRzhGVVRZU25pZE5Ua2hLR2VaclZ0WkczSXN2cUlMOUJFanBHZ1h6cFpWXzdXR3libXZPSGVQQ01ON2I5MG04X2VtZHhFV2hzbUx3Sm1JbWkxYl9rYlF4UmpiU1BBZ0lMS09FcC0zdFRYYmV3M29xR01tS1B4MHJiajB0NnR6d1FaaElkNUJJMGx6RWMwYUZ3bktFNjNuX1Rl?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-24T11:45:38+00:00",
+      "score": 62,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 12,
+        "Aktualität": 11,
+        "Tragweite (Schlüsselwörter)": 15
+      }
+    },
+    {
+      "title": "Umsatz von Second Hand-Waren im Einzelhandel 2026 bei rund 20 Milliarden Euro",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdTl6Y2F2WDlldzRodi1FQzhhOXk5cTlxbGZfbEZLa254RzdKYktLY25aaWhleVJ6SUtiRF8xZk14cVRuamFwaHg3R1VYd0xCY3kxSUZvUEpTR3JoWEpXVUJNaFdQRXlxM0tKa01oNjNFdmd4RnlRdWhuZUpvYi15b0tqQTdLVFNpNW5rb3FZdVZGSnZmc1ptUWY4SlpNSk5Td1BqV1V4bUZ4WW11SGxKdXpRNVk4TXdKa1lHckoweG96ck43UnlMZURJVEs?oc=5",
+      "source": "Handelsverband Deutschland (HDE)",
+      "source_url": "https://einzelhandel.de",
+      "published": "2026-12-21T07:54:23+00:00",
+      "score": 62,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 18,
+        "Aktualität": 4,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "M&A-Markt: Das Jahr der Übernahmen – Was Experten für Deutschland erwarten",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ0diUmdKTzl0MjRnSUx2REhZeUk4QVRzZTBBMnVMSUhDUXZKaU9EZXlNX1ZqcENFczY5UElDRWI4Rml5RDNOWUJfSDNNVlVaUWRyVVF2dWU3bDFqQmh0cEp3eXlDamlnVkt4cWNXS1kwYnJVNFIyRnI1MFVOZVM1ZkI3emJvcXFnTjJydS1YOTRTVUI5bTdNQXJrUkZBX21scFlVX2hKSGtlQUZYRmViOWJvTWJ1SW1FaTN0Y1JZS0J3ZTRmR0RvSklMd0Y1QQ?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "published": "2026-12-25T10:03:27+00:00",
+      "score": 61,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -55,12 +85,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-22T14:30:56+00:00",
-      "score": 63,
+      "score": 61,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 9,
+        "Aktualität": 7,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -70,12 +100,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-22T08:51:00+00:00",
-      "score": 63,
+      "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 8,
+        "Aktualität": 6,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -85,12 +115,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-22T06:00:00+00:00",
-      "score": 63,
+      "score": 61,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 8,
+        "Aktualität": 6,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -100,12 +130,12 @@
       "source": "etailment",
       "source_url": "https://www.etailment.de",
       "published": "2026-12-24T06:09:52+00:00",
-      "score": 62,
+      "score": 60,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 16,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -115,42 +145,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-24T03:11:02+00:00",
-      "score": 61,
+      "score": 59,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Rückblick Technologie & Logistik 2026: Ein turbulentes Jahr für Schwarz Digits",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUtSekhlcGZCcXZxMjB0QkVTSEZaOWRPTU1xQ2JWT2t3Yk03QkEtdjJkbTBZSktjT2VnS04xSThGWDJEWUNfaEpzUDg4d1pMTkRncW5Gdkp2YXB5LWp1Y1dxZ0F6MmdDQjJQeGN3Ym1rM0dfV2hVRlhpUzJ4MXlHZ1d3N2VDSllMenJ2UVNvbzMzU0R5eTktMkRId0pfSlMtd0RyQXh4RFhoT1QwQkRLX3U1VGMzMFlkMEFDSnJZZ1ZiRTZnUkRlSEdralhPNXl5UlZJOXRpdlVsUQ?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-21T06:00:00+00:00",
-      "score": 61,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 6,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Rückblick Technologie & Logistik 2026: Hacker-Angriffe erreichen neue Dimension",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0VvWng3ZEFfN2RCb0lHS1RIZ2JkRGpSbUVrTjJRNS1yUTZwWDR4a0JCbmZ5VXVKTGVNWkdQMlVLQjluZE1PWkRvYnNnSWxaRzFLZXRJRUdwbk9Fc3k2OHZuT3RFV3pQM29ySy1WdVFMVzlPNmV5T1pZR3g0bkVRMWw4TGswSTUxNlF0SWhMRzFibE5Wd1NEbnFPVXFBU0Y5M0RUUFJTaEtNdW1kTmtBT04wTFpDVENBVkFqMzVkNjBRM2syRzM2cmdHbVdRX1BldjdIRUhWY0xDZw?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-21T06:00:00+00:00",
-      "score": 61,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 6,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 5
       }
     }
