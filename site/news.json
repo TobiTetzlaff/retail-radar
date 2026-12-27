@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T13:37:51.182575+00:00",
+  "generated_at": "2026-12-27T13:52:20.314336+00:00",
   "window_days": 7,
-  "candidate_count": 132,
+  "candidate_count": 129,
   "errors_count": 0,
   "articles": [
     {
@@ -10,13 +10,28 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-23T23:07:00+00:00",
-      "score": 68,
+      "score": 66,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 9,
+        "Aktualität": 7,
         "Tragweite (Schlüsselwörter)": 15
+      }
+    },
+    {
+      "title": "Showrooms und Handelspartner: KI-Device-Launch von OpenAI rückt näher",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jQ1JIQkdLSTZFc1ZlVzAzaHQxSDdmclVkR3VrTFFfODQxQkowYm81MGlpRjFXa2llWUpMLXhkaGpoZTdSOFFDaDVCS0ZOem43VnQ0ZzNudkt3UnJQWThYbHlSSGlVelYwV3czaFF1UQ?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-27T02:13:26+00:00",
+      "score": 63,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
@@ -25,12 +40,42 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-23T09:26:00+00:00",
-      "score": 64,
+      "score": 62,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 16,
-        "Aktualität": 8,
+        "Aktualität": 6,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "So wohnen Sam Altman, Elon Musk & Co.: Die Häuser der KI-Milliardäre von oben",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZmxvU0lILVEza2N5NUR3N21XcHhRTVdHMVlZUjM4eEM3NlNGa3N6a01UZkEzc3VmTVZRU3VoazEydWQwWE5BNEo4UTE4VjJCbmVXMlpSOFJVaVJTZlZPeVhnRVJlZlVHenFjYVl1WVpoMlVrek9qSWEwUjc0ZUs2VThmRTRfRkhFZUlBclpSYUIzdWN2QU5zWEk5eUd5am44MURnXzhNVV9OSXJQQU1PZURON0tJUHJPcjJwT1lRTS1BNlhTZU5yMEFkcExhaDJ3RE9vckFxVGJCUQ?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-27T11:39:18+00:00",
+      "score": 61,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 12,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Umsatz von Second Hand-Waren im Einzelhandel 2026 bei rund 20 Milliarden Euro",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdTl6Y2F2WDlldzRodi1FQzhhOXk5cTlxbGZfbEZLa254RzdKYktLY25aaWhleVJ6SUtiRF8xZk14cVRuamFwaHg3R1VYd0xCY3kxSUZvUEpTR3JoWEpXVUJNaFdQRXlxM0tKa01oNjNFdmd4RnlRdWhuZUpvYi15b0tqQTdLVFNpNW5rb3FZdVZGSnZmc1ptUWY4SlpNSk5Td1BqV1V4bUZ4WW11SGxKdXpRNVk4TXdKa1lHckoweG96ck43UnlMZURJVEs?oc=5",
+      "source": "Handelsverband Deutschland (HDE)",
+      "source_url": "https://einzelhandel.de",
+      "published": "2026-12-21T07:54:23+00:00",
+      "score": 60,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 18,
+        "Aktualität": 2,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -40,73 +85,13 @@
       "source": "WirtschaftsWoche",
       "source_url": "https://www.wiwo.de",
       "published": "2026-12-24T11:45:38+00:00",
-      "score": 62,
+      "score": 59,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 12,
-        "Aktualität": 11,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 15
-      }
-    },
-    {
-      "title": "Umsatz von Second Hand-Waren im Einzelhandel 2026 bei rund 20 Milliarden Euro",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdTl6Y2F2WDlldzRodi1FQzhhOXk5cTlxbGZfbEZLa254RzdKYktLY25aaWhleVJ6SUtiRF8xZk14cVRuamFwaHg3R1VYd0xCY3kxSUZvUEpTR3JoWEpXVUJNaFdQRXlxM0tKa01oNjNFdmd4RnlRdWhuZUpvYi15b0tqQTdLVFNpNW5rb3FZdVZGSnZmc1ptUWY4SlpNSk5Td1BqV1V4bUZ4WW11SGxKdXpRNVk4TXdKa1lHckoweG96ck43UnlMZURJVEs?oc=5",
-      "source": "Handelsverband Deutschland (HDE)",
-      "source_url": "https://einzelhandel.de",
-      "published": "2026-12-21T07:54:23+00:00",
-      "score": 62,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 18,
-        "Aktualität": 4,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "M&A-Markt: Das Jahr der Übernahmen – Was Experten für Deutschland erwarten",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ0diUmdKTzl0MjRnSUx2REhZeUk4QVRzZTBBMnVMSUhDUXZKaU9EZXlNX1ZqcENFczY5UElDRWI4Rml5RDNOWUJfSDNNVlVaUWRyVVF2dWU3bDFqQmh0cEp3eXlDamlnVkt4cWNXS1kwYnJVNFIyRnI1MFVOZVM1ZkI3emJvcXFnTjJydS1YOTRTVUI5bTdNQXJrUkZBX21scFlVX2hKSGtlQUZYRmViOWJvTWJ1SW1FaTN0Y1JZS0J3ZTRmR0RvSklMd0Y1QQ?oc=5",
-      "source": "Handelsblatt",
-      "source_url": "https://www.handelsblatt.com",
-      "published": "2026-12-25T10:03:27+00:00",
-      "score": 61,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "SAP verhandelt über die Übernahme des KI-Anbieters Pigment",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WZnoyV2JDOHRuZUNxUmJyQXJKN3FwbE43NVZCaUJGWXQ0bUlvTnNBbkR5aWdxTldsUzRhT3QyWVJLaXMtQ1VnRUE2cWVYQ0h4UkRZX25oeV9DUHduYV85NUZNRnlmV2U0WDE5UU1OTUJjWHZQ?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-22T14:30:56+00:00",
-      "score": 61,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 7,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Konsumgüterkonzern: Reckitt senkt Umsatzprognose erneut",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMm9jYkRRUFhaREdLMFRRbURjZlZHbk01TFRYUlEwUl9OLVdZZWJvcmdaUVdxNW1VQlN0RldBZ3Z0aUMzRGxtWjZPN3BSalZaLUplWDBJVzF1Vi12S1d3bTdHcGZuWm9xV0N3eGYzTEpxY1pDMjllRHJ1SWw1d3BwYk1hOTdTVU50UkRaaWxVTWJUejRMZGhYbmc2eUNSNmtuSkZlR3h3emFlTk5GMnJ3T3g4S28xZEp1ODBzcA?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-22T08:51:00+00:00",
-      "score": 61,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 6,
-        "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
@@ -115,12 +100,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-22T06:00:00+00:00",
-      "score": 61,
+      "score": 59,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 20,
-        "Aktualität": 6,
+        "Aktualität": 4,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -130,27 +115,42 @@
       "source": "etailment",
       "source_url": "https://www.etailment.de",
       "published": "2026-12-24T06:09:52+00:00",
-      "score": 60,
+      "score": 58,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 16,
-        "Aktualität": 10,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "OpenAI-Chef Sam Altman fordert neue US-Bundesbehörde für KI-Sicherheit",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aSmVkdVR0M3RobUZMa0NMc1dCN2E5bUVjd0RsUFo4STlYOXg2WEl6UlhUcktQTTQ3Z29na3NMbGhKb3dqTTBULVoxdG1DMXJ3ODB0Y3RLZ0NjeHVadVk3UFhJNFBkY2Q4dS1sV2haNTBHekFCdEE?oc=5",
+      "title": "SAP verhandelt über die Übernahme des KI-Anbieters Pigment",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WZnoyV2JDOHRuZUNxUmJyQXJKN3FwbE43NVZCaUJGWXQ0bUlvTnNBbkR5aWdxTldsUzRhT3QyWVJLaXMtQ1VnRUE2cWVYQ0h4UkRZX25oeV9DUHduYV85NUZNRnlmV2U0WDE5UU1OTUJjWHZQ?oc=5",
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
-      "published": "2026-12-24T03:11:02+00:00",
-      "score": 59,
+      "published": "2026-12-22T14:30:56+00:00",
+      "score": 58,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 10,
+        "Aktualität": 4,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Google Analytics ergänzt KI-Assistent Ask Advisor um Daten aus Google Trends",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fUTZHVGt2bE0yelJJcjRLa1JzNVhQNW1PMDZrNHNZa0Z6R1lXTldxQW1mRmRTMmx5NkREYmhYLWloM3hBODU4SnZsdUNOalBMclkxaVZZRG5McjJkcFhKZzNSVEhHaTI1MGFoZzRxclM4bEJL?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-27T02:29:21+00:00",
+      "score": 57,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
     }
