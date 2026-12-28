@@ -1,22 +1,67 @@
 {
-  "generated_at": "2026-12-27T13:52:20.314336+00:00",
+  "generated_at": "2026-12-28T17:10:06.554931+00:00",
   "window_days": 7,
-  "candidate_count": 129,
-  "errors_count": 0,
+  "candidate_count": 107,
+  "errors_count": 1,
   "articles": [
+    {
+      "title": "Möglicher Milliarden-Deal: Übernahme von Imperial Brands rückt wieder näher",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS2RpVFFQNXBwRVVuV0NtWS1QaWx4SUw4YlhtOGZHMTBnTWxmVDZ5dWpxZ3FuenZERGk0VEFpbU5UQmlmV25sYnl5M0FyR0xsMExDOTRyd0Zyc2xrOHV3WFgyZkVzZkpPT29tVVdCc0FnT0dNZXJqZFpqWnEzcG9yUng0VEpaSDJYOEMzSVlia2pBWUFReDhoMkQxSlVObDVfNGFaRTFxckNhcmZHMUdvSHdTT2hfNkFKbmR6OFdYT1JKUUI1Ym9SV0lPV0tBRVQtVnZGT2dYd1R2a3M?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-28T10:53:00+00:00",
+      "score": 73,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 15
+      }
+    },
     {
       "title": "Galeria-Insolvenz: Bernd Beetz strebt offenbar erneute Übernahme an",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wWWE4SzhzMmowOHNfZFZyRkJ3UmxWNjBmMWZLX2NtLWstNU9wSnZjaURBR2FCblJvOW1CWjRweC1fVFU1TFFOZlo3WjFzS2l3NzZsWlVpaWlWczRDc1QzTlhOdm1oN2FVczh0Z2ZCMFd6dlpS?oc=5",
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-23T23:07:00+00:00",
-      "score": 66,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 7,
+        "Aktualität": 5,
         "Tragweite (Schlüsselwörter)": 15
+      }
+    },
+    {
+      "title": "Pyrotechnik: So hat sich die Nachfrage nach Silvester-Feuerwerk verändert",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDNJNFhscmppQldRR3p6aURoS2ZRbklRNUZKcVBCbkVCTTY5bTVaaVhzbGNNQ2YxbUE5NDFEdVdrQjNGSEREWGdVMExXc1VheDQ2TEQ0SHVmZkNGb0NmY0oxbkdpYkp3dXpFTjdGTzhIRnBucHZXTUNXUzkzYWJtUTJCS3Nia3pCc3B2X1FpeU5pNlh4WFJ2WmxNNHkyWlZqaFl2dnVxUmwtaUdrNTNHdUNZcDZ4d0ZSM0kyeURfdERoZUJqX25LbGlVc0pNRVlG?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-28T07:42:00+00:00",
+      "score": 63,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Bericht Bauernverband: Bio-Umsatz steuert 2026 auf neue Bestmarke zu",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMjhEbTRTS19lY3BrRnp3bFdEM0JTU2xxb3gteUZ0XzFKVkxtNy1SRjkxamloSUhWaEpNN3hubUkySnd1U1loSFhMbDFOVlUwMUMtNzhnVDA4TmdOQ2R0dUtjZHItRlB2WjlwQ256cU9JU0xBazhzME1GNzdPWUdxRWVBaDJLbjJUeGVZajBOaTI0LXlfM29QMl9xQTY0WHBCTjBLRDZudTh5dzZiaGszUkVvVFNDbWUtWi04dDR2NTNjZ2N3Q1NRZVltc1E?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-28T07:22:00+00:00",
+      "score": 63,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
@@ -25,12 +70,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-27T02:13:26+00:00",
-      "score": 63,
+      "score": 61,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -40,113 +85,68 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-23T09:26:00+00:00",
-      "score": 62,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 6,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "So wohnen Sam Altman, Elon Musk & Co.: Die Häuser der KI-Milliardäre von oben",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZmxvU0lILVEza2N5NUR3N21XcHhRTVdHMVlZUjM4eEM3NlNGa3N6a01UZkEzc3VmTVZRU3VoazEydWQwWE5BNEo4UTE4VjJCbmVXMlpSOFJVaVJTZlZPeVhnRVJlZlVHenFjYVl1WVpoMlVrek9qSWEwUjc0ZUs2VThmRTRfRkhFZUlBclpSYUIzdWN2QU5zWEk5eUd5am44MURnXzhNVV9OSXJQQU1PZURON0tJUHJPcjJwT1lRTS1BNlhTZU5yMEFkcExhaDJ3RE9vckFxVGJCUQ?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-27T11:39:18+00:00",
-      "score": 61,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 12,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Umsatz von Second Hand-Waren im Einzelhandel 2026 bei rund 20 Milliarden Euro",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdTl6Y2F2WDlldzRodi1FQzhhOXk5cTlxbGZfbEZLa254RzdKYktLY25aaWhleVJ6SUtiRF8xZk14cVRuamFwaHg3R1VYd0xCY3kxSUZvUEpTR3JoWEpXVUJNaFdQRXlxM0tKa01oNjNFdmd4RnlRdWhuZUpvYi15b0tqQTdLVFNpNW5rb3FZdVZGSnZmc1ptUWY4SlpNSk5Td1BqV1V4bUZ4WW11SGxKdXpRNVk4TXdKa1lHckoweG96ck43UnlMZURJVEs?oc=5",
-      "source": "Handelsverband Deutschland (HDE)",
-      "source_url": "https://einzelhandel.de",
-      "published": "2026-12-21T07:54:23+00:00",
       "score": 60,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
-        "Quelle": 18,
-        "Aktualität": 2,
+        "Quelle": 16,
+        "Aktualität": 4,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Imperial Brands: Altria plant Übernahme für 36 Milliarden Euro für den Gauloises-Konzern",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTW9SMlh2RU42LTBUNnVEYnFETUVnWWVZRmZpT2hhR3hRd0JQVjc1bHRSQTVkMzdUM1NnWGxyc3JMYUVNRzhGVVRZU25pZE5Ua2hLR2VaclZ0WkczSXN2cUlMOUJFanBHZ1h6cFpWXzdXR3libXZPSGVQQ01ON2I5MG04X2VtZHhFV2hzbUx3Sm1JbWkxYl9rYlF4UmpiU1BBZ0lMS09FcC0zdFRYYmV3M29xR01tS1B4MHJiajB0NnR6d1FaaElkNUJJMGx6RWMwYUZ3bktFNjNuX1Rl?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-24T11:45:38+00:00",
+      "title": "Nach Datenlecks bei Kundenkarten - Sicherheitsexperte Skrobisch ruft zum Handeln auf",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSk4wems5N0VScm96a25aVzRsQ2Z3c1NoU2hlckFQaEZtSHJxbzBuQVVjUXRqMVZuVWpkYnVtSHpoTkgzQVFjbnBfaElmUnhfVG9yUEpFRGxjcXlybUxhYWg5UUNHX2J6MU9lbVlkMmVVZVdrRHZhMmR3cGt6YXBRX2dVbTBLTXhZRGk0ZE90WVhtZ1J5ODFsc005c0tLMDJEeVlPUTVEbWV0UF9ib1lrTXlVc2V2WU1OSzZCZHFiWV9HNGJZUTRqdGE4UENYOVRLbURxUUY5T2RHdjFiYU5wMzk5UlpJel9rVnFaRkpTdw?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-28T08:46:00+00:00",
       "score": 59,
-      "category": "Handelsstrategie",
+      "category": "Konsumenten",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 12,
-        "Aktualität": 8,
-        "Tragweite (Schlüsselwörter)": 15
-      }
-    },
-    {
-      "title": "Agentic Commerce: Fast die Hälfte der Verbraucher traut Shopping-Agenten",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUVNmZVhiRjRNTlVVMWZQWWpBd01vR2Z2RGx1WUdCYlVhQVNxRU1HOVRxc0kxcmRaTHpzWlhKXzFydk9ON3RCUGxSYTgzNFowdGlZdE1TbWU1VGFCc1pWMmIxdjRaU3M2U1ZwVHlQdEVueldRX2x0WHZnNU5NbzdNVUJPWEhuaUQxalRtQjJNRTNIaWVVQTZqWDliZ1ZGZUNZVkFUSFFPMmdEOUtueWljUTJ2THBaYzRXQjhrRm9YY01hTms?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-22T06:00:00+00:00",
-      "score": 59,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 20,
-        "Aktualität": 4,
+        "Quelle": 16,
+        "Aktualität": 14,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Nandoo-Insolvenz: B2B-Shop offline, Kauliebe verkauft weiter",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXBmbjhvSHVkVl9iQU13TmRuUzRnSE1ZUDdubnlyb3RyWnJxYXJ1VjBSaWtBNmQxaU9MUE01WElFWFBwVlNvcVAtMlNzbWpYdEtGU1FYRTc0YnRnWkVTLXNCLTBDVVg2Yzkydkx1NXdwSkpkbGdHaXQ0aEZxLTlPTUlPLTdxdFRNWjN1dDNrcw?oc=5",
-      "source": "etailment",
-      "source_url": "https://www.etailment.de",
-      "published": "2026-12-24T06:09:52+00:00",
-      "score": 58,
+      "title": "Digitaler Euro: HDE warnt vor zu hohen Gebühren für den Einzelhandel",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WczVBbFp5T0JzYk1MSXliWFNEYnAwaUtuWGowc014WC0zV2pLUXNBbFUtV1pnbUVYdWM2U1FERGFsanRJUnU3R3BFUXRVWnpFU2RXX1AtdWh0cFdJZWFUVkdfYkRfbmlLMmVoYjFB?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-28T11:30:37+00:00",
+      "score": 57,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 8,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "SAP verhandelt über die Übernahme des KI-Anbieters Pigment",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WZnoyV2JDOHRuZUNxUmJyQXJKN3FwbE43NVZCaUJGWXQ0bUlvTnNBbkR5aWdxTldsUzRhT3QyWVJLaXMtQ1VnRUE2cWVYQ0h4UkRZX25oeV9DUHduYV85NUZNRnlmV2U0WDE5UU1OTUJjWHZQ?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-22T14:30:56+00:00",
-      "score": 58,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 4,
-        "Tragweite (Schlüsselwörter)": 10
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
-      "title": "Google Analytics ergänzt KI-Assistent Ask Advisor um Daten aus Google Trends",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fUTZHVGt2bE0yelJJcjRLa1JzNVhQNW1PMDZrNHNZa0Z6R1lXTldxQW1mRmRTMmx5NkREYmhYLWloM3hBODU4SnZsdUNOalBMclkxaVZZRG5McjJkcFhKZzNSVEhHaTI1MGFoZzRxclM4bEJL?oc=5",
+      "title": "Weihnachtsgeschäft im Onlinehandel: Die Mehrheit vergleicht gezielt Preise",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56dlFQS1lkdFlEWWhCSGdlTGxibXphUDdVdkFtMWpGZXFpNVhWRkNJZkVycmd4U1ptc0Z6MjY2UmU5SVJNbnZiMlNyY1VMSHRQbk8zSHYzN3d2Tl9IUDN3ZEpZVGZvTXZFUDlyWlJ3Y2hjVXpYTG5Z?oc=5",
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
-      "published": "2026-12-27T02:29:21+00:00",
+      "published": "2026-12-28T11:25:59+00:00",
       "score": 57,
-      "category": "KI & Technologie",
+      "category": "E-Commerce",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "HORIZONT - Plattform für Marketing, Werbung, Medien & Agenturen",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBrXzh2M2ZzYVFJTWJ3YWVrQmp3THZaR0ZTSm5FR3JfZThnNHFjdXVzRUpoMUMwT2tkTjg0MVVR?oc=5",
+      "source": "Horizont",
+      "source_url": "https://www.horizont.net",
+      "published": "2026-12-28T08:15:04+00:00",
+      "score": 57,
+      "category": "E-Commerce",
       "score_detail": {
         "Thema": 24,
         "Quelle": 14,
