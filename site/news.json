@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T17:10:06.554931+00:00",
+  "generated_at": "2026-12-29T15:22:08.297709+00:00",
   "window_days": 7,
-  "candidate_count": 107,
-  "errors_count": 1,
+  "candidate_count": 135,
+  "errors_count": 0,
   "articles": [
     {
       "title": "Möglicher Milliarden-Deal: Übernahme von Imperial Brands rückt wieder näher",
@@ -10,13 +10,88 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-28T10:53:00+00:00",
-      "score": 73,
+      "score": 71,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 15
+      }
+    },
+    {
+      "title": "Warenhauskonzern: Galeria-Insolvenzverfahren soll zum 1. Januar starten",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUJ5b1plTEhncnUtSWs2b2hTMVY4OGhCbmZyeDYxZXprelRNWmNMeWkycGVBNVlvQV8xUm4zVkc4UTAxUG9ScjVmRDF2MkthSFl3SXFnYWxITXRZcUJaZEVyX2ZCQU90NU9sNUlEN0dyNWJHaDdJbkotcGFxVTFtNzd0VFBIWFFsNmZUS29Nb19fa0k5c0JUbW5IUHVJNzNJYWNnd3ppYWg4cEtudmJNbWtPZTUtRHpaN2U4aUtCQ0FwTGdzdFdNdkNkOTc?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-29T11:45:00+00:00",
+      "score": 69,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Galeria: Insolvenzverfahren soll zum 1. Januar starten – Filialen ungewiss",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlRfWlkxUVNhSTN3bVhETFNfdDQweHZ0WEp2bzdxUWd3LXV1b3ZZdENWSVRoMDY1WkZ3akhVZ1Uyc1dCSjZxMzF0dlJxNVVCUGF3dy12eUZSQjZ6WXlMOFV6Sml4NHJiVk1hMnhjaXNCaGdic2JHckRtUGN0WW5mZDcyc0JTX3VmQm9mamVwX2pfNmpDTDc2LTFhQU9pdnVFLTMtVEZEY29aQU0tSmlrM19Sa3paZnV0N3FvRTB0R045aVE?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-29T12:35:00+00:00",
+      "score": 67,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 12,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Verbraucherzentrale Niedersachsen mahnt Meta wegen KI-Agent Muse ab",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtdW84VmR1UU1oaDVMUklmV2xZdEVZX1M3akxQTVlZcDh1UXZkeEI1dlJha21yWExEZTVzVU1WRmZvck01d19FbXBxVDFra0RvaWdwM3FFSU5NR25lYUhEUDdFWGR0aWZFU3dNNGpHZVctdHZZVXg2Uk5fak8?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-29T11:28:24+00:00",
+      "score": 64,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Galeria: Insolvenzverfahren startet im Januar – mehrere Investoren bieten",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QSTA4UXA1MjF6THd5WGNDMWpkamt4elYtX1dYV21OajJOMkV2aThKbFFSTU5wZmNVM1V6T241YzVaVjZyWGoyWmJxRlhtWTU3NDFGTzNpMVpJOGlTc25UajFMdXYtUGhmdExwX003am4zWENB?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-29T14:25:11+00:00",
+      "score": 63,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Warenhauskette: Galeria-Insolvenz startet zum 1. Januar - Mehrere Angebote",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzlra1YyS0djUGprYlMzTmk2czdBSFE3WDVmQWF0V1JnUTZQU0s0a2hBSy1scC05QTd2X25PY29nWDJQdXpGUkRnNlROdmM3cFIwTlpDTlFRRjRTUWxJc1poZ3B4U3N1Tl85Q1dwN3N2SFB0S0ZRb3hQUzhlbUp4cllFOHY4ZWk3blFZYkFhSGEyUVN4Slo2N043dzNBd2VpS3M4NDRUTmwweks1R2hDbVFPXzVWQWk1YWc2Wlc5am5icUJQU1RyRnZSZ3BqQTQ?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "published": "2026-12-29T13:30:00+00:00",
+      "score": 63,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
@@ -25,133 +100,58 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-23T23:07:00+00:00",
-      "score": 64,
+      "score": 62,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 5,
+        "Aktualität": 3,
         "Tragweite (Schlüsselwörter)": 15
       }
     },
     {
-      "title": "Pyrotechnik: So hat sich die Nachfrage nach Silvester-Feuerwerk verändert",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDNJNFhscmppQldRR3p6aURoS2ZRbklRNUZKcVBCbkVCTTY5bTVaaVhzbGNNQ2YxbUE5NDFEdVdrQjNGSEREWGdVMExXc1VheDQ2TEQ0SHVmZkNGb0NmY0oxbkdpYkp3dXpFTjdGTzhIRnBucHZXTUNXUzkzYWJtUTJCS3Nia3pCc3B2X1FpeU5pNlh4WFJ2WmxNNHkyWlZqaFl2dnVxUmwtaUdrNTNHdUNZcDZ4d0ZSM0kyeURfdERoZUJqX25LbGlVc0pNRVlG?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-28T07:42:00+00:00",
-      "score": 63,
-      "category": "Konsumenten",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Bericht Bauernverband: Bio-Umsatz steuert 2026 auf neue Bestmarke zu",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMjhEbTRTS19lY3BrRnp3bFdEM0JTU2xxb3gteUZ0XzFKVkxtNy1SRjkxamloSUhWaEpNN3hubUkySnd1U1loSFhMbDFOVlUwMUMtNzhnVDA4TmdOQ2R0dUtjZHItRlB2WjlwQ256cU9JU0xBazhzME1GNzdPWUdxRWVBaDJLbjJUeGVZajBOaTI0LXlfM29QMl9xQTY0WHBCTjBLRDZudTh5dzZiaGszUkVvVFNDbWUtWi04dDR2NTNjZ2N3Q1NRZVltc1E?oc=5",
-      "source": "Lebensmittel Zeitung",
-      "source_url": "https://www.lebensmittelzeitung.net",
-      "published": "2026-12-28T07:22:00+00:00",
-      "score": 63,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 20,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Showrooms und Handelspartner: KI-Device-Launch von OpenAI rückt näher",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jQ1JIQkdLSTZFc1ZlVzAzaHQxSDdmclVkR3VrTFFfODQxQkowYm81MGlpRjFXa2llWUpMLXhkaGpoZTdSOFFDaDVCS0ZOem43VnQ0ZzNudkt3UnJQWThYbHlSSGlVelYwV3czaFF1UQ?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-27T02:13:26+00:00",
+      "title": "Wie Sam Altman, Elon Musk & Co. wohnen: Die Häuser der KI-Milliardäre",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMVNDMlVZVXFNXzd2bVhBUVgyZ2JHSmphc1hQd0RNNTNEb1R3cm5HaU1Ja3lWTnpsUzhxNjY1VzF5cUhlSWlZWGZieWNRSnlBeEFMeEtuS2d3Znk4X09RdTJHZGVfTXNIbC1ncWN2Q3NXX2hqRTdjVTVZYW9Ocl9qV0pJdGstQ2VnbmxnTWZCTHJUZ2VNV2VnaUdkSVJibjRjUl9aSDdIOEJJa2hjb3gtY2ZQNlVja1ZVWDBnYjVLS1l1MWdCUk5MZ3I4c3RCUkE?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-29T15:01:06+00:00",
       "score": 61,
       "category": "KI & Technologie",
       "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 12,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Jahresrückblick - Diese Übernahmen und Fusionen sorgten 2026 für Schlagzeilen",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOVZya0hlOC1wMVVVNXFjQ0FpZXFRN3NoS19Rc0ZOdS1kX3BpOGpYV1JhQy1mY01lQzdsYTVZeVhzRHlOeFR4VkJ0Z2J3NElqMHdzUlAzSmZFYi1UbUV1TUdpMGJGLWp1UFpVVzdVcTRmVWFiUmdzV0JfU0J0RGlERHBiRE1RRlVrMFlBX0FhdHhIVURIOHZzSHBCWk5FMkRlSjRsX05ZM0kzbEIxMVg0R1BvcXRkeFExbEtERTgxRXpfTXhpbERfN21iNFlOWFRmLV9zWnFjOHpwUTh0UE9lNUxoQTB3S2F1TUowamJrTQ?oc=5",
-      "source": "Lebensmittelpraxis.de",
-      "source_url": "https://lebensmittelpraxis.de",
-      "published": "2026-12-23T09:26:00+00:00",
-      "score": 60,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 16,
-        "Aktualität": 4,
+        "Thema": 24,
+        "Quelle": 12,
+        "Aktualität": 15,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Nach Datenlecks bei Kundenkarten - Sicherheitsexperte Skrobisch ruft zum Handeln auf",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSk4wems5N0VScm96a25aVzRsQ2Z3c1NoU2hlckFQaEZtSHJxbzBuQVVjUXRqMVZuVWpkYnVtSHpoTkgzQVFjbnBfaElmUnhfVG9yUEpFRGxjcXlybUxhYWg5UUNHX2J6MU9lbVlkMmVVZVdrRHZhMmR3cGt6YXBRX2dVbTBLTXhZRGk0ZE90WVhtZ1J5ODFsc005c0tLMDJEeVlPUTVEbWV0UF9ib1lrTXlVc2V2WU1OSzZCZHFiWV9HNGJZUTRqdGE4UENYOVRLbURxUUY5T2RHdjFiYU5wMzk5UlpJel9rVnFaRkpTdw?oc=5",
-      "source": "Lebensmittelpraxis.de",
-      "source_url": "https://lebensmittelpraxis.de",
-      "published": "2026-12-28T08:46:00+00:00",
-      "score": 59,
-      "category": "Konsumenten",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Digitaler Euro: HDE warnt vor zu hohen Gebühren für den Einzelhandel",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WczVBbFp5T0JzYk1MSXliWFNEYnAwaUtuWGowc014WC0zV2pLUXNBbFUtV1pnbUVYdWM2U1FERGFsanRJUnU3R3BFUXRVWnpFU2RXX1AtdWh0cFdJZWFUVkdfYkRfbmlLMmVoYjFB?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-28T11:30:37+00:00",
-      "score": 57,
+      "title": "Nach vorgezogener Wahl: Spaniens Rechte kurz vor Machtübernahme",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0VVbXFVZm95RzhMUGNQdUt5UnZfSV9uMTE5Ym91UUJVeHZMV2t2Sks5MDV4Y3FuZWpIMHVzaWNaUzlzX1BRcEhBUmhua21vOGcya0hLT2ZyUnZBRW5oa0lnVy0wN0JJQlkxOUNjYmNaUjFsajNfNkhoQWV4bk9fZzVlOEl3WVRIVGZUX3JYd2F0UlNxRjZGVzBfNklLRUhEMDJTM3RDdVllSnd6Xy1GaURsS3c?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_url": "https://www.wiwo.de",
+      "published": "2026-12-29T14:04:07+00:00",
+      "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
+        "Quelle": 12,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Weihnachtsgeschäft im Onlinehandel: Die Mehrheit vergleicht gezielt Preise",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56dlFQS1lkdFlEWWhCSGdlTGxibXphUDdVdkFtMWpGZXFpNVhWRkNJZkVycmd4U1ptc0Z6MjY2UmU5SVJNbnZiMlNyY1VMSHRQbk8zSHYzN3d2Tl9IUDN3ZEpZVGZvTXZFUDlyWlJ3Y2hjVXpYTG5Z?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-28T11:25:59+00:00",
-      "score": 57,
-      "category": "E-Commerce",
+      "title": "Berlin: Galeria-Insolvenzverfahren soll Anfang Januar starten",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLS1sQUFyRXBCVTI3WFpWeFlGOGlhZDNLSG40dXVDSEdNSTJHdVUzMXIxYlVPUXptOG44M0VCUVdETlRwR1F2SXpYVVBPbFRha2JsMkdZWjRvSGVpTE9DOS1zaDczcjNyaUdJZVhGZTQ5Z0o0aGpjSm1ERnRiYjhGSlYxZXZiTnJXY0NSSnRJaXFjYi10Y1RLOWdIVmsxcWIwSXZCXzFQXzhxMUFKZkNaZkFsd2tKUQ?oc=5",
+      "source": "tagesschau.de",
+      "source_url": "https://www.tagesschau.de",
+      "published": "2026-12-29T13:30:00+00:00",
+      "score": 61,
+      "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "HORIZONT - Plattform für Marketing, Werbung, Medien & Agenturen",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBrXzh2M2ZzYVFJTWJ3YWVrQmp3THZaR0ZTSm5FR3JfZThnNHFjdXVzRUpoMUMwT2tkTjg0MVVR?oc=5",
-      "source": "Horizont",
-      "source_url": "https://www.horizont.net",
-      "published": "2026-12-28T08:15:04+00:00",
-      "score": 57,
-      "category": "E-Commerce",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 14,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 5
+        "Quelle": 12,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 10
       }
     }
   ]
