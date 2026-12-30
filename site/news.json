@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T15:22:08.297709+00:00",
+  "generated_at": "2026-12-30T14:39:11.978991+00:00",
   "window_days": 7,
-  "candidate_count": 135,
-  "errors_count": 0,
+  "candidate_count": 88,
+  "errors_count": 3,
   "articles": [
     {
       "title": "Möglicher Milliarden-Deal: Übernahme von Imperial Brands rückt wieder näher",
@@ -10,12 +10,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-28T10:53:00+00:00",
-      "score": 71,
+      "score": 69,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 12,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 15
       }
     },
@@ -25,28 +25,88 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-29T11:45:00+00:00",
-      "score": 69,
+      "score": 67,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Insolvenz Brauerei Ott - Schussenrieder Bier kommt künftig aus dem Allgäu",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ0QtZXZWZHN6VkFwV1YwVnd2THJlWkVWY1ljVl82RkNEWl9lNTlFODZ6dy1ZSVE2c0hTMi1JRk15NkNqa1ZRNFRZN1pfcC1sajNidEMwSk5oSU0yYkNXVlRLRUQ0Q2NsekdnS3FOZlg3WXFULUR5Z29UdUdiQk9tNjk3VW5wbVRFdThuaEFoM0o1cVdEb2gydEVuZGQ3NU5NbUtZSWxBNE81QUtFSWkxcng2aFBaTngxTHk4NWM3RzdxVmNjMjM4dDNpUmtGbzZkaUQxNmFHUFN3Zw?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-30T13:29:00+00:00",
+      "score": 65,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 16,
         "Aktualität": 15,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
-      "title": "Galeria: Insolvenzverfahren soll zum 1. Januar starten – Filialen ungewiss",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlRfWlkxUVNhSTN3bVhETFNfdDQweHZ0WEp2bzdxUWd3LXV1b3ZZdENWSVRoMDY1WkZ3akhVZ1Uyc1dCSjZxMzF0dlJxNVVCUGF3dy12eUZSQjZ6WXlMOFV6Sml4NHJiVk1hMnhjaXNCaGdic2JHckRtUGN0WW5mZDcyc0JTX3VmQm9mamVwX2pfNmpDTDc2LTFhQU9pdnVFLTMtVEZEY29aQU0tSmlrM19Sa3paZnV0N3FvRTB0R045aVE?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-29T12:35:00+00:00",
-      "score": 67,
+      "title": "Konsumgüterkonzern: Reckitt legt Großteil der US-Klagen wegen Babynahrung bei",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYU9LUGFIbXVWSVRpbmg1akp5bVBJSjN3NUZ5N1R1SGdHb1BPZVdVekRBZXFyYkRJamQ4RUpsZW1LcU9mY0tYSFBmY2pJbzhiXy1TMnNjdmRyakxxM1dPY0ZkNWtzT3d6U1JuMzBTcHhfY19ZLWhyZlk1empsb0czbzhkeHdmdGk0X1VGMWY3c0NUZkRhSjZ3V2wtRlFiUWh0YjFlTDNxYU1DcUMwc2ZzdWNhbXNhV2E0NWhURWl4WVJxSEp3VnpsbDYxVFg3WFBEQllTOG1hSWhrQXc?oc=5",
+      "source": "Lebensmittel Zeitung",
+      "source_url": "https://www.lebensmittelzeitung.net",
+      "published": "2026-12-30T10:04:00+00:00",
+      "score": 64,
+      "category": "Konsumenten",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 20,
+        "Aktualität": 15,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Warenhauskette - Galeria startet am 1. Januar ins Insolvenzverfahren",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNlhyLWNDeVBQZDRoQWo3bnAxM1ZZUmx1czVxYzRfd3J2azlMT1JJZ1NnZzV2V2piLTFORVBlWExlQmpuU2lrUVJEZDJaYVlXYXRaWndpTndTNnNmN3RnME4yR3RGLVNITWM0Y3dYNGNJUGxhaHk2cnZacXo4SXVIc1NiV3VMNEp4YVRlTlU5UE1fZUI5VE1OMmU5eVRFTGhDX01tLTFpOWE1TElzTm5IN3ZYS3V4YlNTeUp0N0syMmZZU2UtN0JwblBIZllHMUNuWUFBY19kcno?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-30T08:55:00+00:00",
+      "score": 64,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 16,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "US-Einzelhandel: Onlinehandel liefert mehr als die Hälfte des Wachstums",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSYzNoakNEZXdEWnpjd3BPazBlMm1ZcGFrb2hRcWl1NUZiaUpyRGg4ZFlncVlBVGJyUTFWS1h4Y0hua21mT04wMk1RRnkyNGllTkg2WS02V2p4dFZabXkyUEtwRTNzUmRrMkRhdGlFSEd6SXRtNmc?oc=5",
+      "source": "RETAIL-NEWS Deutschland",
+      "source_url": "https://retail-news.de",
+      "published": "2026-12-30T02:46:53+00:00",
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
-        "Quelle": 12,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 10
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 5
+      }
+    },
+    {
+      "title": "Künstliche Intelligenz: Führende KI-Chefs zu Anhörung im US-Kongress",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRUlIWDIxT2tQaVRqd0FmbDJLVmt5bUIxNDYzZHZaaURpYmZHN1pMS1FXWk9iTTlpV3lmVkRDeUlBSE5aZ0RwU2tXSzJsMzUycUNsc3NsYkwtRFlOSGppRjZLREhyUGQxMDJaWHVlRzlDcF9jV2NzYW1ia3pLOUF1aXdkbkRNbmVlZEd4dXhVVFRiX24xSFJ0dUJ0d3AydElOQnFWT2h6bTdPZ3hPM2wtVXhmc2w5SDlzX2lGd2tNTzVOa0ZqYW1YcEM3Y0ZCMG8?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "published": "2026-12-29T16:40:48+00:00",
+      "score": 62,
+      "category": "KI & Technologie",
+      "score_detail": {
+        "Thema": 30,
+        "Quelle": 14,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 5
       }
     },
     {
@@ -55,12 +115,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-29T11:28:24+00:00",
-      "score": 64,
+      "score": 62,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 15,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -70,12 +130,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-29T14:25:11+00:00",
-      "score": 63,
+      "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 14,
-        "Aktualität": 15,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -85,72 +145,12 @@
       "source": "Handelsblatt",
       "source_url": "https://www.handelsblatt.com",
       "published": "2026-12-29T13:30:00+00:00",
-      "score": 63,
+      "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 14,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Galeria-Insolvenz: Bernd Beetz strebt offenbar erneute Übernahme an",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wWWE4SzhzMmowOHNfZFZyRkJ3UmxWNjBmMWZLX2NtLWstNU9wSnZjaURBR2FCblJvOW1CWjRweC1fVFU1TFFOZlo3WjFzS2l3NzZsWlVpaWlWczRDc1QzTlhOdm1oN2FVczh0Z2ZCMFd6dlpS?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-23T23:07:00+00:00",
-      "score": 62,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 3,
-        "Tragweite (Schlüsselwörter)": 15
-      }
-    },
-    {
-      "title": "Wie Sam Altman, Elon Musk & Co. wohnen: Die Häuser der KI-Milliardäre",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMVNDMlVZVXFNXzd2bVhBUVgyZ2JHSmphc1hQd0RNNTNEb1R3cm5HaU1Ja3lWTnpsUzhxNjY1VzF5cUhlSWlZWGZieWNRSnlBeEFMeEtuS2d3Znk4X09RdTJHZGVfTXNIbC1ncWN2Q3NXX2hqRTdjVTVZYW9Ocl9qV0pJdGstQ2VnbmxnTWZCTHJUZ2VNV2VnaUdkSVJibjRjUl9aSDdIOEJJa2hjb3gtY2ZQNlVja1ZVWDBnYjVLS1l1MWdCUk5MZ3I4c3RCUkE?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-29T15:01:06+00:00",
-      "score": 61,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 12,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Nach vorgezogener Wahl: Spaniens Rechte kurz vor Machtübernahme",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0VVbXFVZm95RzhMUGNQdUt5UnZfSV9uMTE5Ym91UUJVeHZMV2t2Sks5MDV4Y3FuZWpIMHVzaWNaUzlzX1BRcEhBUmhua21vOGcya0hLT2ZyUnZBRW5oa0lnVy0wN0JJQlkxOUNjYmNaUjFsajNfNkhoQWV4bk9fZzVlOEl3WVRIVGZUX3JYd2F0UlNxRjZGVzBfNklLRUhEMDJTM3RDdVllSnd6Xy1GaURsS3c?oc=5",
-      "source": "WirtschaftsWoche",
-      "source_url": "https://www.wiwo.de",
-      "published": "2026-12-29T14:04:07+00:00",
-      "score": 61,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 12,
-        "Aktualität": 15,
-        "Tragweite (Schlüsselwörter)": 10
-      }
-    },
-    {
-      "title": "Berlin: Galeria-Insolvenzverfahren soll Anfang Januar starten",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLS1sQUFyRXBCVTI3WFpWeFlGOGlhZDNLSG40dXVDSEdNSTJHdVUzMXIxYlVPUXptOG44M0VCUVdETlRwR1F2SXpYVVBPbFRha2JsMkdZWjRvSGVpTE9DOS1zaDczcjNyaUdJZVhGZTQ5Z0o0aGpjSm1ERnRiYjhGSlYxZXZiTnJXY0NSSnRJaXFjYi10Y1RLOWdIVmsxcWIwSXZCXzFQXzhxMUFKZkNaZkFsd2tKUQ?oc=5",
-      "source": "tagesschau.de",
-      "source_url": "https://www.tagesschau.de",
-      "published": "2026-12-29T13:30:00+00:00",
-      "score": 61,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 12,
-        "Aktualität": 15,
+        "Aktualität": 13,
         "Tragweite (Schlüsselwörter)": 10
       }
     }
