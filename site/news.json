@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T14:39:11.978991+00:00",
+  "generated_at": "2026-12-31T14:50:32.069679+00:00",
   "window_days": 7,
-  "candidate_count": 88,
-  "errors_count": 3,
+  "candidate_count": 108,
+  "errors_count": 0,
   "articles": [
     {
       "title": "Möglicher Milliarden-Deal: Übernahme von Imperial Brands rückt wieder näher",
@@ -10,12 +10,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-28T10:53:00+00:00",
-      "score": 69,
+      "score": 67,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 10,
+        "Aktualität": 8,
         "Tragweite (Schlüsselwörter)": 15
       }
     },
@@ -25,12 +25,12 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-29T11:45:00+00:00",
-      "score": 67,
+      "score": 64,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 13,
+        "Aktualität": 10,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -40,12 +40,42 @@
       "source": "Lebensmittelpraxis.de",
       "source_url": "https://lebensmittelpraxis.de",
       "published": "2026-12-30T13:29:00+00:00",
-      "score": 65,
+      "score": 63,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 16,
-        "Aktualität": 15,
+        "Aktualität": 13,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Luftfahrt: Airlines in der Krise – Zahl der Insolvenzen steigt",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQk81VGdVUTZIekRBOEFzVVBtU014bkNwOWRXeExlbzJYclJiWlhkUlI5TW1LRXk2aGlSSFlvbjdGTFBYUGpvRGt3ekNvYU5VQ0ZFWUlxcXJCbEhTcWJrem5wU1RqZWdwS0pXcEMwNkVpaDd5aFZnUDNndEVwYmstU0ZIaXBFNzg3WHM3c19aTDQ2cXA0cExkZFFkd1dYa0RJcmluQjNZM0plcUZNeS1TNGlvd2xGUjhxOXZIYlNfUjVGckNLVGhfRA?oc=5",
+      "source": "Handelsblatt",
+      "source_url": "https://www.handelsblatt.com",
+      "published": "2026-12-31T08:47:52+00:00",
+      "score": 62,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 14,
+        "Aktualität": 14,
+        "Tragweite (Schlüsselwörter)": 10
+      }
+    },
+    {
+      "title": "Warenhauskette - Galeria startet am 1. Januar ins Insolvenzverfahren",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNlhyLWNDeVBQZDRoQWo3bnAxM1ZZUmx1czVxYzRfd3J2azlMT1JJZ1NnZzV2V2piLTFORVBlWExlQmpuU2lrUVJEZDJaYVlXYXRaWndpTndTNnNmN3RnME4yR3RGLVNITWM0Y3dYNGNJUGxhaHk2cnZacXo4SXVIc1NiV3VMNEp4YVRlTlU5UE1fZUI5VE1OMmU5eVRFTGhDX01tLTFpOWE1TElzTm5IN3ZYS3V4YlNTeUp0N0syMmZZU2UtN0JwblBIZllHMUNuWUFBY19kcno?oc=5",
+      "source": "Lebensmittelpraxis.de",
+      "source_url": "https://lebensmittelpraxis.de",
+      "published": "2026-12-30T08:55:00+00:00",
+      "score": 62,
+      "category": "Handelsstrategie",
+      "score_detail": {
+        "Thema": 24,
+        "Quelle": 16,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -55,28 +85,13 @@
       "source": "Lebensmittel Zeitung",
       "source_url": "https://www.lebensmittelzeitung.net",
       "published": "2026-12-30T10:04:00+00:00",
-      "score": 64,
+      "score": 61,
       "category": "Konsumenten",
       "score_detail": {
         "Thema": 24,
         "Quelle": 20,
-        "Aktualität": 15,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Warenhauskette - Galeria startet am 1. Januar ins Insolvenzverfahren",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNlhyLWNDeVBQZDRoQWo3bnAxM1ZZUmx1czVxYzRfd3J2azlMT1JJZ1NnZzV2V2piLTFORVBlWExlQmpuU2lrUVJEZDJaYVlXYXRaWndpTndTNnNmN3RnME4yR3RGLVNITWM0Y3dYNGNJUGxhaHk2cnZacXo4SXVIc1NiV3VMNEp4YVRlTlU5UE1fZUI5VE1OMmU5eVRFTGhDX01tLTFpOWE1TElzTm5IN3ZYS3V4YlNTeUp0N0syMmZZU2UtN0JwblBIZllHMUNuWUFBY19kcno?oc=5",
-      "source": "Lebensmittelpraxis.de",
-      "source_url": "https://lebensmittelpraxis.de",
-      "published": "2026-12-30T08:55:00+00:00",
-      "score": 64,
-      "category": "Handelsstrategie",
-      "score_detail": {
-        "Thema": 24,
-        "Quelle": 16,
-        "Aktualität": 14,
-        "Tragweite (Schlüsselwörter)": 10
       }
     },
     {
@@ -85,12 +100,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-30T02:46:53+00:00",
-      "score": 63,
+      "score": 61,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 14,
+        "Aktualität": 12,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -100,27 +115,12 @@
       "source": "Handelsblatt",
       "source_url": "https://www.handelsblatt.com",
       "published": "2026-12-29T16:40:48+00:00",
-      "score": 62,
+      "score": 60,
       "category": "KI & Technologie",
       "score_detail": {
         "Thema": 30,
         "Quelle": 14,
-        "Aktualität": 13,
-        "Tragweite (Schlüsselwörter)": 5
-      }
-    },
-    {
-      "title": "Verbraucherzentrale Niedersachsen mahnt Meta wegen KI-Agent Muse ab",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtdW84VmR1UU1oaDVMUklmV2xZdEVZX1M3akxQTVlZcDh1UXZkeEI1dlJha21yWExEZTVzVU1WRmZvck01d19FbXBxVDFra0RvaWdwM3FFSU5NR25lYUhEUDdFWGR0aWZFU3dNNGpHZVctdHZZVXg2Uk5fak8?oc=5",
-      "source": "RETAIL-NEWS Deutschland",
-      "source_url": "https://retail-news.de",
-      "published": "2026-12-29T11:28:24+00:00",
-      "score": 62,
-      "category": "KI & Technologie",
-      "score_detail": {
-        "Thema": 30,
-        "Quelle": 14,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 5
       }
     },
@@ -130,12 +130,12 @@
       "source": "RETAIL-NEWS Deutschland",
       "source_url": "https://retail-news.de",
       "published": "2026-12-29T14:25:11+00:00",
-      "score": 61,
+      "score": 59,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 14,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 10
       }
     },
@@ -145,12 +145,12 @@
       "source": "Handelsblatt",
       "source_url": "https://www.handelsblatt.com",
       "published": "2026-12-29T13:30:00+00:00",
-      "score": 61,
+      "score": 59,
       "category": "Handelsstrategie",
       "score_detail": {
         "Thema": 24,
         "Quelle": 14,
-        "Aktualität": 13,
+        "Aktualität": 11,
         "Tragweite (Schlüsselwörter)": 10
       }
     }
